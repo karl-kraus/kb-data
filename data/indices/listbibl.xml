@@ -578,7 +578,7 @@
                     <author key="#kab-pers-00175">Kraus, Karl</author>
                     <title level="m">Briefe an Sidonie Nádherny von Borutin. 2. Band: Editorischer
                         Bericht. Bildteil</title>
-                    <editor key="#kab-pers-00080">Friedrich Pfäfflin</editor>
+                    <editor key="#kab-pers-00080">Pfäfflin, Friedrich</editor>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
                     <publisher key="#kab-org-00099">Kösel</publisher>
@@ -873,8 +873,7 @@
                     <num type="id">1.1.5</num>
                     <num type="category">1.1</num>
 
-                    <author key="#kab-pers-00167">Sternbach-Gärtner, Lotte [= Caroline
-                        Kohn]</author>
+                    <author key="#kab-pers-00167">Sternbach-Gärtner, Lotte [= Caroline Kohn]</author>
                     <title level="a">Mechtilde Lichnowsky und Karl Kraus</title>
                     
                     <title level="j">Forum (Wien)</title>
@@ -897,8 +896,7 @@
                     <num type="id">1.1.6</num>
                     <num type="category">1.1</num>
 
-                    <author key="#kab-pers-00167">Sternbach-Gärtner, Lotte [= Caroline
-                        Kohn]</author>
+                    <author key="#kab-pers-00167">Sternbach-Gärtner, Lotte [= Caroline Kohn]</author>
                     <title level="a">Karl Kraus in Frankreich</title>
                     
                     <title level="j">Literatur und Kritik</title>
@@ -1073,7 +1071,7 @@
 
                     <author key="#kab-pers-00063">Ginsberg, Ernst</author>
                     <title level="m">Abschied, Erinnerungen, Theateraufsätze, Gedichte</title>
-                    <editor key="#kab-pers-00029">Elisabeth Brock-Sulzer</editor>
+                    <editor key="#kab-pers-00029">Brock-Sulzer, Elisabeth</editor>
                     <edition>2. Auflage</edition>
                     
                     <pubPlace key="#kab-place-00063">Zürich</pubPlace>
@@ -1798,9 +1796,9 @@
 
                     <title level="m">Deutsch-österreichische Literaturgeschichte</title>
                     <title level="m" type="subtitle">4. Band: Von 1890 bis 1918</title>
-                    <editor key="#kab-pers-00144">Johann Willibald Nagl</editor>
-                    <editor key="#kab-pers-00139">Jakob Zeidler</editor>
-                    <editor key="#kab-pers-00056">Eduard Castle</editor>
+                    <editor key="#kab-pers-00144">Nagl, Johann Willibald</editor>
+                    <editor key="#kab-pers-00139">Zeidler, Jakob</editor>
+                    <editor key="#kab-pers-00056">Castle, Eduard</editor>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
                     <publisher key="#kab-org-00059">Fromme</publisher>
@@ -1978,8 +1976,8 @@
                     <title level="a">Exkurs über Karl Kraus</title>
 
                     <title level="m">Deutsche Literatur im 20. Jahrhundert</title>
-                    <editor key="#kab-pers-00121">Hermann Friedmann</editor>
-                    <editor key="#kab-pers-00226">Otto Mann</editor>
+                    <editor key="#kab-pers-00121">Friedmann, Hermann</editor>
+                    <editor key="#kab-pers-00226">Mann, Otto</editor>
                     <num>Band 1</num>
                     <edition>4. Auflage</edition>
                     
@@ -2116,7 +2114,7 @@
                     <title level="a">Karl Kraus</title>
                     
                     <title level="m">Deutsche Publizisten des 15. bis 20. Jahrhunderts</title>
-                    <editor key="#kab-pers-00116">Heinz-Dietrich Fischer</editor>
+                    <editor key="#kab-pers-00116">Fischer, Heinz-Dietrich</editor>
                     
                     <pubPlace key="#kab-place-00038">München-Pullach</pubPlace>
                     <publisher key="#kab-org-00039">Dokumentation</publisher>                    
@@ -2167,8 +2165,8 @@
                         Methode wird als die Kontrastierung der Realität mit einer <hi rendition="#italic">natürlichen
                         Ordnung von Normen des menschlichen Betragens</hi> (67) definiert, vor der jene
                         nicht bestehen kann. Für K. gebe es in moralischen Dingen kein
-                        psychologisches Verstehen, sondern nur ein absolutes ,'Ja. Ja' oder 'Nein,
-                        Nein'. In Zusammenhang mit den „Letzten Tagen" geht Heller auf die von K.
+                        psychologisches Verstehen, sondern nur ein absolutes 'Ja, Ja' oder 'Nein, Nein'. In Zusammenhang mit
+                        den „Letzten Tagen" geht Heller auf die von K.
                         erkannte <hi rendition="#italic">Kluft zwischen dem geistigen und seelischen Vermögen des modernen
                         Menschen und der Wirklichkeit, die er geschaffen hat, ohne ihr geistig und
                         seelisch gewachsen zu sein</hi> (73), ein. Einiges über die Lyrik und das
@@ -2272,7 +2270,7 @@
                     <title level="a">Karl Kraus. Zu seinem 100. Geburtstag</title>
                     <title level="m">Views and Reviews of Modern German Literature. Festschrift for
                         Adolf D. Klarmann</title>
-                    <editor key="#kab-pers-00152">Karl S. Weimar</editor>
+                    <editor key="#kab-pers-00152">Weimar, Karl S.</editor>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
                     <publisher key="#kab-org-00033">Delp</publisher>
@@ -2438,8 +2436,8 @@
                     <title level="a">Beispiel für Satire: Karl Kraus</title>
 
                     <title level="m">Deutsche Literatur im 20. Jahrhundert</title>
-                    <editor key="#kab-pers-00121">Hermann Friedmann</editor>
-                    <editor key="#kab-pers-00226">Otto Mann</editor>
+                    <editor key="#kab-pers-00121">Friedmann, Hermann</editor>
+                    <editor key="#kab-pers-00226">Mann, Otto</editor>
                     <edition>2. Auflage</edition>
                     
                     <pubPlace key="#kab-place-00025">Heidelberg</pubPlace>
@@ -2732,8 +2730,8 @@
                     <title level="a">Karl Klaus. Schule des Widerstandes</title>
                     <title level="m">Aufforderung zum Mißtrauen. Literatur, Bildende Kunst, Musik in
                         Österreich seit 1945</title>
-                    <editor key="#kab-pers-00225">Otto Breicha</editor>
-                    <editor key="#kab-pers-00087">Gerhard Fritsch</editor>
+                    <editor key="#kab-pers-00225">Breicha, Otto</editor>
+                    <editor key="#kab-pers-00087">Fritsch, Gerhard</editor>
                     
                     <pubPlace key="#kab-place-00052">Salzburg</pubPlace>
                     <publisher key="#kab-org-00138">Residenz</publisher>
@@ -2781,7 +2779,7 @@
                     <editor key="#kab-pers-00060">Engelmann, Paul</editor>
                     <title level="m">Dem Andenken an Karl Kraus (1949)</title>
                     <edition>[2. Auflage]</edition>
-                    <editor key="#kab-pers-00057">Elazar Benyoetz</editor>
+                    <editor key="#kab-pers-00057">Benyoetz, Elazar</editor>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
                     <publisher key="#kab-org-00088">Kerry</publisher>
@@ -2838,7 +2836,7 @@
 
                     <author key="#kab-pers-00067">Ficker, Ludwig von</author>
                     <title level="m">Denkzettel und Danksagungen. Aufsätze. Reden</title>
-                    <editor key="#kab-pers-00076">Franz Seyr</editor>
+                    <editor key="#kab-pers-00076">Seyr, Franz</editor>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
                     <publisher key="#kab-org-00099">Kösel</publisher>
@@ -3407,7 +3405,7 @@
                     <num type="id">3.1.27</num>
                     <num type="category">3.1</num>
                     <title level="m">Rundfrage über Karl Kraus</title>
-                    <editor key="#kab-pers-00067">Ludwig von Ficker</editor>
+                    <editor key="#kab-pers-00067">Ficker, Ludwig von</editor>
                     
                     <pubPlace key="#kab-place-00026">Innsbruck</pubPlace>
                     <publisher key="#kab-org-00021">Brenner-Verlag</publisher>
@@ -3575,7 +3573,7 @@
                     
                     <note type="comment">Interessant vor allem als Dokument für die Wirkung von K.
                         Vom Inhalt her sind die interessantesten Beiträge die von Brecht ("Über die
-                        Bedeutung des zehnzeiligen Gedichtes …", 3.4,2.3), Karel Capek (mit dem Wort
+                        Bedeutung des zehnzeiligen Gedichtes …", <ref target="#kab-entry-3.4.2.3">3.4.2.3</ref>), Karel Capek (mit dem Wort
                         von K.'s <hi rendition="#italic">Moralphilologie</hi>), Josef Hora, Jan Münzer und Marcel Ray.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
@@ -3620,7 +3618,7 @@
                     <author key="#kab-pers-00300">Taucher, Franz</author>
                     <title level="a">Karl Kraus</title>
                     <title level="m">Tausend Jahre Österreich. Eine biographische Chronik</title>
-                    <editor key="#kab-pers-00318">Walter Pollak</editor>
+                    <editor key="#kab-pers-00318">Pollak, Walter</editor>
                     <num>Band 3</num>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
@@ -3648,7 +3646,7 @@
 
                     <author role="monogr" key="#kab-pers-00314">Viertel, Berthold</author>
                     <title level="m">Schriften zum Theater</title>
-                    <editor key="#kab-pers-00089">Gert Heidenreich</editor>
+                    <editor key="#kab-pers-00089">Heidenreich, Gert</editor>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
                     <publisher key="#kab-org-00099">Kösel</publisher>
@@ -3708,7 +3706,7 @@
 
                     <author role="monogr" key="#kab-pers-00314">Viertel, Berthold</author>
                     <title level="m">Dichtungen und Dokumente</title>
-                    <editor key="#kab-pers-00063">Ernst Ginsberg</editor>
+                    <editor key="#kab-pers-00063">Ginsberg, Ernst</editor>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
                     <publisher key="#kab-org-00099">Kösel</publisher>
@@ -3787,7 +3785,7 @@
                     
                     <author role="monogr" key="#kab-pers-00055">Ebner, Ferdinand</author>
 			        <title level="m">Fragmente. Aufsätze. Aphorismen</title>
-                    <editor key="#kab-pers-00076">Franz Seyr</editor>
+                    <editor key="#kab-pers-00076">Seyr, Franz</editor>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
                     <publisher key="#kab-org-00099">Kösel</publisher>                    
@@ -3869,9 +3867,9 @@
 
                     <author role="monogr" key="#kab-pers-00175">Kraus, Karl</author>
                     <title level="m">The Last Days of Mankind</title>
-                    <editor key="#kab-pers-00078">Frederick Ungar</editor>
-                    <author role="translator" key="#kab-pers-00708">Alexander Code</author>
-                    <author role="translator" key="#kab-pers-00709">Sue Ellen Wright</author>
+                    <editor key="#kab-pers-00078">Ungar, Frederick</editor>
+                    <author role="translator" key="#kab-pers-00708">Code, Alexander</author>
+                    <author role="translator" key="#kab-pers-00709">Wright, Sue Ellen</author>
                     
                     <pubPlace key="#kab-place-00043">New York</pubPlace>
                     <publisher key="#kab-org-00170">Ungar</publisher>
@@ -3951,7 +3949,7 @@
                     <author key="#kab-pers-00285">Simons, Thomas W., Jr.</author>
                     <title level="a">After Karl Kraus</title>
                     <title level="m">The Legacy of the German Refugee Intellectuals</title>
-                    <editor key="#kab-pers-00257">Robert Boyers</editor>
+                    <editor key="#kab-pers-00257">Boyers, Robert</editor>
                     
                     <pubPlace key="#kab-place-00043">New York</pubPlace>
                     <publisher key="#kab-org-00152">Schocken</publisher>
@@ -4107,7 +4105,7 @@
 
                     <author role="monogr" key="#kab-pers-00190">Lichtenstein, Alfred</author>
                     <title level="m">Gesammelte Prosa</title>
-                    <editor key="#kab-pers-00164">Klaus Kanzog</editor>
+                    <editor key="#kab-pers-00164">Kanzog, Klaus</editor>
                     
                     <pubPlace key="#kab-place-00063">Zürich</pubPlace>
                     <publisher key="#kab-org-00012">Arche</publisher>
@@ -4394,8 +4392,8 @@
 
                     <author key="#kab-pers-00018">Benjamin, Walter</author>
                     <title level="m">Briefe</title>
-                    <editor key="#kab-pers-00088">Gershom Scholem</editor>
-                    <editor key="#kab-pers-00002">Theodor W. Adorno</editor>
+                    <editor key="#kab-pers-00088">Scholem, Gershom</editor>
+                    <editor key="#kab-pers-00002">Adorno, Theodor W.</editor>
                     
                     <pubPlace key="#kab-place-00019">Frankfurt</pubPlace>
                     <publisher key="#kab-org-00165">Suhrkamp</publisher>
@@ -4502,7 +4500,7 @@
 
                     <author key="#kab-pers-00027">Brecht, Bertolt</author>
                     <title level="m">Arbeitsjournal</title>
-                    <editor key="#kab-pers-00328">Werner Hecht</editor>
+                    <editor key="#kab-pers-00328">Hecht, Werner</editor>
                     <biblScope>Band 1: 1938–1942. 507 S.</biblScope>
                     
                     <pubPlace key="#kab-place-00019">Frankfurt</pubPlace>
@@ -4613,7 +4611,7 @@
 
                     <author key="#kab-pers-00213">Musil, Robert</author>
                     <title level="m">Tagebücher, Aphorismen, Essays und Reden</title>
-                    <editor key="#kab-pers-00001">Adolf Frise</editor>
+                    <editor key="#kab-pers-00001">Frise, Adolf</editor>
                     
                     <pubPlace key="#kab-place-00024">Hamburg</pubPlace>
                     <publisher key="#kab-org-00142">Rowohlt</publisher>
@@ -4641,7 +4639,7 @@
 
                     <author key="#kab-pers-00275">Schnitzler, Arthur</author>
                     <title level="m">Aphorismen und Betrachtungen</title>
-                    <editor key="#kab-pers-00259">Robert O. Weiss</editor>
+                    <editor key="#kab-pers-00259">Weiss, Robert O.</editor>
                     
                     <pubPlace key="#kab-place-00019">Frankfurt</pubPlace>
                     <publisher key="#kab-org-00056">Fischer</publisher>
@@ -4667,8 +4665,8 @@
                     <author key="#kab-pers-00307">Trakl, Georg</author>
                     <title level="m">Dichtungen und Briefe</title>
                     <title type="subtitle" level="m">Historisch-kritische Ausgabe</title>
-                    <editor key="#kab-pers-00320">Walther Killy</editor>
-                    <editor key="#kab-pers-00489">Hans Szklenar</editor>
+                    <editor key="#kab-pers-00320">Killy, Walther</editor>
+                    <editor key="#kab-pers-00489">Szklenar, Hans</editor>
                     <biblScope unit="volume">2 Bände</biblScope>
                     
                     <pubPlace key="#kab-place-00052">Salzburg</pubPlace>
@@ -4851,8 +4849,8 @@
                         Nestroy und Karl Kraus</title>
                     <title level="m">Gestalt und Wirklichkeit. Festgabe für Ferdinand
                         Weinhandl</title>
-                    <editor key="#kab-pers-00214">Robert Mühlher</editor>
-                    <editor key="#kab-pers-00258">Johann Fischl</editor>
+                    <editor key="#kab-pers-00214">Mühlher, Robert</editor>
+                    <editor key="#kab-pers-00258">Fischl, Johann</editor>
                     
                     <pubPlace key="#kab-place-00005">Berlin</pubPlace>
                     <publisher key="#kab-org-00044">Duncker &amp; Humblot</publisher>
@@ -5160,8 +5158,8 @@
                         satirischen Technik</title>
                     <title level="m">Literatur und Geistesgeschichte. Festgabe für Heinz Otto
                         Burger</title>
-                    <editor key="#kab-pers-00250">Reinhold Grimm</editor>
-                    <editor key="#kab-pers-00251">Conrad Wiedemann</editor>
+                    <editor key="#kab-pers-00250">Grimm, Reinhold</editor>
+                    <editor key="#kab-pers-00251">Wiedemann, Conrad</editor>
                     
                     <pubPlace key="#kab-place-00005">Berlin</pubPlace>
                     <publisher key="#kab-org-00150">Schmidt</publisher>
@@ -5229,8 +5227,8 @@
 
                     <title level="m">prinzip collage</title>
                     <editor key="#kab-org-00240">Institut für moderne Kunst Nürnberg</editor>
-                    <editor key="#kab-pers-00211">Franz Mon</editor>
-                    <editor key="#kab-pers-00498">Heinz Neidel</editor>
+                    <editor key="#kab-pers-00211">Mon, Franz</editor>
+                    <editor key="#kab-pers-00498">Neidel, Heinz</editor>
 
                     <pubPlace key="#kab-place-00042">Neuwied</pubPlace>
                     <publisher key="#kab-org-00109">Luchterhand</publisher>
@@ -5472,7 +5470,7 @@
                     <title level="a">Die soziale Stellung des Reims. Karl Kraus oder die Grenzen der
                         Wesensbeschwörung</title>
                     <title level="m">Grüße. Hans Wolffheim zum 60. Geburtstag</title>
-                    <editor key="#kab-pers-00165">Klaus Schröter</editor>
+                    <editor key="#kab-pers-00165">Schröter, Klaus</editor>
                     
                     <pubPlace key="#kab-place-00019">Frankfurt</pubPlace>
                     <publisher key="#kab-org-00052">Europäische Verlags-Anstalt</publisher>
@@ -5969,8 +5967,7 @@
 
                     <author key="#kab-pers-00059">Endler, Franz</author>
                     <title level="m">Österreich zwischen den Zeilen</title>
-                    <title type="subtitle" level="m">die Verwandlung von Land und Volk seit 1848 im
-                        Spiegel der .Presse'</title>
+                    <title type="subtitle" level="m">die Verwandlung von Land und Volk seit 1848 im Spiegel der 'Presse'</title>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
                     <publisher key="#kab-org-00122">Molden</publisher>
@@ -6019,7 +6016,7 @@
                     <author role="analytic" key="#kab-pers-00002">Adorno, Theodor Wiesengrund</author>
                     <title level="a">Sittlichkeit und Kriminalität (1964)</title>
 
-                    <author role="monogr" key="#kab-pers-00002">Adorno, Theodor W.</author>
+                    <author role="monogr" key="#kab-pers-00002">Adorno, Theodor Wiesengrund</author>
                     <title level="m">Noten zur Literatur III</title>
                     
                     <pubPlace key="#kab-place-00019">Frankfurt</pubPlace>
@@ -6217,7 +6214,7 @@
 
                     <author role="monogr" key="#kab-pers-00314">Viertel, Berthold</author>
                     <title level="m">Schriften zum Theater</title>
-                    <editor key="#kab-pers-00089">Gert Heidenreich</editor>
+                    <editor key="#kab-pers-00089">Heidenreich, Gert</editor>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
                     <publisher key="#kab-org-00099">Kösel</publisher>
@@ -6273,7 +6270,7 @@
                         Augen gesehen. Das verarbeitete Material erleichtert jedoch die Einordnung
                         von K.'s Werk in seinen historischen Kontext. Vgl. die Rezensionen von
                         Hanser (<ref target="#kab-entry-3.1.14">3.1.14</ref>); dieter Kimpel, in:
-                        Germanistik 10. 1969. S. 194 f.; Scheichl (0,<ref target="#kab-entry-4.2">4.2</ref>), Timms (<ref target="#kab-entry-0.4.3">0.4.3</ref>).</note>
+                        Germanistik 10. 1969. S. 194 f.; Scheichl (<ref target="#kab-entry-0.4.2">0.4.2</ref>), Timms (<ref target="#kab-entry-0.4.3">0.4.3</ref>).</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -6287,7 +6284,7 @@
                     <title level="a">Von rebellierender Mythenbildung zu revolutionärem
                         Bewußtsein</title>
                     <title level="m">Die österreichische Nation</title>
-                    <editor key="#kab-pers-00003">Albert Massiczek</editor>
+                    <editor key="#kab-pers-00003">Massiczek, Albert</editor>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
                     <publisher key="#kab-org-00051">Europa</publisher>
@@ -6786,8 +6783,8 @@
                     leichten Herzens</hi>, seiner Klasse die Treue gehalten.
                     Vgl. in dieser Zeitschrift auch 1. 1936. Heft 2. S. 4 f. eine (anonyme)
                     polemische Kontrastierung von K. und Rolland (dazu Benjamin,
-                    3.4.1.2., S. 720); 3. 1938. Heft 9. S. 110 Ernst Bloch über .Man frage
-                    nicht".</note>
+                    3.4.1.2., S. 720); 3. 1938. Heft 9. S. 110 Ernst Bloch über „Man frage
+                    nicht“.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -7082,14 +7079,13 @@
                     <biblScope>S. 102, 104</biblScope>
                     
                     <note type="comment">Einwände gegen Erich Heller (<ref target="#kab-entry-2.2.06">2.2.06</ref>). Interessant wegen des
-                        Hinweises auf einen Briefwechsel Sailers mit K. (bzw. dem Verlag „Die
-                        Fackel"), in dem K. Hinweisen auf seine Beziehung zu Nietzsche und Hölderlin
-                        aus dem Weg gegangen sei. Über das Verhältnis K.'s zur literarischen
-                        Tradition vgl. jetzt vor allem Kraft (<ref target="#kab-entry-7.6.00.2">7.6.00.2</ref>); zu Lichtenberg auch Arntzen (<ref target="#kab-entry-8.05.2">8.05.2</ref>), zu Goethe Rychner (6.3,3 und
-                            <ref target="#kab-entry-8.10.5">8.10.5</ref>) und Chiarini (<ref target="#kab-entry-8.07.2.01">8.07.2.01</ref>), zu Nietzsche und Wilde
-                        Hansel (<ref target="#kab-entry-3.1.13">3.1.13</ref>), Kuh (<ref target="#kab-entry-3.2.7">3.2.7</ref>), Grabowsky (<ref target="#kab-entry-7.2.2">7.2.2</ref>); zu Nestroy siehe 8.04; zu Heine
-                        8.03; Keith (<ref target="#kab-entry-5.1.3">5.1.3</ref>); Literatur zum
-                        "Theater der Dichtung" (8.11).</note>
+                        Hinweises auf einen Briefwechsel Sailers mit K. (bzw. dem Verlag „Die Fackel"), in dem K. Hinweisen auf seine Beziehung
+                        zu Nietzsche und Hölderlin aus dem Weg gegangen sei.<lb/>
+                        Über das Verhältnis K.'s zur literarischen Tradition vgl. jetzt vor allem Kraft (<ref target="#kab-entry-7.6.00.2">7.6.00.2</ref>);
+                        zu Lichtenberg auch Arntzen (<ref target="#kab-entry-8.05.2">8.05.2</ref>), zu Goethe Rychner (<ref target="#kab-entry-6.3.3">6.3.3</ref> und
+                        <ref target="#kab-entry-8.10.5">8.10.5</ref>) und Chiarini (<ref target="#kab-entry-8.07.2.01">8.07.2.01</ref>), zu Nietzsche und Wilde
+                        Hansel (<ref target="#kab-entry-3.1.13">3.1.13</ref>), Kuh (<ref target="#kab-entry-3.2.7">3.2.7</ref>), Grabowsky (<ref target="#kab-entry-7.2.2">7.2.2</ref>);
+                        zu Nestroy siehe 8.04; zu Heine 8.03; Keith (<ref target="#kab-entry-5.1.3">5.1.3</ref>); Literatur zum "Theater der Dichtung" (8.11).</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -7123,9 +7119,9 @@
                         Jugend</title>
                     <title level="m">Deutsch-österreichische Literaturgeschichte. Band 4: Von 1890
                         bis 1918</title>
-                    <editor key="#kab-pers-00144">Johann Willibald Nagl</editor>
-                    <editor key="#kab-pers-00139">Jakob Zeidler</editor>
-                    <editor key="#kab-pers-00056">Eduard Castle</editor>
+                    <editor key="#kab-pers-00144">Nagl, Johann Willibald</editor>
+                    <editor key="#kab-pers-00139">Zeidler, Jakob</editor>
+                    <editor key="#kab-pers-00056">Castle, Eduard</editor>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
                     <publisher key="#kab-org-00059">Fromme</publisher>
@@ -7147,7 +7143,7 @@
 
                     <author key="#kab-pers-00186">Lasker-Schüler, Else</author>
                     <title level="m">Dichtungen und Dokumente</title>
-                    <editor key="#kab-pers-00063">Ernst Ginsberg</editor>
+                    <editor key="#kab-pers-00063">Ginsberg, Ernst</editor>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
                     <publisher key="#kab-org-00099">Kösel</publisher>
@@ -7249,8 +7245,8 @@
                     <author key="#kab-pers-00014">Bauer, Roger</author>
                     <title level="a">La querelle Kraus-Werter</title>
                     <title level="m">L'expressionisme dans le théâtre européen</title>
-                    <editor key="#kab-pers-00048">Denis Bablet</editor>
-                    <editor key="#kab-pers-00488">Jean Jacquot</editor>
+                    <editor key="#kab-pers-00048">Bablet, Denis</editor>
+                    <editor key="#kab-pers-00488">Jacquot, Jean</editor>
                     
                     <pubPlace key="#kab-place-00047">Paris</pubPlace>
                     <publisher key="#kab-org-00028">CNRS</publisher>
@@ -7347,7 +7343,7 @@
                     <title level="a">"die Fackel" et "Der Brenner"</title>
                     <title level="m">L'année 1913. Les formes ésthetiques de l'œuvre d'art à la
                         veille de la premiere guerre mondiale</title>
-                    <editor key="#kab-pers-00185">L. Brion-Guerry</editor>
+                    <editor key="#kab-pers-00185">Brion-Guerry, L.</editor>
                     
                     <pubPlace key="#kab-place-00047">Paris</pubPlace>
                     <publisher key="#kab-org-00092">Klincksieck</publisher>
@@ -7384,7 +7380,7 @@
                         Verzeichnisse der – zum Teil 'expressionistischen' – Mitarbeiter der
                         "Fackel" bei Ullmann (<ref target="#kab-entry-0.1.5">0.1.5</ref>) und
                         Weiermair (<ref target="#kab-entry-8.02.9">8.02.9</ref>). Wichtig auch die
-                        Erinnerungen und der Briefwechsel Kurt Wolffs (1.2,20, <ref target="#kab-entry-9.2.7">9.2.7</ref>). Siehe auch Kokoschka (<ref target="#kab-entry-1.2.09">1.2.09</ref>) und die Polemik von
+                        Erinnerungen und der Briefwechsel Kurt Wolffs (<ref target="#kab-entry-1.2.20">1.2.20</ref>, <ref target="#kab-entry-9.2.7">9.2.7</ref>). Siehe auch Kokoschka (<ref target="#kab-entry-1.2.09">1.2.09</ref>) und die Polemik von
                         Lichtenstein (<ref target="#kab-entry-3.2.4">3.2.4</ref>). Ansätze zu einer
                         Darstellung bei Muschg (<ref target="#kab-entry-8.07.2.12">8.07.2.12</ref>)
                         und Sternbach-Gärtner (<ref target="#kab-entry-9.3.01">9.3.01</ref>). Zur
@@ -7400,7 +7396,7 @@
                     <num type="category">7.6</num>
 
                     <author key="#kab-pers-00179">Krolop, Kurt</author>
-                    <title level="a">Bertolt Brecht und K.arl Kraus</title>
+                    <title level="a">Bertolt Brecht und Karl Kraus</title>
                     
                     <title level="j">Philologica Pragensia</title>
                     <num>4. 1961</num>
@@ -7521,8 +7517,7 @@
                     <num type="category">7.6</num>
 
                     <author key="#kab-pers-00313">Urbach, Reinhard</author>
-                    <title level="a">Karl Kraus und Hugo von Hofmannsthal. Eine Dokumentation. I.
-                        1892-1899. II. 1899-1935</title>
+                    <title level="a">Karl Kraus und Hugo von Hofmannsthal. Eine Dokumentation. I. 1892-1899. II. 1899-1935</title>
                     
                     <title level="j">Hofmannsthal-Blätter</title>
                     <num>1. 1968/71 (Heft 6. 1971)</num>
@@ -7750,7 +7745,7 @@
 
                     <author key="#kab-pers-00255">Rilke, Rainer Maria</author>
                     <title level="m">Briefe an Sidonie Nádherny von Borutin</title>
-                    <editor key="#kab-pers-00019">Bernhard Blume</editor>
+                    <editor key="#kab-pers-00019">Blume, Bernhard</editor>
                     
                     <pubPlace key="#kab-place-00019">Frankfurt</pubPlace>
                     <publisher key="#kab-org-00076">Insel</publisher>
@@ -8031,9 +8026,9 @@
                     <author key="#kab-pers-00337">Zohner, Alfred</author>
                     <title level="a">"Café Griensteidl'</title>
                     <title level="m">Deutsch-österreichische Literaturgeschichte</title>
-                    <editor key="#kab-pers-00144">Johann Willibald Nagl</editor>
-                    <editor key="#kab-pers-00139">Jakob Zeidler</editor>
-                    <editor key="#kab-pers-00056">Eduard Castle</editor>
+                    <editor key="#kab-pers-00144">Nagl, Johann Willibald</editor>
+                    <editor key="#kab-pers-00139">Zeidler, Jakob</editor>
+                    <editor key="#kab-pers-00056">Castle, Eduard</editor>
                     <num>Band 4: Von 1890 bis 1918</num>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
@@ -8263,7 +8258,7 @@
                     <num type="category">8.02</num>
 
                     <author key="#kab-pers-00178">Kreuzer, Helmut</author>
-                    <author key="#kab-pers-00249">Reinhard Döhl</author>
+                    <author key="#kab-pers-00249">Döhl, Reinhard</author>
                     <title level="a">Georg Kulka und Jean Paul. Ein Hinweis auf expressionistische
                         Centonen</title>
                     
@@ -8299,7 +8294,7 @@
                     <note type="comment">Eingehende, für K. Partei ergreifende Darstellung der
                         zweiten Polemik gegen Alfred Kerr (1926–1930). Der Titel des Aufsatzes
                         bezieht sich auf das Pseudonym, unter dem dieser seine Kriegsgedichte hatte
-                        erscheinen lassen. Zur ersten Polemik gegen Kerr siehe 2,2.15 (Simon) und
+                        erscheinen lassen. Zur ersten Polemik gegen Kerr siehe <ref target="#kab-entry-2.2.15">2.2.15</ref> (Simon) und
                             <ref target="#kab-entry-7.6.02">7.6.02</ref> (Haueis), zur zweiten u. a.
                             <ref target="#kab-entry-1.2.05">1.2.05</ref> (Fischer).</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
@@ -8743,10 +8738,9 @@
                     
                     <note type="comment">Eine knappe Darstellung des Wirkens von K. bis etwa 1920,
                         mit besonderer Berücksichtigung der Aphorismen. Vergleicht den Aufbau der
-                        drei Aphorismenbücher (150 f.), geht sonst aber über Bekanntes kaum hinaus.
-                        Vgl. Heinrich Fischers Nachwort zum 3. Band der Kösel-Ausgabe, 2.2,16
-                        (Simon) und <ref target="#kab-entry-8.09.1.5">8.09.1.5</ref>
-                        (Weitzmann).</note>
+                        drei Aphorismenbücher (150 f.), geht sonst aber über Bekanntes kaum hinaus.<lb/>
+                        Vgl. Heinrich Fischers Nachwort zum 3. Band der Kösel-Ausgabe, <ref target="#kab-entry-2.2.16">2.2.16</ref>
+                        (Simon) und <ref target="#kab-entry-8.09.1.5">8.09.1.5</ref> (Weitzmann).</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -8761,8 +8755,8 @@
 
                     <author role="monogr" key="#kab-pers-00308">Tucholsky, Kurt</author>
                     <title level="m">Gesammelte Werke</title>
-                    <editor key="#kab-pers-00200">Mary Gerold-Tucholsky</editor>
-                    <editor key="#kab-pers-00242">Fritz J. Raddatz</editor>
+                    <editor key="#kab-pers-00200">Gerold-Tucholsky, Mary</editor>
+                    <editor key="#kab-pers-00242">Raddatz, Fritz J.</editor>
                     <num type="series">Band 1: 1907–1924</num>
                     
                     <pubPlace key="#kab-place-00050">Reinbek</pubPlace>
@@ -9128,7 +9122,7 @@
                     <title level="a">Hugo von Hofmannsthal: Dramaturgie und Geschichtsverständnis.
                         Mit einem Ausblick auf Karl Kraus</title>
                     <title level="m">Deutsche Dramentheorien</title>
-                    <editor key="#kab-pers-00250">Reinhold Grimm</editor>
+                    <editor key="#kab-pers-00250">Grimm, Reinhold</editor>
                     
                     <pubPlace key="#kab-place-00019">Frankfurt</pubPlace>
                     <publisher key="#kab-org-00014">Athenäum</publisher>
@@ -9209,7 +9203,7 @@
 
                     <author role="monogr" key="#kab-pers-00175">Kraus, Karl</author>
                     <title level="m">The Last Days of Mankind</title>
-                    <editor key="#kab-pers-00078">Frederick Ungar</editor>
+                    <editor key="#kab-pers-00078">Ungar, Frederick</editor>
                     <publisher key="#kab-org-00170">Ungar</publisher>
                     
                     <pubPlace key="#kab-place-00043">New York</pubPlace>
@@ -9545,7 +9539,7 @@
                     <num type="category">8.07</num>
 
                     <author key="#kab-pers-00327">Wendt, Ernst</author>
-                    <author key="#kab-pers-00490">Günther Fleckenstein</author>
+                    <author key="#kab-pers-00490">Fleckenstein, Günther</author>
                     <title level="a">Oh, was ein schöner Krieg!</title>
                     
                     <title level="j">Theater heute</title>
@@ -9724,7 +9718,7 @@
 
                     <author role="monogr" key="#kab-pers-00213">Musil, Robert</author>
                     <title level="m">Theater. Kritisches und Theoretisches</title>
-                    <editor key="#kab-pers-00199">Marie-Luise Roth</editor>
+                    <editor key="#kab-pers-00199">Roth, Marie-Luise</editor>
                     
                     <pubPlace key="#kab-place-00050">Reinbek</pubPlace>
                     <publisher key="#kab-org-00142">Rowohlt</publisher>
@@ -9778,8 +9772,8 @@
 
                     <author role="monogr" key="#kab-pers-00308">Tucholsky, Kurt</author>
                     <title level="m">Gesammelte Werke</title>
-                    <editor key="#kab-pers-00200">Mary Gerold-Tucholsky</editor>
-                    <editor key="#kab-pers-00242">Fritz J. Raddatz</editor>
+                    <editor key="#kab-pers-00200">Gerold-Tucholsky, Mary</editor>
+                    <editor key="#kab-pers-00242">Raddatz, Fritz J.</editor>
                     <num type="series">Band 3: 1929–1932</num>
                     
                     <pubPlace key="#kab-place-00050">Reinbek</pubPlace>
@@ -10416,8 +10410,7 @@
                     <num type="id">8.11.2.4</num>
                     <num type="category">8.11</num>
 
-                    <author key="#kab-pers-00167">Sternbach-Gärtner, Lotte [= Caroline
-                        Kohn]</author>
+                    <author key="#kab-pers-00167">Sternbach-Gärtner, Lotte [= Caroline Kohn]</author>
                     <title level="a">Karl Kraus und Offenbach</title>
                     
                     <title level="j">Der Monat</title>
@@ -10509,8 +10502,8 @@
 
                     <author role="monogr" key="#kab-pers-00308">Tucholsky, Kurt</author>
                     <title level="m">Gesammelte Werke</title>
-                    <editor key="#kab-pers-00200">Mary Gerold-Tucholsky</editor>
-                    <editor key="#kab-pers-00242">Fritz J. Raddatz</editor>
+                    <editor key="#kab-pers-00200">Gerold-Tucholsky, Mary</editor>
+                    <editor key="#kab-pers-00242">Raddatz, Fritz J.</editor>
                     <biblScope>Band 1: 1907–1924</biblScope>
                     
                     <pubPlace key="#kab-place-00050">Reinbek</pubPlace>
@@ -10530,7 +10523,7 @@
                     <num type="id">9.1.1</num>
                     <num type="category">9.1</num>
 
-                    <author key="#kab-pers-00108">Hartl Edwin</author>
+                    <author key="#kab-pers-00108">Hartl, Edwin</author>
                     <title level="a">Karl Kraus im Spiegel der Literaturgeschichte oder
                         Literaturgeschichte im Spiegel von Karl Kraus?</title>
                     
@@ -10636,7 +10629,7 @@
 
                     <author key="#kab-pers-00055">Ebner, Ferdinand</author>
                     <title level="m">Schriften</title>
-                    <editor key="#kab-pers-00076">Franz Seyr</editor>
+                    <editor key="#kab-pers-00076">Seyr, Franz</editor>
                     <edition>3 Bände</edition>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
@@ -10750,8 +10743,8 @@
 
                     <author key="#kab-pers-00308">Tucholsky, Kurt</author>
                     <title level="m">Gesammelte Werke</title>
-                    <editor key="#kab-pers-00200">Mary Gerold-Tucholsky</editor>
-                    <editor key="#kab-pers-00242">Fritz J. Raddatz</editor>
+                    <editor key="#kab-pers-00200">Gerold-Tucholsky, Mary</editor>
+                    <editor key="#kab-pers-00242">Raddatz, Fritz J.</editor>
                     <edition>4 Bände</edition>
                     
                     <pubPlace key="#kab-place-00050">Reinbek</pubPlace>
@@ -10844,7 +10837,7 @@
                     <author key="#kab-pers-00130">Hofmiller, Josef</author>
                     <title level="m">Ausgewählte Briefe</title>
                     
-                    <editor key="#kab-pers-00132">Hulda Hofmiller</editor>
+                    <editor key="#kab-pers-00132">Hofmiller, Hulda</editor>
                     
                     <pubPlace key="#kab-place-00036">Memmingen</pubPlace>
                     <publisher key="#kab-org-00036">Dietrich</publisher>                    
@@ -10905,12 +10898,11 @@
                     <num type="id">9.3.01</num>
                     <num type="category">9.3</num>
 
-                    <author key="#kab-pers-00167">Sternbach-Gärtner, Lotte [= Caroline
-                        Kohn]</author>
+                    <author key="#kab-pers-00167">Sternbach-Gärtner, Lotte [= Caroline Kohn]</author>
                     <title level="a">Karl Kraus und das expressionistische Theater</title>
                     <title level="m">Worte und Werte. Festschrift für Bruno Markwardt</title>
-                    <editor key="#kab-pers-00100">Gustav Erdmann</editor>
-                    <editor key="#kab-pers-00006">Alfons Eichstaedt</editor>
+                    <editor key="#kab-pers-00100">Erdmann, Gustav</editor>
+                    <editor key="#kab-pers-00006">Eichstaedt, Alfons</editor>
                     
                     <pubPlace key="#kab-place-00005">Berlin</pubPlace>
                     <publisher key="#kab-org-00187">de Gruyter</publisher>
@@ -11050,8 +11042,7 @@
                     <num type="id">9.3.03</num>
                     <num type="category">9.3</num>
 
-                    <author key="#kab-pers-00167">Sternbach-Gärtner, Lotte [= Caroline
-                        Kohn]</author>
+                    <author key="#kab-pers-00167">Sternbach-Gärtner, Lotte [= Caroline Kohn]</author>
                     <title level="a">"Die letzten Tage der Menschheit" und das Theater von Bert
                         Brecht</title>
                     
@@ -11357,7 +11348,7 @@
                     
                     <biblScope>140–142</biblScope>
                     
-                    <note type="comment">Siehe zur tschechischen Übersetzung auch <ref target="#kab-entry-8.07.2.04">8.07.2.04</ref> (0. Fischer).</note>
+                    <note type="comment">Siehe zur tschechischen Übersetzung auch <ref target="#kab-entry-8.07.2.04">8.07.2.04</ref> (O. Fischer).</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -11950,7 +11941,7 @@
                         Kraus</title>
                     <title level="m">Großbritannien und Deutschland. Festschrift für John W. P.
                         Bourke</title>
-                    <editor key="#kab-pers-00537">Ortwin Kuhn</editor>
+                    <editor key="#kab-pers-00537">Kuhn, Ortwin</editor>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
                     <publisher key="#kab-org-00066">Goldmann</publisher>
@@ -11973,7 +11964,7 @@
                     <author key="#kab-pers-00416">Lukács, Georg</author>
                     <title level="a">Eine Kampfschrift gegen den Krieg der Bourgeoisie
                         (1923)</title>
-                    <editor key="#kab-pers-00500">Manfred Brauneck</editor>
+                    <editor key="#kab-pers-00500">Brauneck, Manfred</editor>
                     <title level="m">Die Rote Fahne. Kritik, Theorie, Feuilleton 1918–1933</title>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
@@ -12316,7 +12307,7 @@
                     <author key="#kab-pers-00167">Kohn, Caroline</author>
                     <title level="a">Publications sur Kraus en France</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 375–377</biblScope>
 
@@ -12337,7 +12328,7 @@
                     <author key="#kab-pers-00167">Kohn, Caroline</author>
                     <title level="a">Lexique viennois dans l'œuvre de Kraus</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 315–374</biblScope>
 
@@ -12362,7 +12353,7 @@
                     <title level="a">Les lettres de Karl Kraus à Sidonie Nádherný von
                         Borutin</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 293–304</biblScope>
 
@@ -12404,7 +12395,7 @@
                     <author key="#kab-pers-00396">Jahoda, Martin</author>
                     <title level="a">Karl Kraus et son imprimeur</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 229 f.</biblScope>
 
@@ -12423,7 +12414,7 @@
                     <author key="#kab-pers-00371">Deutsch, Max</author>
                     <title level="a">Souvenirs d'un ami</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 202 f.</biblScope>
                     
@@ -12538,7 +12529,7 @@
                     <author key="#kab-pers-00092">Goldmann, Lucien</author>
                     <title level="a">Un grand polémiste</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 107–111</biblScope>
 
@@ -12555,7 +12546,7 @@
                     <author key="#kab-pers-00291">Sperber, Manès</author>
                     <title level="a">Grandeur et misère de la satire</title>
 
-                    <title level="m">L' Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L' Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 117–122</biblScope>
 
@@ -12574,7 +12565,7 @@
                     <author key="#kab-pers-00143">Jenaczek, Friedrich</author>
                     <title level="a">Le langage chez Kraus</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 128–153</biblScope>
 
@@ -12605,7 +12596,7 @@
                     <author key="#kab-pers-00273">Schick, Paul</author>
                     <title level="a">De la pensée à la création</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 185–192</biblScope>
 
@@ -12629,11 +12620,11 @@
                     <author key="#kab-pers-00414">Lenz-Medoc, Paulus</author>
                     <title level="a">Karl Kraus et les philosophes du "Brenner"</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 243–249</biblScope>
 
-                    <note type="comment">Oberflächliche, durch Stieg (7.6.02.5.5) überholte
+                    <note type="comment">Oberflächliche, durch Stieg (<ref target="#kab-entry-7.6.02.5.5">7.6.02.5.5</ref>) überholte
                         Darstellung der Wirkung Kraus' auf Wittgenstein, Ebner und Haecker.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. 3. Fortsetzung. In: Kraus-Hefte 5
@@ -12724,7 +12715,7 @@
                     <author key="#kab-pers-00467">Susini, Eugène</author>
                     <title level="a">Karl Kraus et nous</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 182–184</biblScope>
 
@@ -12743,7 +12734,7 @@
                     <author key="#kab-pers-00416">Lukács, Georg</author>
                     <title level="a">Lettre à Madame Caroline Kohn</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 206</biblScope>
 
@@ -12761,7 +12752,7 @@
                     <author key="#kab-pers-00471">Thieberger, Richard</author>
                     <title level="a">Oskar Jellinek et Karl Kraus</title>
 
-                    <title level="m">L'Herne. Karl Kraus (2.3.1)</title>
+                    <title level="m">L'Herne. Karl Kraus (<ref target="#kab-entry-2.3.1">2.3.1</ref>)</title>
 
                     <biblScope unit="page">S. 269–274</biblScope>
 
@@ -12934,7 +12925,7 @@
                     <title level="s">dtv-bibliothek</title>
                     <num type="series">6072</num>
                     
-                    <note type="comment">Gegenüber der Ausgabe von 1974 (1.1.1) ist das
+                    <note type="comment">Gegenüber der Ausgabe von 1974 (<ref target="#kab-entry-1.1.1">1.1.1</ref>) ist das
                         chronologische Verzeichnis der datierbaren Gedichte weggefallen; auch der
                         Bildteil ist sowohl durch Weglassungen wie durch Ergänzungen stark
                         verändert. Der Kommentar wurde durch neue Informationen und durch die
@@ -12951,7 +12942,7 @@
                     <num type="id">1.1.1.10</num>
                     <num type="category">1.1</num>
 
-                    <author key="#kab-pers-00336">Harry, Zohn</author>
+                    <author key="#kab-pers-00336">Zohn, Harry</author>
                     <title level="a">[Rezension von:] Karl Kraus: Briefe an Sidonie
                         Nádherný</title>
                     
@@ -13031,7 +13022,7 @@
                     <note type="comment">Betont die Parallelen zwischen Briefen und <hi rendition="#italic">Fackel</hi>,
                         die <hi rendition="#italic">Identität zwischen dem Menschen Karl Kraus und dem 'satirischen Ich'
                             der 'Fackel'</hi> (148). Die Korrekturen und Ergänzungen zum Kommentar
-                        wurden in der Neuausgabe (1.1.1.0) bereits berücksichtigt, sind daher
+                        wurden in der Neuausgabe (<ref target="#kab-entry-1.1.1.0">1.1.1.0</ref>) bereits berücksichtigt, sind daher
                         überholt.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. 4. Fortsetzung. In: Kraus-Hefte 8
@@ -13153,7 +13144,7 @@
                     <author key="#kab-pers-00271">Scheichl, Sigurd Paul</author>
                     <title level="a">Die politischen Polemiken von Karl Kraus. Am Beispiel "Hüben und Drüben"</title>
                     
-                    <editor key="#kab-pers-00508">Friedbert Aspetsberger</editor>
+                    <editor key="#kab-pers-00508">Aspetsberger, Friedbert</editor>
                     <title level="m">Staat und Gesellschaft in der österreichischen Literatur</title>
 
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
@@ -13235,8 +13226,8 @@
 
                     <author key="#kab-pers-00448">Sauermann, Eberhard</author>
                     <title level="a">Die Widmungen Georg Trakls</title>
-                    <editor key="#kab-pers-00545">Walter Weis</editor>
-                    <editor key="#kab-pers-00516"> Hans Weichselbaum</editor>
+                    <editor key="#kab-pers-00545">Weis, Walter</editor>
+                    <editor key="#kab-pers-00516">Weichselbaum, Hans</editor>
                     <title level="m">Salzburger Trakl-Symposion</title>
                     
                     <pubPlace key="#kab-place-00052">Salzburg</pubPlace>
@@ -13309,7 +13300,7 @@
                     <author key="#kab-pers-00418">Lunzer-Lindhausen, Marianne</author>
                     <title level="a">Die Fackel (1899–1936)</title>
                     
-                    <editor key="#kab-pers-00116">Heinz Dieter Fischer</editor>
+                    <editor key="#kab-pers-00116">Fischer, Heinz Dieter</editor>
                     <title level="m">Deutsche Zeitschriften des 17. bis 20. Jahrhunderts</title>
                     
                     <pubPlace key="#kab-place-00038">Pullach bei München</pubPlace>
@@ -13408,7 +13399,7 @@
                             target="#kab-entry-9.1.5">9.1.5</ref>), mit anderen journalistischen
                         Äußerungen über K. (Reich-Ranicki; Raddatz. <ref
                             target="#kab-entry-3.3.2">3.3.2</ref>; Kesten, <ref
-                            target="#kab-entry-3.3.3">3.3.3</ref>) und mit Borries (8.03.1). Die
+                            target="#kab-entry-3.3.3">3.3.3</ref>) und mit Borries (<ref target="#kab-entry-8.03.1">8.03.1</ref>). Die
                         K.-Rezeption wird als <hi rendition="#italic">Katastrophe</hi> bezeichnet: im Detail zeigen sich
                         so viele Informationsmängel, daß man <hi rendition="#italic">nur ein weitgehendes Unvermögen
                             oder gar die Weigerung, genau zuzuhören und zu lesen, konstatieren</hi>
@@ -13428,10 +13419,11 @@
                     <num type="id">0.1.6.1</num>
                     <num type="category">0.1</num>
                     
-                    <author key="#kab-pers-00451">Schlösser, Manfred</author>
+                    <author role="analytic" key="#kab-pers-00451">Schlösser, Manfred</author>
                     <title level="a">Bibliographie aller Schriften und Einzelbeiträge von Werner
-                        Kraft</title><author key="#kab-pers-00174">Werner Kraft</author>
-                    
+                        Kraft</title>
+                        
+                    <author role="monogr" key="#kab-pers-00174">Kraft, Werner </author>
                     <title level="m">Der Chandos-Brief und andere Aufsätze über Hofmannsthal</title>
                     
                     <pubPlace key="#kab-place-00014">Darmstadt</pubPlace>                    
@@ -13478,8 +13470,8 @@
                     <num type="category">0.7</num>
 
                     <author key="#kab-pers-00317">Wagenknecht, Christian</author>
-                    <title level="a">Korrektur und Klitterung. Zur Arbeitsweise von Karl
-                        Kraus</title><title level="j">Text + Kritik (2.3.2)</title>
+                    <title level="a">Korrektur und Klitterung. Zur Arbeitsweise von Karl Kraus</title>
+                    <title level="j">Text + Kritik (<ref target="#kab-entry-2.3.2">2.3.2</ref>)</title>
                     <biblScope unit="page">S. 108–115</biblScope>
                     
                     <note type="comment">Stellt die Arbeitsweise K.s am Beispiel von "Eine
@@ -13501,8 +13493,8 @@
                     <num type="category">1.1</num>
 
                     <author key="#kab-pers-00080">Pfäfflin, Friedrich</author>
-                    <title level="a">Karl Kraus und Arnold Schönberg. Fragmente einer
-                        Beziehung</title><title level="j">Text + Kritik (2.3.2)</title>
+                    <title level="a">Karl Kraus und Arnold Schönberg. Fragmente einer Beziehung</title>
+                    <title level="j">Text + Kritik (<ref target="#kab-entry-2.3.2">2.3.2</ref>)</title>
                     <biblScope unit="page">S. 127–144</biblScope>
                     
                     <note type="comment">Stellt aufgrund aller bisher bekannten Dokumente, darunter
@@ -13541,8 +13533,8 @@
                     <num type="category">1.3</num>
 
                     <author key="#kab-pers-00423">Mitscherlich-Nielsen, Margarete</author>
-                    <title level="a">Sittlichkeit und Kriminalität. Psychoanalytische Bemerkungen zu
-                        Karl Kraus</title><title level="j">Text + Kritik (2.3.2)</title>
+                    <title level="a">Sittlichkeit und Kriminalität. Psychoanalytische Bemerkungen zu Karl Kraus</title>
+                    <title level="j">Text + Kritik (<ref target="#kab-entry-2.3.2">2.3.2</ref>)</title>
                     <biblScope unit="page">S. 21– 38</biblScope>
                     
                     <note type="comment">Versuch einer psychoanalytischen Darstellung von K.s
@@ -13566,8 +13558,8 @@
                     <num type="category">2.2</num>
 
                     <author key="#kab-pers-00284">Simon, Dietrich</author>
-                    <title level="a">Literatur und Verantwortung. Zur Aphoristik und Lyrik von Karl
-                        Kraus</title><title level="j">Text + Kritik (2.3.2)</title>
+                    <title level="a">Literatur und Verantwortung. Zur Aphoristik und Lyrik von Karl Kraus</title>
+                    <title level="j">Text + Kritik (<ref target="#kab-entry-2.3.2">2.3.2</ref>)</title>
                     <biblScope unit="page">S. 88–107</biblScope>
                     
                     <note type="comment">Identisch mit <ref target="#kab-entry-2.2.16">2.2.16</ref>.</note>
@@ -13602,9 +13594,8 @@
                     <num type="category">3.1</num>
 
                     <author key="#kab-pers-00485">Wollschläger, Hans</author>
-                    <title level="a">Die Instanz K. K. oder Unternehmungen gegen die Ewigkeit des
-                        Wiederkehrenden Gleichen</title><title level="j">Text + Kritik
-                        (2.3.2)</title>
+                    <title level="a">Die Instanz K. K. oder Unternehmungen gegen die Ewigkeit des Wiederkehrenden Gleichen</title>
+                    <title level="j">Text + Kritik (<ref target="#kab-entry-2.3.2">2.3.2</ref>)</title>
                     <biblScope unit="page">S. 5–20</biblScope>
                     
                     <note type="comment">Sehr engagierter Essay, mit wichtigen Überlegungen zur
@@ -13679,8 +13670,8 @@
                     <num type="category">5.2</num>
 
                     <author key="#kab-pers-00254">Riha, Karl</author>
-                    <title level="a">'Heiraten' in der "Fackel". Zu einem Zeitungs-Zitat-Typus bei
-                        Karl Kraus</title><title level="j">Text + Kritik (2.3.2)</title>
+                    <title level="a">'Heiraten' in der "Fackel". Zu einem Zeitungs-Zitat-Typus bei Karl Kraus</title>
+                    <title level="j">Text + Kritik (<ref target="#kab-entry-2.3.2">2.3.2</ref>)</title>
                     <biblScope unit="page">S. 116–126</biblScope>
                     
                     <note type="comment">Zeigt am Beispiel von in der "Fackel" zitierten
@@ -13798,8 +13789,8 @@
                     <num type="category">7.4</num>
 
                     <author key="#kab-pers-00403">Knepler, Georg</author>
-                    <title level="a">Karl Kraus und die Bürgerwelt</title><title level="j">Text +
-                        Kritik (2.3.2)</title>
+                    <title level="a">Karl Kraus und die Bürgerwelt</title>
+                    <title level="j">Text + Kritik (<ref target="#kab-entry-2.3.2">2.3.2</ref>)</title>
                     <biblScope unit="page">S. 58–87</biblScope>
                     
                     <note type="comment">Um einige Stellen – Erinnerungen an die Gestaltung der
@@ -13848,8 +13839,8 @@
                     <num type="category">7.6</num>
 
                     <author key="#kab-pers-00405">Kosler, Hans Christian</author>
-                    <title level="a">Karl Kraus und die Wiener Moderne</title><title level="j">Text
-                        + Kritik (2.3.2)</title>
+                    <title level="a">Karl Kraus und die Wiener Moderne</title>
+                    <title level="j">Text + Kritik (<ref target="#kab-entry-2.3.2">2.3.2</ref>)</title>
                     <biblScope unit="page">S. 39–57</biblScope>
                     
                     <note type="comment">Analysiert weniger die Auseinandersetzung K.s mit den
@@ -13870,7 +13861,7 @@
 
                     <author key="#kab-pers-00008">Arntzen, Helmut</author>
                     <title level="a">Karl Kraus als Kritiker des Fin de siècle</title>
-                    <editor key="#kab-pers-00014">Roger Bauer</editor>
+                    <editor key="#kab-pers-00014">Bauer, Roger</editor>
                     <editor>et al.</editor>
                     <title level="m">Fin de siècle. Zu Literatur und Kunst der
                         Jahrhundertwende</title>
@@ -14107,8 +14098,8 @@
                     <num type="category">9.1</num>
 
                     <author key="#kab-pers-00071">Fischer, Jens Malte</author>
-                    <title level="a">Affe oder Dalai Lama? Kraus-Gegner gestern und
-                        heute</title><title level="j">Text + Kritik (2.3.2)</title>
+                    <title level="a">Affe oder Dalai Lama? Kraus-Gegner gestern und heute</title>
+                    <title level="j">Text + Kritik (<ref target="#kab-entry-2.3.2">2.3.2</ref>)</title>
                     <biblScope unit="page">S. 145–157</biblScope>
                     
                     <note type="comment">Präsentiert einige ältere, wenig bekannte Polemiken gegen
@@ -14128,7 +14119,7 @@
 
                     <author key="#kab-pers-00484">Wittgenstein, Ludwig</author>
                     <title level="m">Vermischte Bemerkungen</title>
-                    <editor key="#kab-pers-00509">Georg Henrik von Wright</editor>
+                    <editor key="#kab-pers-00509">Wright, Georg Henrik von</editor>
                     
                     <pubPlace key="#kab-place-00019">Frankfurt</pubPlace>
                     <publisher key="#kab-org-00165">Suhrkamp</publisher>
@@ -14529,7 +14520,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00416">Lukács, Georg</author>
                     <title level="a">Ausschnitte aus den Briefen von Georg Lukács an Cesare
                         Cases</title>
-                    <editor key="#kab-pers-00525">Ilona T. Erdélyi</editor>
+                    <editor key="#kab-pers-00525">Erdélyi, Ilona T.</editor>
                     <title level="m">Literatur und Literaturgeschichte in Österreich</title>
                     
                     <pubPlace key="#kab-place-00069">Budapest</pubPlace>
@@ -14736,8 +14727,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <title level="a">"Der Brenner" als Kontext zur Lyrik Georg Trakls</title>
                     <title level="m">Die Andere Welt. Aspekte der österreichischen Literatur des 19.
                         und 20. Jahrhunderts. Festschrift für Hellmuth Himmel</title>
-                    <editor key="#kab-pers-00532">Kurt Bartsch</editor>
-                    <editor key="#kab-pers-00505">Dietmar Goltschnigg</editor>
+                    <editor key="#kab-pers-00532">Bartsch, Kurt</editor>
+                    <editor key="#kab-pers-00505">Goltschnigg, Dietmar</editor>
                     <editor>et al.</editor>
                     
                     <pubPlace key="#kab-place-00008">Bern</pubPlace>
@@ -14782,7 +14773,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00468">Szabó, János</author>
                     <title level="a">Karl Kraus und Frigyes Karinthy. Parallelen und
                         Ähnlichkeiten</title>
-                    <editor key="#kab-pers-00525">Ilona T. Erdélyi</editor>
+                    <editor key="#kab-pers-00525">Erdélyi, Ilona T.</editor>
                     <title level="m">Literatur und Literaturgeschichte in Österreich</title>
                     
                     <pubPlace key="#kab-place-00069">Budapest</pubPlace>
@@ -14871,7 +14862,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <biblScope unit="page">XVI + 1162 S.</biblScope>
                     
                     <note type="comment">Bezeichnet 191–196 die Nestroy-Forschung, die sich an K.
-                        anschließt,.als Irrweg, da K. – dessen "Nestroy und die Nachwelt" nach den
+                        anschließt, als Irrweg, da K. – dessen "Nestroy und die Nachwelt" nach den
                         ersten Ausgaben und Biografien erschienen ist – Nestroy enthistorisiert und
                         in einen Mythos vom Wiener Shakespeare (196) verwandelt habe; der
                         Nestroy-Aufsatz sei im Kern das Pamphlet eines reaktionären Autors gegen die
@@ -14896,7 +14887,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     
                     <author role="monogr" key="#kab-pers-00433">Polgar Alfred</author>
                     <title level="m">Taschenspiegel</title>
-                    <editor key="#kab-pers-00479">Ulrich Weinzierl</editor>
+                    <editor key="#kab-pers-00479">Weinzierl, Ulrich</editor>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
                     <publisher key="#kab-org-00112">Löcker</publisher><date when="1979">1979</date>
@@ -15137,7 +15128,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00254">Riha, Karl</author>
                     <title level="a">Den Krieg photographieren</title>
-                    <editor key="#kab-pers-00531">Klaus Vondung</editor>
+                    <editor key="#kab-pers-00531">Vondung, Klaus</editor>
                     <title level="m">Kriegserlebnis. Der Erste Weltkrieg in der literarischen
                         Gestaltung und symbolischen Deutung der Nationen</title>
                     
@@ -15196,9 +15187,9 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <title level="a">Die Norm des Tribuns. Bemerkungen zu Karl Kraus'
                         Sprachverständnis</title><title level="m">Standard und Dialekt. Festschrift
                         für Heinz Rupp</title>
-                    <editor key="#kab-pers-00519">Heinrich Löffler</editor>
-                    <editor key="#kab-pers-00529">Karl Pestalozzi</editor>
-                    <editor key="#kab-pers-00535"> Martin Stern</editor>
+                    <editor key="#kab-pers-00519">Löffler, Heinrich</editor>
+                    <editor key="#kab-pers-00529">Pestalozzi, Karl</editor>
+                    <editor key="#kab-pers-00535">Stern, Martin</editor>
                     
                     <pubPlace key="#kab-place-00008">Bern</pubPlace>
                     <publisher key="#kab-org-00058">Francke</publisher><date when="1979">1979</date>
@@ -15230,7 +15221,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00071">Fischer, Jens Malte</author>
                     <title level="a">Das technoromantische Abenteuer. Der erste Weltkrieg im
                         Widerschein der FACKEL</title>
-                    <editor key="#kab-pers-00531">Klaus Vondung</editor>
+                    <editor key="#kab-pers-00531">Vondung, Klaus</editor>
                     <title level="m">Kriegserlebnis. Der Erste Weltkrieg in der literarischen
                         Gestaltung und symbolischen Deutung der Nationen</title>
                     
@@ -15257,8 +15248,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <title level="a">Karl Kraus und der große Kahn. Eine Reminiszenz / Zugleich ein
                         Geburtstagsbrief an Erich Heller</title><title level="m">Versuche zu Goethe.
                         Festschrift für Erich Heller</title>
-                    <editor key="#kab-pers-00543">Volker Dürr</editor>
-                    <editor key="#kab-pers-00513"> Géza von Molnár</editor>
+                    <editor key="#kab-pers-00543">Dürr, Volker</editor>
+                    <editor key="#kab-pers-00513">Molnár, Géza von</editor>
                     
                     <pubPlace key="#kab-place-00025">Heidelberg</pubPlace>
                     <publisher key="#kab-org-00163">Stiehm</publisher><date when="1976">1976</date>
@@ -15281,8 +15272,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00351">Avery, George C.</author>
                     <title level="a">The Unpublished Correspondence between Herwarth Walden and Karl
                         Kraus</title>
-                    <editor key="#kab-pers-00511">Gertrud Bauer Pickar</editor>
-                    <editor key="#kab-pers-00527"> Karl Eugene Webb</editor>
+                    <editor key="#kab-pers-00511">Bauer Pickar, Gertrud</editor>
+                    <editor key="#kab-pers-00527">Webb, Karl Eugene</editor>
                     <title level="m">Expressionism Reconsidered. Relationships and
                         Affinities</title>
                     
@@ -15314,7 +15305,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00397">Kajtár, Mária</author>
                     <title level="a">Die Fackel. Die Zeitschrift von Karl Kraus</title>
-                    <editor key="#kab-pers-00525">Ilona T. Erdélyi</editor>
+                    <editor key="#kab-pers-00525">Erdélyi, Ilona T.</editor>
                     <title level="m">Literatur und Literaturgeschichte in Österreich. Sondernummer
                         der Zeitschrift Helikon</title>
                     
@@ -15340,7 +15331,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00374">Döblin, Alfred</author>
                     <title level="a">[Karl Kraus]</title>
 
-                    <editor key="#kab-pers-00492">Jochen Meyer</editor>
+                    <editor key="#kab-pers-00492">Meyer, Jochen</editor>
                     <title level="m">Alfred Döblin</title>
 
                     <date when="1978">1978</date>
@@ -15429,7 +15420,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author role="monogr" key="#kab-pers-00213">Musil, Robert</author>
                     <title level="m">Gesammelte Werke in 9 Bänden. Band 9: Kritik</title>
-                    <editor key="#kab-pers-00001">Adolf Frisé</editor>
+                    <editor key="#kab-pers-00001">Frisé, Adolf</editor>
 
                     <pubPlace key="#kab-place-00050">Reinbek</pubPlace>
                     <publisher key="#kab-org-00143">Rowohlt Taschenbuchverlag</publisher>
@@ -15451,7 +15442,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00336">Zohn, Harry</author>
                     <title level="a">Karl Kraus im Bewußtsein österreichischer Schriftsteller der
                         Gegenwart</title>
-                    <editor key="#kab-pers-00546">Wolfgang Paulsen</editor>
+                    <editor key="#kab-pers-00546">Paulsen, Wolfgang</editor>
                     <title level="m">Österreichische Gegenwart. Die moderne Literatur und ihr
                         Verhältnis zur Tradition</title>
                     
@@ -15485,7 +15476,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     
                     <author role="monogr" key="#kab-pers-00262">Roth, Joseph</author>
                     <title level="m">Werke. 4. Band</title>
-                    <editor key="#kab-pers-00122">Hermann Kesten</editor>
+                    <editor key="#kab-pers-00122">Kesten, Hermann</editor>
                     
                     <pubPlace key="#kab-place-00028">Köln</pubPlace>
                     <publisher key="#kab-org-00089">Kiepenheuer &amp; Witsch</publisher>
@@ -15670,7 +15661,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00047">Daviau, Donald G.</author>
                     <title level="a">Karl Kraus in English Translation</title>
-                    <editor key="#kab-pers-00462">Murray H. Sherman</editor>
+                    <editor key="#kab-pers-00462">Sherman, Murray H.</editor>
                     <title level="m">Psychoanalysis and Old Vienna: Freud, Reik, Schnitzler,
                         Kraus</title>
                     
@@ -15798,7 +15789,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00450">Schick, Sophie</author>
                     <title level="a">Vorwort</title>
-                    <editor key="#kab-pers-00358">Martina Bilke</editor>
+                    <editor key="#kab-pers-00358">Bilke, Martina</editor>
                     <title level="m">Zeitgenossen der "Fackel"</title>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
@@ -15826,7 +15817,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <title level="a">Karl Kraus &amp; a Period-Piece Love</title>
                     
                     <title level="j">Encounter</title>
-                    <num>44. Nr. 1.Januar</num>
+                    <num>44. Nr. 1. Januar</num>
                     <date when="1975">1975</date>
                     
                     <biblScope unit="page">S. 59–61</biblScope>
@@ -15943,7 +15934,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00392">Heckmann, Herbert</author>
                     <title level="a">Fehlt uns heute ein Karl Kraus?</title>
-                    <editor key="#kab-pers-00425">Birgitta Mogge (Bearbeiterin)</editor>
+                    <editor key="#kab-pers-00425">Mogge, Birgitta  (Bearbeiterin)</editor>
                     <title level="m">Die Sprachnorm-Diskussion in Presse, Hörfunk und
                         Fernsehen</title>
                     
@@ -16017,7 +16008,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <note type="comment">Die dogmatisch marxistische Arbeit, im einzelnen wie im
                         gesamten fehlerhaft und K. gegenüber verständnislos, beschäftigt sich nur
                         auf einem Viertel ihres Raums mit K.s Kritik am nationalsozialistischen
-                        Sprachgebrauch (etwa ab 91).Sie ist viel mehr daran interessiert, K. auf
+                        Sprachgebrauch (etwa ab 91). Sie ist viel mehr daran interessiert, K. auf
                         eine allgemeine Formel zu bringen, die in einer ihrer Fassungen lautet: "Die
                         Rücknahme des Privaten aus dem Gesellschaftlichen, wie sie in Kraus' Satire
                         durchgehend zu finden ist, leugnet die menschliche Natur in ihrem
@@ -16087,7 +16078,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <num type="id">7.4.3.15</num>
                     <num type="category">7.4</num>
                     
-                    <author key="#kab-pers-00356">Bernhard Denscher, Red.</author>
+                    <editor key="#kab-pers-00356">Denscher, Bernhard</editor> <!--editor wurde für "Red." gesetzt, siehe auch https://search.onb.ac.at/primo-explore/fulldisplay?docid=ONB_alma21253755290003338&context=L&vid=ONB&lang=de_DE&search_scope=ONB_gesamtbestand&adaptor=Local%20Search%20Engine&tab=default_tab&query=any,contains,Tagebuch%20der%20Stra%C3%9Fe.%20Geschichte%20in%20Plakaten&mode=basic -->
                     <title level="m">Tagebuch der Straße. Geschichte in Plakaten</title>
                     <editor key="#kab-org-00161"> Wiener Stadt- und Landesbibliothek</editor>
                     
@@ -16188,7 +16179,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <num type="id">8.10.8</num>
                     <num type="category">8.10</num>
 
-                    <author key="#kab-pers-00466"> Stremmel, Jochen</author>
+                    <author key="#kab-pers-00466">Stremmel, Jochen</author>
                     <title level="m">"Dritte Walpurgisnacht". Über einen Text von Karl Kraus</title>
                     
                     <pubPlace key="#kab-place-00009">Bonn</pubPlace>
@@ -16361,7 +16352,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                         über das Publikum K.s (103–108), sind sehr vorsichtig und insgesamt wenig
                         befriedigend; der Wert des Buchs liegt eindeutig in der Materialsammlung.
                         Wichtig der Abschnitt über das Klima in K.s Vorlesungen (70–76). Vgl. die
-                        Rezension von Stieg, in: Austriaca Nr. 15.Rouen 1982. 207 f.</note>
+                        Rezension von Stieg, in: Austriaca Nr. 15. Rouen 1982. 207 f.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. 10. Fortsetzung. In: Kraus-Hefte 28
                         (Oktober 1983).</note>
@@ -16484,7 +16475,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <biblScope unit="page">S. 451–459</biblScope>
                     
                     <note type="comment">Analysiert die in Wittgensteins "Vermischten Bemerkungen"
-                        (KAB 10/11,9.2.14) enthaltenen Äußerungen über K., auch jene, in denen
+                        (KAB 10/11, <ref target="#kab-entry-9.2.14">9.2.14</ref>) enthaltenen Äußerungen über K., auch jene, in denen
                         K. nicht genannt, aber wahrscheinlich gemeint ist.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. 10. Fortsetzung. In: Kraus-Hefte 28
@@ -16512,7 +16503,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <num type="series">10275</num>
                     
                     <note type="comment"> 333–346 – zwischen Auernheimer und Musil – über K.s Werk
-                        vor 1914,1016–1023 über seine Reaktion auf den Ersten Weltkrieg. Zahlreiche
+                        vor 1914, 1016–1023 über seine Reaktion auf den Ersten Weltkrieg. Zahlreiche
                         wenig belangvolle Einzelerwähnungen (Register!) dokumentieren vor allem K.s
                         literarische Beziehungen. Die Darstellung von K.s Werk, dem gegenüber
                         Lehnert Distanz wahrt, ist eher anekdotisch und bringt kaum etwas Neues,
@@ -16664,21 +16655,21 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                         Passagen mehr ein Buch über die Zeit als über K., zu dem es aber sehr präzis
                         immer wieder zurückführt. Überzeugend wird durch den Vergleich mit
                         zahlreichen parallelen Erscheinungen nachgewiesen, daß K. <hi rendition="#italic">in seiner
-                            Sexualtheorie und in seinem Bild von der Frau den Obsessionen, die die
-                            modernen Bewegungen herauskristallisierten, eng verbunden</hi> gewesen
+                        Sexualtheorie und in seinem Bild von der Frau den Obsessionen, die die
+                        modernen Bewegungen herauskristallisierten, eng verbunden</hi> gewesen
                         ist (210). Ein weiterer wesentlicher Gesichtspunkt ist, daß für K., anders
                         als für die Wiener Moderne, <hi rendition="#italic">die Beibehaltung sauberer Polaritäten, nicht
-                            die Vermittlung, Vertauschung und Verwischung der Gegensätze</hi>
-                        Lebens- und Denkprinzip gewesen ist (207, ähnlich u. a. 40, 163).Wichtig der
+                        die Vermittlung, Vertauschung und Verwischung der Gegensätze</hi>
+                        Lebens- und Denkprinzip gewesen ist (207, ähnlich u. a. 40, 163). Wichtig der
                         dritte Teil mit ausführlichen Überlegungen zur erotischen Metaphorik, in der
                         K. seine Sprachauffassung darstellt, und zu ihrem Zusammenhang mit seinem
                         Bild von der Frau. Wichtige Einzelerkenntnisse betreffen u. a. die
                         Berührungen mit Freud in der Phase von "Sittlichkeit und Kriminalität"(118
                         ff.), die Bedeutung <hi rendition="#italic">einer maskulin orientierten, antimodernen
-                            Zeitströmung</hi> für K. (153), sein Partizipieren an anarchistischen
+                        Zeitströmung</hi> für K. (153), sein Partizipieren an anarchistischen
                         Tendenzen (165), die Entwicklung seiner Aphoristik (190) usw. Insgesamt ein
-                        sehr gewichtiger Beitrag zur K.-Forschung. Vgl. die Rezensionen von Gerald
-                        Stieg in: Austriaca (Rouen) Nr. 15.<date>1982.</date>S. 209 f., und von
+                        sehr gewichtiger Beitrag zur K.-Forschung.<lb/>
+                        Vgl. die Rezensionen von Gerald Stieg in: Austriaca (Rouen) Nr. 15. <date>1982.</date>S. 209 f., und von
                         Hansgeorg Schmidt-Bergmann in: Das Argument – Beiheft 83: Rezensionen.
                         Berlin (W) 1983. S. 101.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
@@ -16742,7 +16733,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                         Theaterstücke: Goethe, Shakespeare, Gogol, Nestroy usw</title>
                     
                     <title level="j">Salzburger Nachrichten</title>
-                    <num>13./14.Juni</num>
+                    <num>13./14. Juni</num>
                     <date when="1981">1981</date>
                     
                     <biblScope unit="page">S. 19</biblScope>
@@ -16795,7 +16786,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     
                     <note type="comment">Rezensiert Roger Lewinters Übersetzung von K.s Aphorismen
                         ins Französische (1975) und die Übersetzungen im K. Band von "L'Herne"
-                        (1975. KAB2.3.1), betont besonders Probleme der Kommentierung.</note>
+                        (1975, KAB <ref target="#kab-entry-2.3.1">2.3.1</ref>), betont besonders Probleme der Kommentierung.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. 11. Fortsetzung. In: Kraus-Hefte 29
                         (Januar 1984).</note>
@@ -16866,7 +16857,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author role="monogr" key="#kab-pers-00181">Kuh, Anton</author>
                     <title level="m">Luftlinien. Feuilletons, Essays und Publizistik</title>
-                    <editor key="#kab-pers-00522">Ruth Greuner</editor>
+                    <editor key="#kab-pers-00522">Greuner, Ruth</editor>
                     
                     <pubPlace key="#kab-place-00006">Berlin (DDR)</pubPlace>
                     <publisher key="#kab-org-00179">Volk und Welt</publisher>
@@ -16891,7 +16882,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00440">Rogers, Michael Anthony</author>
                     <title level="a">"Dies Österreich ist eine kleine Welt"</title>
-                    <editor key="#kab-pers-00363">Peter Branscombe</editor>
+                    <editor key="#kab-pers-00363">Branscombe, Peter</editor>
                     <title level="m">Austrian Life and Literature 1780–1938</title>
                     
                     <pubPlace key="#kab-place-00074">Edinburgh</pubPlace>
@@ -17027,7 +17018,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00435">Pynsent, Robert</author>
                     <title level="a">The Last Days of Austria: Hašek and Kraus</title>
                     
-                    <editor key="#kab-pers-00523">Holger Klein</editor>
+                    <editor key="#kab-pers-00523">Klein, Holger</editor>
                     <title level="m">The First World War in Fiction. A Collection of Critical
                         Essays</title>
                     <edition>2. Aufl.</edition>
@@ -17111,9 +17102,9 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                         Blechschmiede", Karl Kraus, "Die letzten Tage der Menschheit" – ein
                         Vergleich</title>
 
-                    <editor key="#kab-pers-00518">Hans-Peter Bayerdörfer</editor>
-                    <editor key="#kab-pers-00528">Karl Otto Conrady</editor>
-                    <editor key="#kab-pers-00520">Helmut Schanze</editor>
+                    <editor key="#kab-pers-00518">Bayerdörfer, Hans-Peter</editor>
+                    <editor key="#kab-pers-00528">Conrady, Karl Otto</editor>
+                    <editor key="#kab-pers-00520">Schanze, Helmut</editor>
                     <title level="m">Literatur und Theater im Wilhelminischen Zeitalter [Festschrift
                         für Hans Schwerte]</title>
 
@@ -17233,8 +17224,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <title level="a">Some Depictions of the First World War in Austrian
                         Drama</title>
 
-                    <editor key="#kab-pers-00503">Brian Oliver Murdoch</editor>
-                    <editor key="#kab-pers-00534">Mark G. Ward</editor>
+                    <editor key="#kab-pers-00503">Murdoch, Brian Oliver</editor>
+                    <editor key="#kab-pers-00534">Ward, Mark G.</editor>
                     <title level="m">Studies in Modern Austrian Literature</title>
 
                     <pubPlace key="#kab-place-00076">Glasgow</pubPlace>
@@ -17269,7 +17260,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                         gelebt". Notizen zu den Ähnlichkeiten zwischen Karl Kraus' "Die letzten Tage
                         der Menschheit" und Otto Nebels "Zuginsfeld"</title>
 
-                    <editor key="#kab-pers-00052">Jörg Drews</editor>
+                    <editor key="#kab-pers-00052">Drews, Jörg</editor>
                     <title level="m">Das Tempo dieser Zeit ist keine Kleinigkeit. Zur Literatur um 1918</title>
 
                     <pubPlace key="#kab-place-00037">München</pubPlace>
@@ -17506,7 +17497,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     
                     <note type="comment">Verzeichnet Personen- und Ortsnamen sowie Titel von K.
                         erwähnter musikalischer und literarischer Werke. Geht gelegentlich über das
-                        Register der Krolop-Ausgabe (8.07.4.1) hinaus. Ergänzt durch erläuternde
+                        Register der Krolop-Ausgabe (<ref target="#kab-entry-8.07.4.1">8.07.4.1</ref>) hinaus. Ergänzt durch erläuternde
                         Anmerkungen (Fußnoten) im fortlaufenden Text. In Einzelheiten
                         fehlerhaft.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
@@ -17592,7 +17583,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00430">Obermaier, Walter</author>
                     <title level="a">Karl Kraus</title>
-                    <editor key="#kab-pers-00540">Robert Waissenberger</editor>
+                    <editor key="#kab-pers-00540">Waissenberger, Robert</editor>
                     <title level="m">Wien. 1870–1930. Traum und Wirklichkeit</title>
                     
                     <pubPlace key="#kab-place-00052">Salzburg</pubPlace>
@@ -17746,8 +17737,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00179">Krolop, Kurt</author>
                     <title level="a">Ebenbild und Gegenbild. Goethe und "Goethes Volk" bei Karl
                         Kraus</title>
-                    <editor key="#kab-pers-00501">Antal Mádl</editor>
-                    <editor key="#kab-pers-00533"> László Tarnói</editor>
+                    <editor key="#kab-pers-00501">Mádl, Antal</editor>
+                    <editor key="#kab-pers-00533">Tarnói, László</editor>
                     <title level="m">Goethe-Studien. Zum 150. Todestag des Dichters</title>
                     
                     <pubPlace key="#kab-place-00069">Budapest</pubPlace>
@@ -17862,8 +17853,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00304">Timms, Edward</author>
                     <title level="a">Hofmannsthal, Kraus and the THEATRUM MUNDI</title>
                     
-                    <editor key="#kab-pers-00544">W. E. Yuill</editor>
-                    <editor key="#kab-pers-00538"> Patricia Howe</editor>
+                    <editor key="#kab-pers-00544">Yuill, W. E.</editor>
+                    <editor key="#kab-pers-00538">Howe, Patricia</editor>
                     <title level="m">Hugo von Hofmannsthal (1874–1929). Commemorative Essays</title>
                     
                     <pubPlace key="#kab-place-00033">London</pubPlace>
@@ -17891,7 +17882,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00317">Wagenknecht, Christian</author>
                     <title level="a">"A proposito del Girotondo". Karl Kraus e Arthur
                         Schnitzler</title>
-                    <editor key="#kab-pers-00512">Giuseppe Farese</editor>
+                    <editor key="#kab-pers-00512">Farese, Giuseppe</editor>
                     <title level="m">Arthur Schnitzler e il suo tempo</title>
                     
                     <pubPlace key="#kab-place-00034">Mailand</pubPlace>
@@ -17946,8 +17937,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00039">Carr, Gilbert J.</author>
                     <title level="a">Karl Kraus and Sigmund Freud</title>
-                    <editor key="#kab-pers-00039">GJ</editor>
-                    <editor key="#kab-pers-00506"> Eda Sagarra</editor>
+                    <editor key="#kab-pers-00039">Carr, Gilbert J.</editor>
+                    <editor key="#kab-pers-00506">Sagarra, Eda</editor>
                     <title level="m">Irish Studies in Modern Austrian Literature</title>
                     
                     <pubPlace key="#kab-place-00072">Dublin</pubPlace>
@@ -17974,7 +17965,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <num type="category">8.02</num>
 
                     <author key="#kab-pers-00388">Hall, Murray G.</author>
-                    <author key="#kab-pers-00389">Franz Kadrnoska</author>
+                    <author key="#kab-pers-00389">Kadrnoska, Franz </author>
                     <author>u. a.</author>
                     <title level="m">Die Muskete. Kultur- und Sozialgeschichte im Spiegel einer
                         satirisch-humoristischen Zeitschrift 1905–1941</title>
@@ -18109,7 +18100,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00179">Krolop, Kurt</author>
                     <title level="a">Klopstock und Karl Kraus</title>
-                    <editor key="#kab-pers-00517">Hans-Georg Werner</editor>
+                    <editor key="#kab-pers-00517">Werner, Hans-Georg</editor>
                     <title level="m">Friedrich Gottlieb Klopstock. Werk und Wirkung.
                         Wissenschaftliche Konferenz der Martin-Luther-Universität Halle-Wittenberg
                         im Juli 1974</title>
@@ -18235,7 +18226,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     
                     <note type="comment">Ausführlicher Archiv-Bericht über K. betreffende
                         Materialien aus dem Nachlaß von Albert Bloch (Brenner-Archiv, Innsbruck).
-                        Informiert über Bloch selbst,über seine Briefpartner (u.a. Werner Kraft,
+                        Informiert über Bloch selbst, über seine Briefpartner (u.a. Werner Kraft,
                         Sidonie Nádherný, Mechtilde Lichnowsky) und vor allem über zahlreiche
                         Leben und Werk von K. erhellende Briefstellen. Über K. entstand zwischen
                         diesen Menschen eine geistige Verbindung eigener Art.</note>
@@ -18332,13 +18323,13 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <num type="id">4.6</num>
                     <num type="category">4</num>
 
-                    <author key="#kab-pers-00297">Gerald Stieg</author>
+                    <author key="#kab-pers-00297">Stieg Gerald</author>
                     <title level="a">Ferdinand Ebners Kulturkritik. Am Beispiel der Salzburger
                         Festspiele</title>
-                    <editor key="#kab-pers-00208">Walter Methlagl</editor>
-                    <editor key="#kab-pers-00539">Peter Kampits</editor>
-                    <editor key="#kab-pers-00504">Christoph König</editor>
-                    <editor key="#kab-pers-00507">Franz Josef Brandfellner</editor>
+                    <editor key="#kab-pers-00208">Methlagl, Walter</editor>
+                    <editor key="#kab-pers-00539">Kampits, Peter</editor>
+                    <editor key="#kab-pers-00504">König, Christoph</editor>
+                    <editor key="#kab-pers-00507">Brandfellner, Franz Josef</editor>
                     <title level="m">Gegen den Traum vom Geist. Ferdinand Ebner. Beiträge zum
                         Symposion Gablitz 1981</title>
                     
@@ -18386,7 +18377,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <note type="comment">Zusammenfassende Übersicht über Themen von K.s
                         Pressekritik, die über viele Kritiker des bürgerlichen Journalismus
                         hinausgehe (160). Behandelt besonders(158 ff.) den Brief Rosa Luxemburgs und
-                        seine Aufnahme in der "Fackel".Wenig ergiebig.</note>
+                        seine Aufnahme in der "Fackel". Wenig ergiebig.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. 14. Fortsetzung. In: Kraus-Hefte 37
                         (Januar 1986).</note>
@@ -18435,7 +18426,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <note type="comment">Die Qualität der Bezugnahmen K.s auf Schopenhauer läßt
                         dessen Bedeutung für die "Fackel" ahnen. Die Vorbild-Beziehung K.s zu
                         Schopenhauer wurzelt im sprachkünstlerischen Bereich, mehr jedenfalls als im
-                        philosophischen (85).Obwohl Adamy sieht, daß K.s pessimistische
+                        philosophischen (85). Obwohl Adamy sieht, daß K.s pessimistische
                         Äußerungen in keinem Gedankensystem fundiert sind (88), neigt er im
                         einzelnen doch dazu, K. als Philosophen zu betrachten. Doch der Nachweis
                         zahlreicher Parallelen ist wertvoll, ebenso eine Reihe anregender Gedanken zu
@@ -18454,7 +18445,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <num type="category">0.2</num>
                     
                     <author key="#kab-pers-00417">Lunzer, Heinz</author>
-                    <author key="#kab-pers-00271" role="collaborator">Sigurd Paul Scheichl</author>
+                    <author key="#kab-pers-00271" role="collaborator">Scheichl, Sigurd Paul</author>
                     <title level="m">Karl Kraus 1874–1936. Katalog einer Ausstellung des
                         Bundesministeriums für Auswärtige Angelegenheiten</title>
                    
@@ -18613,7 +18604,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00295">Stern, Joseph Peter</author>
                     <title level="a">Karl Kraus. Sprache und Moralität</title>
-                    <editor key="#kab-pers-00229">Alfred Pfabigan</editor>
+                    <editor key="#kab-pers-00229">Pfabigan, Alfred</editor>
                     <title level="m">Ornament und Askese im Zeitgeist des Wien der
                         Jahrhundertwende</title>
                     
@@ -18729,7 +18720,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <note type="comment">Weniger eine Darstellung von Weiningers Denken als des
                         "Falls" Weininger, indem K. eine große Rolle spielt: seine intellektuelle
                         Bürgschaft (221) habe für den Erfolg Weiningers ausschlaggebende Bedeutung
-                        gehabt (vgl. auch 147).Zusammenhängend wird K.s Weininger-Rezeption und K.s
+                        gehabt (vgl. auch 147). Zusammenhängend wird K.s Weininger-Rezeption und K.s
                         Eintreten für Weininger auf 147–154 behandelt, wobei die Positionen K.s
                         nicht immer sehr differenziert dargestellt werden. K.s Vorliebe für
                         "Geschlecht und Charakter"hänge mit der darin enthaltenen paradoxen Mischung
@@ -18775,8 +18766,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00378">Frei, Norbert</author>
                     <title level="a">Karl Kraus und das Jahr 1934</title>
-                    <editor key="#kab-pers-00530">Klaus Amann</editor>
-                    <editor key="#kab-pers-00355"> Albert Berger</editor>
+                    <editor key="#kab-pers-00530">Amann, Klaus</editor>
+                    <editor key="#kab-pers-00355">Berger, Albert</editor>
                     <title level="m">Österreichische Literatur der dreißiger Jahre</title>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
@@ -18810,7 +18801,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author role="monogr" key="#kab-pers-00181">Kuh, Anton</author>
                     <title level="m">Luftlinien. Feuilletons. Essays und Publizistik</title>
-                    <editor key="#kab-pers-00522">Ruth Greuner</editor>
+                    <editor key="#kab-pers-00522">Greuner, Ruth</editor>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
                     <publisher key="#kab-org-00112">Löcker</publisher>
@@ -18836,8 +18827,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00297">Stieg, Gerald</author>
                     <title level="a">Otto Weiningers "Blendung". Weininger, Karl Kraus und der
                         Brenner-Kreis</title>
-                    <editor key="#kab-pers-00411">Jacques Le Ride</editor>
-                    <editor key="#kab-pers-00536"> Norbert Leser</editor>
+                    <editor key="#kab-pers-00411">Le Ride, Jacques</editor>
+                    <editor key="#kab-pers-00536">Leser, Norbert</editor>
                     <title level="m">Otto Weininger. Werk und Wirkung</title>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
@@ -18915,8 +18906,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <author key="#kab-pers-00039">Carr, Gilbert J.</author>
                     <title level="a">Nature and Artificiality in Karl Kraus's Early Writings</title>
-                    <editor key="#kab-pers-00039">GJ</editor>
-                    <editor key="#kab-pers-00506"> Eda Sagarra</editor>
+                    <editor key="#kab-pers-00039">Carr, Gilbert J.</editor>
+                    <editor key="#kab-pers-00506">Sagarra, Eda</editor>
                     <title level="m">Fin de Siècle Vienna</title>
                     
                     <pubPlace key="#kab-place-00072">Dublin</pubPlace>
@@ -18945,8 +18936,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00297">Stieg, Gerald</author>
                     <title level="a">Karl Kraus und Adam Müller-Guttenbrunn</title>
                     <date when="1968">1968</date>
-                    <editor key="#kab-pers-00501">Antal Mádl</editor>
-                    <editor key="#kab-pers-00502"> Anton Schwob</editor>
+                    <editor key="#kab-pers-00501">Mádl, Antal</editor>
+                    <editor key="#kab-pers-00502">Schwob, Anton</editor>
                     <title level="m">Vergleichende Literaturforschung. Internationale
                         Lenau-Gesellschaft 1964 bis 1984</title>
                     
@@ -18969,8 +18960,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00146">Johnston, William M.</author>
                     <title level="a">The Vienna School of Aphorists 1880–1930. Reflections on a
                         Neglected Genre</title>
-                    <editor key="#kab-pers-00510">Gerald Chappl</editor>
-                    <editor key="#kab-pers-00515"> Hans H. Schulte</editor>
+                    <editor key="#kab-pers-00510">Chappl, Gerald</editor>
+                    <editor key="#kab-pers-00515">Schulte, Hans H.</editor>
                     <title level="m">The Turn of the Century. German Literature and Art,
                         1890–1915</title>
                     
@@ -19099,14 +19090,14 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                         Frontlinie des politischen Kampfes (152), in der das Gefühl, sich bei
                         Offenbach in einer Inselwelt zu befinden (152), dominiere; Zeitstrophen
                         seien in dieser Phase seltener und immer bitterer geworden (159), und "Die
-                        Briganten" hätten in diese Phase nicht mehr gepaßt (93).In der dritten Phase
+                        Briganten" hätten in diese Phase nicht mehr gepaßt (93). In der dritten Phase
                         (ab 1933) nehmen Operetten mit harmloseren Stoffen mehr Raum ein (167); das
                         Fehlen von Zeitstrophen bzw. die Thematik der letzten Zeitstrophen
                         unterstreiche die Geste des Verstummens (167), von der diese Vorlesungen
                         bestimmt seien. Neben Verzeichnissen zu K.s Offenbach-Vorlesungen und
                         -Rundfunksendungen und einer Schallplatte, auf der Knepler
                         Offenbach-Strophen im Stil K.s vorträgt, enthält das Buch zahllose wichtige
-                        Details: zum Ursprungs-Begriff (87, 90, 183); zu K.s Marx-Lektüre (89,152)
+                        Details: zum Ursprungs-Begriff (87, 90, 183); zu K.s Marx-Lektüre (89, 152)
                         und zu seinem Verhältnis zum Marxismus (242 f.), zu K.s Operettenästhetik
                         (94) mit den Zentralbegriffen des Zeitgemäßen, des Unnatürlichen und des
                         Doppelzüngigen (99), zu Vorlesungen für Arbeiter in der Tschechoslowakei
@@ -19279,7 +19270,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <note type="comment">Enthält für die K.-Rezeption interessante Äußerungen
                         in Briefen und Dokumenten des dem Expressionismus zuzuordnenden Berliner
                         Neuen Clubs (um Kurt Hiller). K. soll bei einer von diesen Sitzungen
-                        anwesend gewesen sein (II,570, Anm. 158). K. wird von diesen Autoren immer
+                        anwesend gewesen sein (II, 570, Anm. 158). K. wird von diesen Autoren immer
                         wieder mit Kerr verglichen(I, 519; II, 164, 166). Ein aufschlußreicher Brief
                         über eine K.-Vorlesung (V 2)erwähnt auch Gerüchte über die schlechte
                         wirtschaftliche Lage der "Fackel"(1910; I, 217). II, 458 über die besonders
@@ -19322,8 +19313,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00398">Kampel, Beatrix</author>
                     <title level="a">"Ein Dichter braucht Ahnen". Canettis Begegnungen mit Literatur
                         und Literaten im Spiegel seiner Autobiographie</title>
-                    <editor key="#kab-pers-00532">Kurt Bartsch</editor>
-                    <editor key="#kab-pers-00205"> Gerhard Melzer</editor>
+                    <editor key="#kab-pers-00532">Bartsch, Kurt</editor>
+                    <editor key="#kab-pers-00205">Melzer, Gerhard</editor>
                     <title level="m">Experte der Macht. Elias Canetti</title>
                     
                     <pubPlace key="#kab-place-00021">Graz</pubPlace>
@@ -19347,8 +19338,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00082">Früh, Eckart</author>
                     <title level="a">Die graue FACKEL. Herbert Müller-Guttenbrunns Zeitschrift DAS
                         NEBELHORN</title>
-                    <editor key="#kab-pers-00530">Klaus Amann</editor>
-                    <editor key="#kab-pers-00355"> Albert Berger</editor>
+                    <editor key="#kab-pers-00530">Amann, Klaus</editor>
+                    <editor key="#kab-pers-00355">Berger, Albert</editor>
                     <title level="m">Österreichische Literatur der dreißiger Jahre</title>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
@@ -19380,7 +19371,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <title level="a">"Sie wollen DIE LETZTEN TAGE DER MENSCHHEIT übersetzen?
                         Bumstinazi!" Bemerkungen zum französischen Übersetzungsprojekt</title>
 
-                    <editor key="#kab-pers-00417">Heinz Lunzer</editor>
+                    <editor key="#kab-pers-00417">Lunzer, Heinz</editor>
                     <title level="m">Karl Kraus 1874–1936. Katalog einer Ausstellung des
                         Bundesministeriums für Auswärtige Angelegenheiten</title>
                     
@@ -19484,7 +19475,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <editor key="#kab-pers-00271">Scheichl, Sigurd Paul</editor>
                     <editor key="#kab-pers-00304">Timms, Edward</editor>
-                    <title level="m">Karl Kraus in neuer Sicht.Londoner Kraus-Symposium / Karl Kraus
+                    <title level="m">Karl Kraus in neuer Sicht. Londoner Kraus-Symposium / Karl Kraus
                         in a New Perspective. London Kraus Symposium</title>
 
                     <pubPlace key="#kab-place-00037">München</pubPlace>
@@ -19510,7 +19501,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <editor key="#kab-pers-00191">[Liegler, Leopold]</editor>
                     <title level="m">Karl Kraus und seine Nachwelt. Ein Buch des Gedenkens</title>
                     <date>(1938)</date>
-                    <editor key="#kab-pers-00394">Michael Horowitz</editor>
+                    <editor key="#kab-pers-00394">Horowitz, Michael</editor>
                     
                     <pubPlace key="#kab-place-00061">Wien</pubPlace>
                     <publisher key="#kab-org-00019">Brandstätter</publisher>
@@ -19742,8 +19733,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <author key="#kab-pers-00271">Scheichl, Sigurd Paul</author>
                     <title level="a">Ohrenzeugen und Stimmenimitatoren. Zur Tradition der Mimesis
                         gesprochener Sprache in der österreichischen Literatur</title>
-                    <editor key="#kab-pers-00271">SP</editor>
-                    <editor key="#kab-pers-00297"> Gerald Stieg</editor>
+                    <editor key="#kab-pers-00271">Scheichl, Sigurd Paul</editor>
+                    <editor key="#kab-pers-00297">Stieg, Gerald</editor>
                     <title level="m">Österreichische Literatur des 20. Jahrhunderts. Französische
                         und österreichische Beiträge</title>
                     
@@ -22844,7 +22835,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <note type="comment">Untersucht Reflexe der K.-Lektüre im Werk Kafkas: in seiner Kritik an
                         Thomas Mann (vgl. Kraus-Heft 31. 1984. 2 f.); in seiner Verzweiflung an
                         der Möglichkeit des Zugangs der Juden (auch K.s selbst) zur deutschen
-                        Sprache (vgl. 9.3.2.2.5);in seiner (denkbaren) Verarbeitung der K.-Werfel-Polemik
+                        Sprache (vgl. <ref target="#kab-entry-9.3.2.2.5">9.3.2.2.5</ref>);in seiner (denkbaren) Verarbeitung der K.-Werfel-Polemik
                         in der Figur des Barnabas im „Schloß“: was Kafka an dessen
                         Kleidung beobachtet – schmutzige Unterwäsche unter einer glänzenden
                         Uniform – <hi>entspricht aufs Haar der satirische[n] Anatomie, die K.</hi> [in „Literatur“] <hi>an
@@ -23047,7 +23038,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                         gelegentlich fehlerhafte Darstellung der Wiener Kulturgeschichte. Der
                         Abschnitt über K. – dem die Autorin distanziert gegenübersteht – auf
                         S. 105–111 (dazu S. 194 und andere durch das Register erschlossene
-                        Stellen). Geht besonders auf Kuhs Polemik gegen K. (3.2.7) ein (109 f.).
+                        Stellen). Geht besonders auf Kuhs Polemik gegen K. (<ref target="#kab-entry-3.2.7">3.2.7</ref>) ein (109 f.).
                         Bei Hofmannsthals sei K. ‚totgeschwiegen‘ worden (109). Nach S. 129
                         Reproduktion eines Bilds der Sirk-Ecke von Maximilian Lenz.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte Auswahlbibliographie
@@ -23548,7 +23539,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <date when="1990">1990</date> 
                     
                     <biblScope>114 S.</biblScope>
-                    <idno type="callNumber">DG 21122</idno>
+                    <idno type="callNumber">Universitätsbibliothek Innsbruck, DG 21122</idno>
                     
                     <note type="comment">Behandelt ausführlich die verschiedenen Tätigkeiten von Castiglioni, geht
                         dann auf seine Darstellung in den verschiedenen Wiener Tageszeitungen
@@ -27540,12 +27531,12 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 (J. M. Fischer).</note>
             <note type="comment" corresp="0.5">Textkritische Fragen werden in geringem Maße bei
                 Wagenknecht (<ref target="#kab-entry-6.2.2">6.2.2</ref>) und bei Kipphoff (<ref target="#kab-entry-8.05.1">8.05.1</ref>) berücksichtigt, ausführlicher von
-                Pfäfflin für die Lyrik (I.I.I). Siehe auch <ref target="#kab-entry-2.2.14">2.2.14</ref> (Schick) und die Ausgabe der "Demolierten Literatur" von
+                Pfäfflin für die Lyrik (<ref target="#kab-entry-1.1.1">1.1.1</ref>). Siehe auch <ref target="#kab-entry-2.2.14">2.2.14</ref> (Schick) und die Ausgabe der "Demolierten Literatur" von
                 Kimpel.</note>
 
             <note type="comment" corresp="1.1">Textkritische Fragen werden in geringem Maße bei
                 Wagenknecht (<ref target="#kab-entry-6.2.2">6.2.2</ref>) und bei Kipphoff (<ref target="#kab-entry-8.05.1">8.05.1</ref>) berücksichtigt, ausführlicher von
-                Pfäfflin für die Lyrik (I.I.I). Siehe auch <ref target="#kab-entry-2.2.14">2.2.14</ref> (Schick) und die Ausgabe der "Demolierten Literatur" von
+                Pfäfflin für die Lyrik (<ref target="#kab-entry-1.1.1">1.1.1</ref>). Siehe auch <ref target="#kab-entry-2.2.14">2.2.14</ref> (Schick) und die Ausgabe der "Demolierten Literatur" von
                 Kimpel.</note>
             <note type="comment" corresp="1.2">Vgl. <ref target="#kab-entry-0.1.3">0.1.3</ref>
                 (Bode).</note>
@@ -27554,7 +27545,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
             <note type="comment" corresp="2">Die unter 3.1 angeführten essayistischen Deutungen von
                 K.'s Werk sind von den hier angegebenen, stärker wissenschaftlich ausgerichteten oft
-                nur graduell verschieden. Ansätze zu einer Gesamtwürdigung bieten u.a. auch <ref target="#kab-entry-5.1.4">5.1.4</ref> (Schalk), <ref target="#kab-entry-5.1.6.1">5.1.6.1</ref> (Schick), 7,1,04 (Bohn), <ref target="#kab-entry-7.6.05.7">7.6.05.7</ref> (Mayer), <ref target="#kab-entry-8.05.5">8.05.5</ref> (Krolop)
+                nur graduell verschieden. Ansätze zu einer Gesamtwürdigung bieten u.a. auch <ref target="#kab-entry-5.1.4">5.1.4</ref> (Schalk), <ref target="#kab-entry-5.1.6.1">5.1.6.1</ref> (Schick), <ref target="#kab-entry-7.1.04">7.1.04</ref> (Bohn), <ref target="#kab-entry-7.6.05.7">7.6.05.7</ref> (Mayer), <ref target="#kab-entry-8.05.5">8.05.5</ref> (Krolop)
                 und <ref target="#kab-entry-8.07.2.10">8.07.2.10</ref> (Melzer).</note>
                 
             <note type="comment" corresp="3.1">Vgl. das Nachwort Heinrich Fischers in Band 1 der
@@ -27589,19 +27580,19 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 fiktiven Maßstab von K.'s Satire Heller (<ref target="#kab-entry-2.2.06">2.2.06</ref>); über sein Bemühen um Wirkung in der Realität H. Fischer (<ref target="#kab-entry-9.1.3">9.1.3</ref>); über die Prozesse als Fortsetzung der
                 Satire Bohn (<ref target="#kab-entry-7.1.04">7.1.04</ref>); zu 'Gedanke' und
                 'Meinung' Schick (<ref target="#kab-entry-2.2.14">2.2.14</ref>) und Bohn (<ref target="#kab-entry-7.1.04">7.1.04</ref>). Zu methodischen Fragen der
-                Krausinterpretation vgl. auch die oben zitierten Rezensionen 0.4,3 (Timms), <ref target="#kab-entry-0.5.2">0.5.2</ref> (Wagenknecht) und <ref target="#kab-entry-0.5.3">0.5.3</ref> (Alff) sowie Disch (<ref target="#kab-entry-6.1.01">6.1.01</ref>).</note>
+                Krausinterpretation vgl. auch die oben zitierten Rezensionen <ref target="#kab-entry-0.4.3">0.4.3</ref> (Timms), <ref target="#kab-entry-0.5.2">0.5.2</ref> (Wagenknecht) und <ref target="#kab-entry-0.5.3">0.5.3</ref> (Alff) sowie Disch (<ref target="#kab-entry-6.1.01">6.1.01</ref>).</note>
             <note type="comment" corresp="5.2">Einzelanalysen von Texten unter Berücksichtigung der
                 angewandten satirischen Mittel bieten unter anderen Liegler (<ref target="#kab-entry-2.1.06">2.1.06</ref>), Feigenwinter-Schimmel (<ref target="#kab-entry-5.1.1">5.1.1</ref>), Stern (<ref target="#kab-entry-6.1.12">6.1.12</ref>), Kipphoff (<ref target="#kab-entry-8.05.1">8.05.1</ref>) und – am
                 Beispiel des Kriegsdramas – Mensching (<ref target="#kab-entry-8.07.2.11">8.07.2.11</ref>), Nagel (<ref target="#kab-entry-8.07.2.13">8.07.2.13</ref>),
                 Stempfer (<ref target="#kab-entry-8.07.2.17">8.07.2.17</ref>) und Melzer (<ref target="#kab-entry-8.07.2.18">8.07.2.18</ref>).</note>
             
-            <note type="comment" corresp="6.1">Auf die Sprachthematik gehen unter den
-                Gesamtdarstellungen vor allem Kraft (<ref target="#kab-entry-2.1.04">2.1.04</ref>)
+            <note type="comment" corresp="6.1">Auf die Sprachthematik gehen unter den Gesamtdarstellungen vor allem Kraft (<ref target="#kab-entry-2.1.04">2.1.04</ref>)
                 und Liegler (<ref target="#kab-entry-2.1.06">2.1.06</ref>) ein, daneben Schick (<ref target="#kab-entry-2.1.08">2.1.08</ref>). Siehe zu diesem Thema, das in der
-                gesamten K.-Literatur diskutiert wird u.a. auch <ref target="#kab-entry-1.2.10">1.2.10</ref> (Krenek), <ref target="#kab-entry-2.2.02">2.2.02</ref>, <ref target="#kab-entry-7.1.01">7.1.01</ref> und <ref target="#kab-entry-8.05.2">8.05.2</ref> (Arntzen), <ref target="#kab-entry-2.2.11">2.2.11</ref> (Naumann),
-                    <ref target="#kab-entry-2.2.14">2.2.14</ref> (Schids:), 3,1.05 (Engelmann), <ref target="#kab-entry-5.1.5">5.1.5</ref> (Timms), <ref target="#kab-entry-7.1.09">7.1.09</ref> (Scheichl), <ref target="#kab-entry-7.6.01.1">7.6.01.1</ref>
-                (Pfeifer), <ref target="#kab-entry-8.01.4.1">8.01.4.1</ref> (Kimpel), <ref target="#kab-entry-9.3.07.3">9.3.07.3</ref> (Jenaczek), <ref target="#kab-entry-10.4.2">10.4.2</ref> (Janik und Toulmin). Man beachte auch
-                die Verteichgung der 'Phrase' in 7,4.4.2 (Jaromir). </note>
+                gesamten K.-Literatur diskutiert wird u.a. auch <ref target="#kab-entry-1.2.10">1.2.10</ref> (Krenek), <ref target="#kab-entry-2.2.02">2.2.02</ref>, <ref target="#kab-entry-7.1.01">7.1.01</ref>
+                und <ref target="#kab-entry-8.05.2">8.05.2</ref> (Arntzen), <ref target="#kab-entry-2.2.11">2.2.11</ref> (Naumann), <ref target="#kab-entry-2.2.14">2.2.14</ref> (Schick),
+                <ref target="#kab-entry-3.1.05">3.1.05</ref> (Engelmann), <ref target="#kab-entry-5.1.5">5.1.5</ref> (Timms), <ref target="#kab-entry-7.1.09">7.1.09</ref> (Scheichl),
+                <ref target="#kab-entry-7.6.01.1">7.6.01.1</ref> (Pfeifer), <ref target="#kab-entry-8.01.4.1">8.01.4.1</ref> (Kimpel), <ref target="#kab-entry-9.3.07.3">9.3.07.3</ref> (Jenaczek),
+                <ref target="#kab-entry-10.4.2">10.4.2</ref> (Janik und Toulmin). Man beachte auch die Verteichgung der 'Phrase' in <ref target="#kab-entry-7.4.4.2">7.4.4.2</ref> (Jaromir). </note>
             <note type="comment" corresp="6.2">Zum satirischen Sprachgebrauch K.'s vgl. die meisten
                 der unter 5.2 verzeichneten Arbeiten und die unter 6.1 angegebene Literatur, ferner
                     <ref target="#kab-entry-8.07.2.05">8.07.2.05</ref> (Früh) und <ref target="#kab-entry-8.09.1.5">8.09.1.5</ref> (Weitzmann). Siehe auch <ref target="#kab-entry-1.1.1.6">1.1.1.6</ref> (Heller).</note>
@@ -27610,7 +27601,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
             
             <note type="comment" corresp="7.1">Zum wohl zentralen Thema von K.'s Werk vgl. unter den
                 Gesamtdarstellungen vor allem Liegler (<ref target="#kab-entry-2.1.06">2.1.06</ref>)
-                und Schick (<ref target="#kab-entry-2.1.08">2.1.08</ref>) sowie Jenaczek (0.3,2);
+                und Schick (<ref target="#kab-entry-2.1.08">2.1.08</ref>) sowie Jenaczek (<ref target="#kab-entry-0.3.2">0.3.2</ref>);
                 ferner Zenker (<ref target="#kab-entry-1.2.21">1.2.21</ref>) – mit den dort
                 gemachten Einschränkungen –, Engelmann (<ref target="#kab-entry-3.1.05">3.1.05</ref>), Riha (<ref target="#kab-entry-5.2.7">5.2.7</ref>), Stieg (<ref target="#kab-entry-8.02.5">8.02.5</ref>), die Literatur zur Auseinandersetzung
                 mit Harden (8.02.6) und vor allem die Literatur zu "Heine und die Folgen"
@@ -27644,7 +27635,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     (<ref target="#kab-entry-3.4.1.2">3.4.1.2</ref>), die Darstellungen von Heller
                     (<ref target="#kab-entry-3.1.17">3.1.17</ref>), Hannak (<ref target="#kab-entry-3.3.1">3.3.1</ref>) und Alff (<ref target="#kab-entry-7.4.2.5">7.4.2.5</ref>), die Kritik von Viertel (<ref target="#kab-entry-3.1.36">3.1.36</ref>).</note>
             <note type="comment" corresp="7.5">Von den Gesamtdarstellungen beschäftigt sich Iggers
-                (2.1.0.2) in einem problematischen Kapitel mit K.'s Haltung zu Judentum, Zionismus
+                (<ref target="#kab-entry-2.1.02">2.1.0.2</ref>) in einem problematischen Kapitel mit K.'s Haltung zu Judentum, Zionismus
                 und Antisemitismus; auch Zohn (<ref target="#kab-entry-2.1.10">2.1.10</ref>), Weigel
                     (<ref target="#kab-entry-2.1.09">2.1.09</ref>) und Liegler (<ref target="#kab-entry-2.1.06">2.1.06</ref>) gehen auf einzelne Aspekte dieses
                 Problems ein, jedoch nur knapp; Kraft (<ref target="#kab-entry-2.1.04">2.1.04</ref>)
@@ -27658,22 +27649,19 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <ref target="#kab-entry-9.2.1">9.2.1</ref> (Ebner, vor allem Band 2, S. 424 f.,
                 434 f.), <ref target="#kab-entry-9.2.12">9.2.12</ref> (Brod) und <ref target="#kab-entry-9.3.02.2.3">9.3.02.2.3</ref> (Nemeth).</note>
             <note type="comment" corresp="7.6">Siehe zu K. und Viertel <ref target="#kab-entry-1.1.4">1.1.4</ref> (Pfäfflin), zu K. und Borchardt <ref target="#kab-entry-9.2.4">9.2.4</ref> (Kraft), zu K., und George die Andeutungen
-                bei Rychner (6,3.3) und Mayer (<ref target="#kab-entry-2.2.09">2.2.09</ref>). Zu K.
+                bei Rychner (<ref target="#kab-entry-6.3.3">6.3.3</ref>) und Mayer (<ref target="#kab-entry-2.2.09">2.2.09</ref>). Zu K.
                 und Harden 8.02.6, zu K. und Kerr <ref target="#kab-entry-8.02.8">8.02.8</ref>. Zur
                 Wirkung K.'s auf andere Autoren 9.3.</note>
             
-            <note type="comment" corresp="8.01">Von den Gesamtdarstellungen behandelt nur Schick
-                    (<ref target="#kab-entry-2.1.08">2.1.08</ref>) überblicksweise die frühen
-                Schriften; auch Kraft bringt einige Beispiele (<ref target="#kab-entry-2.1.04">2.1.04</ref>). Vgl. auch Greve (10.3,1). "Eine Krone für Zion" behandeln Kraft
-                    (<ref target="#kab-entry-2.1.04">2.1.04</ref>), Siegert (<ref target="#kab-entry-7.5.3">7.5.3</ref>) und Zohn (<ref target="#kab-entry-2.1.10">2.1.10</ref>, <ref target="#kab-entry-7.5.5">7.5.5</ref>) sowie, in
-                Zusammenhang mit den anderen Schriften politischen Inhalts aus dieser Zeit,
-                Schartner (<ref target="#kab-entry-7.4.2.1">7.4.2.1</ref>) und Scheichl (<ref target="#kab-entry-7.4.2.2">7.4.2.2</ref>). Zu K.'s Mitarbeit an der "Neuen
-                Freien Presse" siehe Endler (7,1.08), zu den Zeitschriften, für die er in Wien
-                schrieb, Weiermair (<ref target="#kab-entry-8.02.9">8.02.9</ref>).</note>
+            <note type="comment" corresp="8.01">Von den Gesamtdarstellungen behandelt nur Schick (<ref target="#kab-entry-2.1.08">2.1.08</ref>) überblicksweise die frühen
+                Schriften; auch Kraft bringt einige Beispiele (<ref target="#kab-entry-2.1.04">2.1.04</ref>). Vgl. auch Greve (<ref target="#kab-entry-10.3.1">10.3.1</ref>). "Eine Krone für Zion" behandeln Kraft
+                (<ref target="#kab-entry-2.1.04">2.1.04</ref>), Siegert (<ref target="#kab-entry-7.5.3">7.5.3</ref>) und Zohn (<ref target="#kab-entry-2.1.10">2.1.10</ref>, <ref target="#kab-entry-7.5.5">7.5.5</ref>)
+                sowie, in Zusammenhang mit den anderen Schriften politischen Inhalts aus dieser Zeit, Schartner (<ref target="#kab-entry-7.4.2.1">7.4.2.1</ref>) und Scheichl (<ref target="#kab-entry-7.4.2.2">7.4.2.2</ref>).
+                Zu K.'s Mitarbeit an der "Neuen Freien Presse" siehe Endler (<ref target="#kab-entry-7.1.08">7.1.08</ref>), zu den Zeitschriften, für die er in Wien schrieb, Weiermair (<ref target="#kab-entry-8.02.9">8.02.9</ref>).</note>
             <note type="comment" corresp="8.02">Zu den Pressepolemiken vgl. 7.1; zu den politischen
                 Polemiken 7.4; zu den literarischen Polemiken 7.6. Zur frühen "Fackel" siehe auch
                 Scheu (<ref target="#kab-entry-3.1.29">3.1.29</ref>). Zu den Glossen Pötschke (<ref target="#kab-entry-5.2.4">5.2.4</ref>). Zu formalen Aspekten der Békessy-Polemik
-                Feigenwinter-Schimmel (5.1,1). Zur Innsbrucker Polemik von 1920 Methlagl (<ref target="#kab-entry-7.6.02.5.3">7.6.02.5.3</ref>) und Scheichl (<ref target="#kab-entry-7.1.09">7.1.09</ref>). Zur Polemik gegen Piscator Simon (<ref target="#kab-entry-2.2.15">2.2.15</ref>). Zu den polemischen "Briefen des
+                Feigenwinter-Schimmel (<ref target="#kab-entry-5.1.1">5.1.1</ref>). Zur Innsbrucker Polemik von 1920 Methlagl (<ref target="#kab-entry-7.6.02.5.3">7.6.02.5.3</ref>) und Scheichl (<ref target="#kab-entry-7.1.09">7.1.09</ref>). Zur Polemik gegen Piscator Simon (<ref target="#kab-entry-2.2.15">2.2.15</ref>). Zu den polemischen "Briefen des
                 Verlags 'die Fackel'" das Nachwort und die Anmerkungen Heinrich Fischers in dem von
                 ihm zusammengestellten Band 10 der Kösel-Ausgabe. Mehrere Einzelinterpretationen von
                 " Fackel "-Texten bei Haueis (<ref target="#kab-entry-7.6.02">7.6.02</ref>).</note>
@@ -27699,8 +27687,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
             <!-- keine Entsprechung in den Kapitelnummern oben -->
             <note type="comment" corresp="8.09.1">Auf K.'s Lyrik gehen unter anderen ein: Heller
                     (<ref target="#kab-entry-1.1.1.6">1.1.1.6</ref>), Kraft (<ref target="#kab-entry-2.1.04">2.1.04</ref>), Arntzen (<ref target="#kab-entry-2.2.02">2.2.02</ref>). Simon (<ref target="#kab-entry-2.2.16">2.2.16</ref>), Hatvani (<ref target="#kab-entry-3.1.16">3.1.16</ref>), Hennecke
-                    (<ref target="#kab-entry-3.1.18">3.1.18</ref>), Leschnitzer (<ref target="#kab-entry-3.1.23">3.1.23</ref>), Kaufmann (<ref target="#kab-entry-5.1.2">5.1.2</ref>), Disch (<ref target="#kab-entry-6.1.01">6.1.01</ref>), Rühmkorf (6,1.10 – über den Reim). Viele Informationen zu
-                Entstehung und Textgestalt von Gedichten bei Pfäfflin (I.I.I).</note>
+                    (<ref target="#kab-entry-3.1.18">3.1.18</ref>), Leschnitzer (<ref target="#kab-entry-3.1.23">3.1.23</ref>), Kaufmann (<ref target="#kab-entry-5.1.2">5.1.2</ref>), Disch (<ref target="#kab-entry-6.1.01">6.1.01</ref>), Rühmkorf (<ref target="#kab-entry-6.1.10">6.1.10</ref> – über den Reim). Viele Informationen zu
+                Entstehung und Textgestalt von Gedichten bei Pfäfflin (<ref target="#kab-entry-1.1.1">1.1.1</ref>).</note>
             <!-- keine Entsprechung in den Kapitelnummern oben -->
             <note type="comment" corresp="8.09.2">Vgl. die zahlreichen Interpretationen bei Kraft
                     (<ref target="#kab-entry-2.1.04">2.1.04</ref>)} zu "Schäfers Abschied" Heinrich
@@ -27717,7 +27705,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 Auch auf die anderen Bibliographien und Dokumentationen sei verwiesen.</note>
 
             <note type="comment" corresp="9.1">Über die Rezeption von K. schreiben u. a. Hartl
-                    (0,<ref target="#kab-entry-4.1">4.1</ref>), Sternbach-Gärtner (<ref target="#kab-entry-1.1.6">1.1.6</ref>), Simon (<ref target="#kab-entry-2.2.16">2.2.16</ref>), <ref target="#kab-entry-6.1.15">6.1.15</ref> (Müller). Arntzen
+                    (<ref target="#kab-entry-0.4.1">0.4.1</ref>), Sternbach-Gärtner (<ref target="#kab-entry-1.1.6">1.1.6</ref>), Simon (<ref target="#kab-entry-2.2.16">2.2.16</ref>), <ref target="#kab-entry-6.1.15">6.1.15</ref> (Müller). Arntzen
                     (<ref target="#kab-entry-7.1.03">7.1.03</ref> – über Satire im
                 Deutschunterricht), Reinprecht (<ref target="#kab-entry-7.1.06">7.1.06</ref> – über
                 Pamphlete gegen K.), Czeitschner (<ref target="#kab-entry-7.4.2.4">7.4.2.4</ref> –
