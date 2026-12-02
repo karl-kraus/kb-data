@@ -147,12 +147,22 @@ wheels = [
 ]
 
 [[package]]
+name = "jsonpath-ng"
+version = "1.17.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/f4/adb52f19b9fca982ae52b85fb444a5b6a5635b0b2970be3ef24a87ef4d10/jsonpath_ng-1.17.0.tar.gz", hash = "sha256:779a24f77c1dce34ed24027afc24f27438e34b931ef40f85b768ea071ced24e9", size = 129131, upload-time = "2026-12-01T00:09:17.645Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/4e/07/f775b290a5708098c6555454b3a2525b6836c566866879c073efb52d4af5/jsonpath_ng-1.17.0-py3-none-any.whl", hash = "sha256:5a44c1d0a02d3f83228256a4a87fcab017f843bf3e0c091a5bb0054fa89431db", size = 87009, upload-time = "2026-12-01T00:09:16.425Z" },
+]
+
+[[package]]
 name = "kb-data"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "acdh-tei-pyutils" },
     { name = "acdh-wikidata-pyutils" },
+    { name = "pylobid" },
 ]
 
 [package.dev-dependencies]
@@ -164,6 +174,7 @@ dev = [
 requires-dist = [
     { name = "acdh-tei-pyutils", specifier = ">=2.3.0" },
     { name = "acdh-wikidata-pyutils", specifier = ">=3.1" },
+    { name = "pylobid", specifier = ">=3.0.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -211,6 +222,19 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/0f/85/86766dfebfa87bea0ab78e9ff7a4b4b45225df4b4d3b8cc3c03c5cd68464/lxml-6.0.2-cp314-cp314t-win32.whl", hash = "sha256:da08e7bb297b04e893d91087df19638dc7a6bb858a954b0cc2b9f5053c922312", size = 3911420, upload-time = "2025-09-22T04:03:32.198Z" },
     { url = "https://files.pythonhosted.org/packages/fe/1a/b248b355834c8e32614650b8008c69ffeb0ceb149c793961dd8c0b991bb3/lxml-6.0.2-cp314-cp314t-win_amd64.whl", hash = "sha256:252a22982dca42f6155125ac76d3432e548a7625d56f5a273ee78a5057216eca", size = 4406837, upload-time = "2025-09-22T04:03:34.027Z" },
     { url = "https://files.pythonhosted.org/packages/92/aa/df863bcc39c5e0946263454aba394de8a9084dbaff8ad143846b0d844739/lxml-6.0.2-cp314-cp314t-win_arm64.whl", hash = "sha256:bb4c1847b303835d89d785a18801a883436cdfd5dc3d62947f9c49e24f0f5a2c", size = 3822205, upload-time = "2025-09-22T04:03:36.249Z" },
+]
+
+[[package]]
+name = "pylobid"
+version = "3.0.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "jsonpath-ng" },
+    { name = "requests" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/c5/7b/cb63fef72614804fe8d9315b5198b8e5eb94838479e23b3845238204d814/pylobid-3.0.0.tar.gz", hash = "sha256:3a393ffc057ed8276df8cb50d0e8805c6b7f6edf98403599775c3726da03cf5a", size = 6200, upload-time = "2025-08-28T08:30:28.99Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/63/1f/f459bbfeb1730a112b321048717ef7fb81574982afcf42626cb5a7f2d662/pylobid-3.0.0-py3-none-any.whl", hash = "sha256:7ecf4dea104e939130a879af12214e7a3a8ee325f46fee13fe0060434047c3e7", size = 7269, upload-time = "2025-08-28T08:30:27.873Z" },
 ]
 
 [[package]]
