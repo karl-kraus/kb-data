@@ -80,6 +80,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4170836-2">Musikwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Theodor%20W.%20Adorno.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00003">
                     <persName>Massiczek, Albert</persName>
@@ -120,6 +124,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#female">Weiblich</sex>
                     <occupation key="https://d-nb.info/gnd/4033430-2">Künstlerin</occupation>
                     <occupation key="https://d-nb.info/gnd/4037223-6">Malerin</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20de%20Lou%20Albert-Lasard%20vers%201916%20-%20Photo%20Hans%20Holdt.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00005">
                     <persName>Alff, Wilhelm</persName>
@@ -289,6 +297,10 @@
                     <occupation key="https://d-nb.info/gnd/4177294-5">Redakteur</occupation>
                     <occupation key="https://d-nb.info/gnd/4000135-0">Abgeordneter</occupation>
                     <occupation key="https://d-nb.info/gnd/4112560-5">Arbeiter</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20Austerlitz.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00012">
                     <persName>Balthasar, Hans Urs von</persName>
@@ -319,6 +331,10 @@
                     <occupation key="https://d-nb.info/gnd/4163313-1">Kardinal</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4138343-6">Verleger</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/HUvB-microphone.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00013">
                     <persName>Bapka, Walter</persName>
@@ -439,6 +455,10 @@
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4167564-2">Librettist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Walter%20Benjamin%20vers%201928.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00019">
                     <persName>Blume, Bernhard</persName>
@@ -580,6 +600,10 @@
                     <occupation key="https://d-nb.info/gnd/4294338-3">Drehbuchautor</occupation>
                     <occupation key="https://d-nb.info/gnd/4040841-3">Musiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4167564-2">Librettist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-W0409-300%2C%20Bertolt%20Brecht.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00028">
                     <persName>Brill, Siegfried</persName>
@@ -649,6 +673,10 @@
                     <occupation key="https://d-nb.info/gnd/4005081-6">Beamter</occupation>
                     <occupation key="https://d-nb.info/gnd/4167564-2">Librettist</occupation>
                     <occupation key="https://d-nb.info/gnd/4032009-1">Komponist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Brod%20v%20roce%201914.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00031">
                     <persName>Broer, Wolfgang</persName>
@@ -781,6 +809,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4138343-6">Verleger</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Roberto%20Calasso%20%281991%29%20by%20Erling%20Mandelmann.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00038">
                     <persName>Canetti, Elias</persName>
@@ -812,6 +844,10 @@
                     <occupation key="https://d-nb.info/gnd/4047701-0">Psychologe</occupation>
                     <occupation key="https://d-nb.info/gnd/4009836-9">Chemiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Elias%20Canetti%202.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00039">
                     <persName>Carr, Gilbert J.</persName>
@@ -1035,6 +1071,10 @@
                     <occupation key="https://d-nb.info/gnd/4130948-0">Buchhändler</occupation>
                     <occupation key="https://d-nb.info/gnd/4176310-5">Publizist</occupation>
                     <occupation key="https://d-nb.info/gnd/4159575-0">Herausgeber</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Erich%20Deutsch%20%281883%E2%80%931967%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00050">
                     <persName>Dietze, Walter</persName>
@@ -1107,6 +1147,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#notKnown">Unbekannt</sex>
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Manfred%20Durzak%201.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00054">
                     <persName>Dürrenmatt, Friedrich</persName>
@@ -1139,6 +1183,10 @@
                     <occupation key="https://d-nb.info/gnd/4049050-6">Regisseur</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4398838-6">Dramaturg</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20duerrenmatt%2019890427.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00055">
                     <persName>Ebner, Ferdinand</persName>
@@ -1197,6 +1245,10 @@
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4167838-2">Literarhistoriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4614675-1">Theaterwissenschaftler</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20Castle%20%281875%E2%80%931959%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00057">
                     <persName>Benyoets, Elʿazar</persName>
@@ -1216,6 +1268,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4176751-2">Rabbiner</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/1996-06-19%20Der%20Autor%20und%20Rabbiner%20Elazar%20Benyo%C3%ABtz%20in%20Hannover%20%2815%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00059">
                     <persName>Endler, Franz</persName>
@@ -1258,6 +1314,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4002844-6">Architekt</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Engelmann%20%281891%E2%80%931965%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00062">
                     <persName>Enseling, Alf</persName>
@@ -1323,6 +1383,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4176201-0">Psychoanalytiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4139437-9">Sozialpädagoge</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Prof.%20Ernst%20Federn%20im%20Jahr%202006.JPG?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00065">
                     <persName>Feest, Johannes</persName>
@@ -1376,6 +1440,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4176310-5">Publizist</occupation>
                     <occupation key="https://d-nb.info/gnd/4138343-6">Verleger</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20von%20Ficker%20%281880%E2%80%931967%29%20OeNB%2018404310.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00068">
                     <persName>Field, Frank</persName>
@@ -1409,6 +1477,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4046517-2">Politiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4177294-5">Redakteur</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Fischer%20%281899%E2%80%931972%29%201952%20OeNB%20653618.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00070">
                     <persName>Fischer, Heinrich</persName>
@@ -1487,6 +1559,10 @@
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
                     <occupation key="https://d-nb.info/gnd/4167838-2">Literarhistoriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4185045-2">Theaterkritiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Fischer%20Otokar.png?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00073">
                     <persName>Flatter, Richard</persName>
@@ -1790,6 +1866,10 @@
                     <occupation key="https://d-nb.info/gnd/4032009-1">Komponist</occupation>
                     <occupation key="https://d-nb.info/gnd/4012401-0">Diplomat</occupation>
                     <occupation key="https://d-nb.info/gnd/4177294-5">Redakteur</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-S81891%2C%20Louis%20F%C3%BCrnberg.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00087">
                     <persName>Fritsch, Gerhard</persName>
@@ -1847,6 +1927,10 @@
                     <occupation key="https://d-nb.info/gnd/4045790-4">Philosoph</occupation>
                     <occupation key="https://d-nb.info/gnd/7540491-6">Judaist</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Gershom%20Scholem%201935%20%28cropped%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00089">
                     <persName>Heidenreich, Gert</persName>
@@ -1870,6 +1954,10 @@
                     <occupation key="https://d-nb.info/gnd/4182545-7">Sprecher</occupation>
                     <occupation key="https://d-nb.info/gnd/4294338-3">Drehbuchautor</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Gert%20Heidenreich.JPG?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00091">
                     <persName>Goblot, Germaine</persName>
@@ -1944,6 +2032,10 @@
                     <occupation key="https://d-nb.info/gnd/4167838-2">Literarhistoriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4176310-5">Publizist</occupation>
                     <occupation key="https://d-nb.info/gnd/4012401-0">Diplomat</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20Goldst%C3%BCcker%20Czechoslovak%20ambassador%20Israel1950.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00094">
                     <persName>Grabowsky, Adolf</persName>
@@ -2007,6 +2099,10 @@
                     <occupation key="https://d-nb.info/gnd/4423722-4">Literaturwissenschaftlerin</occupation>
                     <occupation key="https://d-nb.info/gnd/4167875-8">Literaturkritikerin</occupation>
                     <occupation key="https://d-nb.info/gnd/4372438-3">Übersetzerin</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/RuzenaGrebenickova.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00096">
                     <persName>Greve, Ludwig</persName>
@@ -2310,6 +2406,10 @@
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Prof%20dr%20juergen%20hein%202012.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00116">
                     <persName>Fischer, Heinz-Dietrich</persName>
@@ -2447,6 +2547,10 @@
                     <occupation key="https://d-nb.info/gnd/4199236-2">Philologe</occupation>
                     <occupation key="https://d-nb.info/gnd/4045790-4">Philosoph</occupation>
                     <occupation key="https://d-nb.info/gnd/4025098-2">Historiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Fav%C3%A9n%2C%20Akseli%20Gallen-Kallelan%2050-vuotisp%C3%A4ivien%20j%C3%A4lkeinen%20taiteilijajuhla%20%28cropped%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00122">
                     <persName>Kesten, Hermann</persName>
@@ -2475,6 +2579,10 @@
                     <occupation key="https://d-nb.info/gnd/4176310-5">Publizist</occupation>
                     <occupation key="https://d-nb.info/gnd/4159575-0">Herausgeber</occupation>
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Kesten-Riwkin-1935.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00123">
                     <persName>Hermlin, Stephan</persName>
@@ -2507,6 +2615,10 @@
                     <occupation key="https://d-nb.info/gnd/4182545-7">Sprecher</occupation>
                     <occupation key="https://d-nb.info/gnd/4167564-2">Librettist</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Stephan%20Hermlin1.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00124">
                     <persName>Hesse, Hermann</persName>
@@ -2536,6 +2648,10 @@
                     <occupation key="https://d-nb.info/gnd/4137384-4">Pazifist</occupation>
                     <occupation key="https://d-nb.info/gnd/4167564-2">Librettist</occupation>
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Hesse%202.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00125">
                     <persName>Hillach, Ansgar</persName>
@@ -2585,6 +2701,10 @@
                     <occupation key="https://d-nb.info/gnd/4140241-8">Dramatiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4029050-5">Jurist</occupation>
                     <occupation key="https://d-nb.info/gnd/4165775-5">Kritiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Kurt%20Hiller.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00127">
                     <persName>Himmel, Hellmuth</persName>
@@ -2639,6 +2759,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4033654-2">Kunsthistoriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4398836-2">Museumsdirektor</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Werner%20Hofmann%20Buchmesse-crop.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00130">
                     <persName>Hofmiller, Josef</persName>
@@ -2756,6 +2880,10 @@
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
                     <occupation key="https://d-nb.info/gnd/4159575-0">Herausgeber</occupation>
                     <occupation key="https://d-nb.info/gnd/4167349-9">Lektor &lt;Verlag&gt;</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Fotothek%20df%20pk%200000228%20013.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00137">
                     <persName>Irmer, Hans-Jochen</persName>
@@ -2810,6 +2938,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4159575-0">Herausgeber</occupation>
                     <occupation key="https://d-nb.info/gnd/4165775-5">Kritiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Siegfried%20Jacobsohn.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00139">
                     <persName>Zeidler, Jakob</persName>
@@ -2999,6 +3131,10 @@
                     <occupation key="https://d-nb.info/gnd/4167564-2">Librettist</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Kafka%2C%201923.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00150">
                     <persName>Kaiser, Joachim</persName>
@@ -3034,6 +3170,10 @@
                     <occupation key="https://d-nb.info/gnd/4185045-2">Theaterkritiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4040841-3">Musiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4165775-5">Kritiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Gruppe%2047%20-%20Sechzig%20Jahre%20danach%2010.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00151">
                     <persName>Kann, Helene</persName>
@@ -3280,6 +3420,10 @@
                     <occupation key="https://d-nb.info/gnd/4052154-0">Schauspieler</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/KischMelbourne1934.JPG?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00164">
                     <persName>Kanzog, Klaus</persName>
@@ -3401,6 +3545,10 @@
                     <occupation key="https://d-nb.info/gnd/4037215-7">Maler</occupation>
                     <occupation key="https://d-nb.info/gnd/4125173-8">Grafiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4122089-4">Bühnenbildner</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Oskar%20Kokoschka%20by%20Hugo%20Erfurth%201919.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00169">
                     <persName>Kolb, Annette</persName>
@@ -3432,6 +3580,10 @@
                     <occupation key="https://d-nb.info/gnd/4372438-3">Übersetzerin</occupation>
                     <occupation key="https://d-nb.info/gnd/4509448-2">Essayistin</occupation>
                     <occupation key="https://d-nb.info/gnd/7567940-1">Biografin</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Rittner%20Annette%20Kolb%201965.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00170">
                     <persName>Kolb, Fritz</persName>
@@ -3473,6 +3625,10 @@
                     <occupation key="https://d-nb.info/gnd/4140880-9">Musiklehrer</occupation>
                     <occupation key="https://d-nb.info/gnd/4032009-1">Komponist</occupation>
                     <occupation key="https://d-nb.info/gnd/4283458-2">Korrepetitor</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/MengelbergKornauthSeyssInquart194X.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00174">
                     <persName>Kraft, Werner</persName>
@@ -3540,6 +3696,10 @@
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4140241-8">Dramatiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4464763-3">Essayist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Kraus.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00176">
                     <persName>Krebs, Helmut</persName>
@@ -3628,6 +3788,10 @@
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4025098-2">Historiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4159575-0">Herausgeber</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Foto%20Kreuzer.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00179">
                     <persName>Krolop, Kurt</persName>
@@ -3687,6 +3851,10 @@
                     <occupation key="https://d-nb.info/gnd/4176310-5">Publizist</occupation>
                     <occupation key="https://d-nb.info/gnd/4052154-0">Schauspieler</occupation>
                     <occupation key="https://d-nb.info/gnd/4294338-3">Drehbuchautor</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Kuh%20%281890%E2%80%931941%29%201932%20%C2%A9%20Max%20Fenichel%20%281885%E2%80%931942%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00183">
                     <persName>Ḳurtsṿail, Barukh</persName>
@@ -3715,6 +3883,10 @@
                     </death>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Uri%20Zvi%20Greenberg%2C%20Baruch%20Kurzweil%20and%20Shai%20Agnon.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00184">
                     <persName>Kämmerling, Bernd</persName>
@@ -3762,6 +3934,10 @@
                     <occupation key="https://d-nb.info/gnd/4033430-2">Künstlerin</occupation>
                     <occupation key="https://d-nb.info/gnd/4683584-2">Librettistin</occupation>
                     <occupation key="https://d-nb.info/gnd/4123077-2">Dramatikerin</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Else%20Lasker-Sch%C3%BCler%201875.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00187">
                     <persName>Leschnitzer, Franz</persName>
@@ -3824,6 +4000,10 @@
                     <occupation key="https://d-nb.info/gnd/4185045-2">Theaterkritiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Nicola%20Perscheid%20-%20Theodor%20Lessing%20nach%201925.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00189">
                     <persName>Lichnowsky, Mechtilde</persName>
@@ -3844,6 +4024,10 @@
                     </death>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#female">Weiblich</sex>
                     <occupation key="https://d-nb.info/gnd/4053311-6">Schriftstellerin</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Mechtilde%20Lichnowsky%201921.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00190">
                     <persName>Lichtenstein, Alfred</persName>
@@ -3869,6 +4053,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Lichtenstein%201914.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00191">
                     <persName>Liegler, Leopold</persName>
@@ -3925,6 +4113,10 @@
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Lutzeler-2009.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00196">
                     <persName>Machácková-Riegrová, Věra</persName>
@@ -3966,6 +4158,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Friedenspreis-ffm-2009-magris-010-aa.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00198">
                     <persName>Malmberg, Helga</persName>
@@ -4061,6 +4257,10 @@
                     <occupation key="https://d-nb.info/gnd/4046517-2">Politiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4182759-4">Stadtrat</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Viktor%20Matejka%201991.jpeg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00203">
                     <persName>Mautner, Franz H.</persName>
@@ -4120,6 +4320,10 @@
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
                     <occupation key="https://d-nb.info/gnd/4055786-8">Sozialist</occupation>
                     <occupation key="https://d-nb.info/gnd/4147605-0">Chefredakteur</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Mayer.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00205">
                     <persName>Melzer, Gerhard</persName>
@@ -4195,6 +4399,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Walter%20Methlagl.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00209">
                     <persName>Missac, Pierre</persName>
@@ -4299,6 +4507,10 @@
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4140241-8">Dramatiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Walter%20Muschg%20UBH%20Portr%20BS%20Muschg%20W%201898%2C%201a.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00213">
                     <persName>Musil, Robert</persName>
@@ -4331,6 +4543,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4165775-5">Kritiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4177294-5">Redakteur</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Musil.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00214">
                     <persName>Mühlher, Robert</persName>
@@ -4345,6 +4561,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4145258-6">Bibliothekar</occupation>
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20M%C3%BChlher-2.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00215">
                     <persName>Mühsam, Erich</persName>
@@ -4375,6 +4595,10 @@
                     <occupation key="https://d-nb.info/gnd/4177294-5">Redakteur</occupation>
                     <occupation key="https://d-nb.info/gnd/4159575-0">Herausgeber</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20146-1981-003-08%2C%20Erich%20M%C3%BChsam.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00216">
                     <persName>Müller, Gerd</persName>
@@ -4415,6 +4639,10 @@
                     <occupation key="https://d-nb.info/gnd/4138343-6">Verleger</occupation>
                     <occupation key="https://d-nb.info/gnd/4176310-5">Publizist</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Naumann.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00220">
                     <persName>Nedomansky, Herbert</persName>
@@ -4430,6 +4658,10 @@
                         <date when-iso="1953">1953</date>
                     </death>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#notKnown">Unbekannt</sex>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/N%C3%A9meth%20Andor%2C%201942.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00222">
                     <persName>Reifferscheidt, Friedrich M.</persName>
@@ -4752,6 +4984,10 @@
                     <occupation key="https://d-nb.info/gnd/4167838-2">Literarhistoriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4167349-9">Lektor &lt;Verlag&gt;</occupation>
                     <occupation key="https://d-nb.info/gnd/4165775-5">Kritiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Fritz%20J.%20Raddatz%20001.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00243">
                     <persName>Radecki, Sigismund von</persName>
@@ -4822,6 +5058,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Ramus.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00246">
                     <persName>Rauscher, Otto</persName>
@@ -4859,6 +5099,10 @@
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
                     <occupation key="https://d-nb.info/gnd/4182545-7">Sprecher</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Boerne-preis-2007-ffm006.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00248">
                     <persName>Reichert, Herbert William</persName>
@@ -5032,6 +5276,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Rainer%20Maria%20Rilke%201900.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00256">
                     <persName>Rischbieter, Henning</persName>
@@ -5175,6 +5423,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
                     <occupation key="https://d-nb.info/gnd/4055409-0">Soldat</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Roth%20%281926%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00263">
                     <persName>Rychner, Max</persName>
@@ -5271,6 +5523,10 @@
                     <occupation key="https://d-nb.info/gnd/4167349-9">Lektor &lt;Verlag&gt;</occupation>
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4294338-3">Drehbuchautor</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20R%C3%BChmkorf%202004%201.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00266">
                     <persName>Sailer, Franz Josef</persName>
@@ -5356,6 +5612,10 @@
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4029050-5">Jurist</occupation>
                     <occupation key="https://d-nb.info/gnd/4116469-6">Sekretär</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Kosel%20%E2%80%93%20Richard%20von%20Schaukal.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00271">
                     <persName>Scheichl, Sigurd Paul</persName>
@@ -5476,6 +5736,10 @@
                     <occupation key="https://d-nb.info/gnd/4140241-8">Dramatiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4003157-3">Arzt</occupation>
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Schnitzler%201912.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00276">
                     <persName>Schott, Rolf</persName>
@@ -5676,6 +5940,10 @@
                     <occupation key="https://d-nb.info/gnd/4464763-3">Essayist</occupation>
                     <occupation key="https://d-nb.info/gnd/4138343-6">Verleger</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/ManesSperber.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00292">
                     <persName>Spiel, Hilde</persName>
@@ -5922,6 +6190,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4165775-5">Kritiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/USIS%20-%20Friedrich%20Torberg%201%20crop.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00306">
                     <persName>Toulmin, Stephen Edelston</persName>
@@ -5966,6 +6238,10 @@
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4002475-1">Apotheker</occupation>
                     <occupation key="https://d-nb.info/gnd/4167564-2">Librettist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Georg%20Trakl.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00308">
                     <persName>Tucholsky, Kurt</persName>
@@ -6000,6 +6276,10 @@
                     <occupation key="https://d-nb.info/gnd/4029050-5">Jurist</occupation>
                     <occupation key="https://d-nb.info/gnd/4140241-8">Dramatiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4167564-2">Librettist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/TucholskyParis1928.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00309">
                     <persName>Uhlig, Helmut</persName>
@@ -6106,6 +6386,10 @@
                     <occupation key="https://d-nb.info/gnd/4398838-6">Dramaturg</occupation>
                     <occupation key="https://d-nb.info/gnd/4614675-1">Theaterwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4398838-6">Dramaturg</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Reinhard%20Urbach%20in%20Freiburg%20im%20Breisgau%2C%2015.%20Mai%202024.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00314">
                     <persName>Viertel, Berthold</persName>
@@ -6195,6 +6479,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4199236-2">Philologe</occupation>
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Wagenknecht.JPG?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00318">
                     <persName>Pollak, Walter</persName>
@@ -6310,6 +6598,10 @@
                     <occupation key="https://d-nb.info/gnd/4167564-2">Librettist</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4165775-5">Kritiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Weigel%2C%20Vienna%2C%20Hofburg%2C%20%27Buchwoche%27%2C%201974-11-23.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00324">
                     <persName>Weiler, Björn Uwe</persName>
@@ -6343,6 +6635,10 @@
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-25686-0004%2C%20Leipzig%2C%20Autorenkonferenz%2C%20Gloger%2C%20Weiskopf%2C%20Wedding.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00326">
                     <persName>Weitzmann, Siegfried</persName>
@@ -6414,6 +6710,10 @@
                     <occupation key="https://d-nb.info/gnd/4185044-0">Theaterintendant</occupation>
                     <occupation key="https://d-nb.info/gnd/4398838-6">Dramaturg</occupation>
                     <occupation key="https://d-nb.info/gnd/4398844-1">Theaterdirektor</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%BCnther%20Fleckenstein%202017.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00328">
                     <persName>Hecht, Werner</persName>
@@ -6577,6 +6877,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Viktor%20Zenker%20%281865-1946%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00336">
                     <persName>Zohn, Harry</persName>
@@ -6662,6 +6966,10 @@
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
                     <occupation key="https://d-nb.info/gnd/4294338-3">Drehbuchautor</occupation>
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20de%20Mendelssohn%201945.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00343">
                     <persName>Ögg, Franz</persName>
@@ -6867,6 +7175,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4167838-2">Literarhistoriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4175734-8">Privatdozent</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Wolfgang%20Beutin.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00358">
                     <persName>Bilke, Martina</persName>
@@ -6935,6 +7247,10 @@
                     </death>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4045790-4">Philosoph</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Bouveresse%202009.png?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00363">
                     <persName>Branscombe, Peter J.</persName>
@@ -6983,6 +7299,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/7773640-0">Textilingenieur</occupation>
                     <occupation key="https://d-nb.info/gnd/4398863-5">Kulturphilosoph</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Broch%20portrait%20photograph%2C%201909.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00366">
                     <persName>Baehr, Rudolf</persName>
@@ -7099,6 +7419,10 @@
                     </death>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4032009-1">Komponist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/MaxDeutsch.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00372">
                     <persName>Diehl, Siegfried</persName>
@@ -7163,6 +7487,10 @@
                     <occupation key="https://d-nb.info/gnd/4039308-2">Militärarzt</occupation>
                     <occupation key="https://d-nb.info/gnd/4294338-3">Drehbuchautor</occupation>
                     <occupation key="https://d-nb.info/gnd/4185045-2">Theaterkritiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Doeblin%201930.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00375">
                     <persName>Egli-Schwab, Fritz</persName>
@@ -7372,6 +7700,10 @@
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4177294-5">Redakteur</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Murray%20G.%20Hall%2C%20Austro-Canadian%20literary%20historian%20specializing%20in%2019th%20and%2020th%20century%20Austrian%20publishing%20history.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00389">
                     <persName>Kadrnoska, Franz</persName>
@@ -7460,6 +7792,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4147605-0">Chefredakteur</occupation>
                     <occupation key="https://d-nb.info/gnd/4138343-6">Verleger</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Horowitz%20-%20Buchmesse%20Wien%202019.JPG?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00395">
                     <persName>Huppert, Hugo</persName>
@@ -7547,6 +7883,10 @@
                     <occupation key="https://d-nb.info/gnd/4123077-2">Dramatikerin</occupation>
                     <occupation key="https://d-nb.info/gnd/4372438-3">Übersetzerin</occupation>
                     <occupation key="https://d-nb.info/gnd/4053311-6">Schriftstellerin</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Gina%20Kaus.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00401">
                     <persName>Klettenhammer, Sieglinde</persName>
@@ -7599,6 +7939,10 @@
                     <occupation key="https://d-nb.info/gnd/4012434-4">Dirigent</occupation>
                     <occupation key="https://d-nb.info/gnd/4131406-2">Pianist</occupation>
                     <occupation key="https://d-nb.info/gnd/4170836-2">Musikwissenschaftler</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-14055-0002%2C%20Berlin%2C%20Beethoven-Ehrung.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00404">
                     <persName>Koll, Alfred</persName>
@@ -7835,6 +8179,10 @@
                     <occupation key="https://d-nb.info/gnd/4398863-5">Kulturphilosoph</occupation>
                     <occupation key="https://d-nb.info/gnd/4167838-2">Literarhistoriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Luk%C3%A1cs%20Gy%C3%B6rgy.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00417">
                     <persName>Lunzer, Heinz</persName>
@@ -7888,6 +8236,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Wolfgang%20Mayer%20Koenig.JPG?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00420">
                     <persName>Menges, Karl</persName>
@@ -7943,6 +8295,10 @@
                     <occupation key="https://d-nb.info/gnd/4199236-2">Philologe</occupation>
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Wolfgang%20Mieder.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00423">
                     <persName>Mitscherlich-Nielsen, Margarete</persName>
@@ -8176,6 +8532,10 @@
                     <occupation key="https://d-nb.info/gnd/4165775-5">Kritiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4165775-5">Kritiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Polgar%20Foto%20Max%20Fenichel.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00434">
                     <persName>Pollak, Michael</persName>
@@ -8384,6 +8744,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4138343-6">Verleger</occupation>
                     <occupation key="https://d-nb.info/gnd/4199236-2">Philologe</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Manfred%20Schl%C3%B6sser55A3175%20klein%281%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00452">
                     <persName>Schmidt, Johann N.</persName>
@@ -8472,6 +8836,10 @@
                     <occupation key="https://d-nb.info/gnd/4165775-5">Kritiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4177294-5">Redakteur</occupation>
                     <occupation key="https://d-nb.info/gnd/4130594-2">Lehrbeauftragter</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Schuh%20O-T%C3%B6ne2008a.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00456">
                     <persName>Schuhmann, Klaus</persName>
@@ -8603,6 +8971,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4029050-5">Jurist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Walter%20Serner%20%281889-1942%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00462">
                     <persName>Sherman, Murray H.</persName>
@@ -8653,6 +9025,10 @@
                     <occupation key="https://d-nb.info/gnd/4569041-8">Kulturkritiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4045790-4">Philosoph</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/George%20Steiner%202013%20%28cropped%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00466">
                     <persName>Stremmel, Jochen</persName>
@@ -8723,6 +9099,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#notKnown">Unbekannt</sex>
                     <occupation key="https://d-nb.info/gnd/4047666-2">Psychiater</occupation>
                     <occupation key="https://d-nb.info/gnd/4176201-0">Psychoanalytiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Thomas%20S%20Szasz.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00470">
                     <persName>Teusch, Ulrich</persName>
@@ -8798,6 +9178,10 @@
                     <occupation key="https://d-nb.info/gnd/4033654-2">Kunsthistoriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4398836-2">Museumsdirektor</occupation>
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Tietze%20%281880%E2%80%931954%29%201927%20%C2%A9%20Georg%20Fayer%20%281892%E2%80%931950%29%20OeNB%2010452443.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00473">
                     <persName>Unglaub, Erich</persName>
@@ -8839,6 +9223,10 @@
                     <occupation key="https://d-nb.info/gnd/4156861-8">Germanistin</occupation>
                     <occupation key="https://d-nb.info/gnd/4423722-4">Literaturwissenschaftlerin</occupation>
                     <occupation key="https://d-nb.info/gnd/4648709-8">Musikwissenschaftlerin</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Nike%20Wagner.png?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00476">
                     <persName>Walla, Fred</persName>
@@ -9009,6 +9397,10 @@
                     <occupation key="https://d-nb.info/gnd/4044300-0">Pädagoge</occupation>
                     <occupation key="https://d-nb.info/gnd/4002844-6">Architekt</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Wittgenstein.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00485">
                     <persName>Wollschläger, Hans</persName>
@@ -9141,6 +9533,10 @@
                     </death>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4045790-4">Philosoph</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/GHvonWright.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00505">
                     <persName>Goltschnigg, Dietmar</persName>
@@ -9277,6 +9673,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#female">Weiblich</sex>
                     <occupation key="https://d-nb.info/gnd/4362366-9">Philologin</occupation>
                     <occupation key="https://d-nb.info/gnd/4423722-4">Literaturwissenschaftlerin</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/T.%20Erd%C3%A9lyi%20Ilona.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00546">
                     <persName>Paulsen, Wolfgang</persName>
@@ -9397,6 +9797,10 @@
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
                     <occupation key="https://d-nb.info/gnd/4159575-0">Herausgeber</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Helmut%20Schanze.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00503">
                     <persName>Murdoch, Brian Oliver</persName>
@@ -9608,6 +10012,10 @@
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Christoph%20K%C3%B6nig%20im%20Jahr%202022.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00507">
                     <persName>Brandfellner, Franz Josef</persName>
@@ -9665,6 +10073,10 @@
                     <occupation key="https://d-nb.info/gnd/4175053-6">Politologe</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
                     <occupation key="https://d-nb.info/gnd/4029050-5">Jurist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Leserfoto%20SW.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00501">
                     <persName>Mádl, Antal</persName>
@@ -9869,6 +10281,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4025098-2">Historiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Dieter-Anton%20Binder%20-%20Veranstaltung%20%E2%80%9EHGM-neudenken%E2%80%9C.JPG?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00554">
                     <persName>Sorge, Giselher</persName>
@@ -10000,6 +10416,10 @@
                     <occupation key="https://d-nb.info/gnd/4029050-5">Jurist</occupation>
                     <occupation key="https://d-nb.info/gnd/4177294-5">Redakteur</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Reinhard%20Merkel.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00562">
                     <persName>Jung, Jochen</persName>
@@ -10021,6 +10441,10 @@
                     <occupation key="https://d-nb.info/gnd/4167349-9">Lektor &lt;Verlag&gt;</occupation>
                     <occupation key="https://d-nb.info/gnd/4199236-2">Philologe</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Jochen%20Jung-1.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00563">
                     <persName>Krleža, Miroslav</persName>
@@ -10049,6 +10473,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Miroslav%20Krle%C5%BEa%201953.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00564">
                     <persName>Lauer, Reinhard</persName>
@@ -10076,6 +10504,10 @@
                     </death>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4322831-8">Slawist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Reinhard%20Lauer.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00565">
                     <persName>Ungar, Leopold</persName>
@@ -10183,6 +10615,10 @@
                     <occupation key="https://d-nb.info/gnd/4464763-3">Essayist</occupation>
                     <occupation key="https://d-nb.info/gnd/4167874-6">Literaturkritiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4159575-0">Herausgeber</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Karl-Markus%20Gau%C3%9F.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00570">
                     <persName>Patka, Erika</persName>
@@ -10282,6 +10718,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Johann-Holzner.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00575">
                     <persName>Wiesmüller, Wolfgang</persName>
@@ -10354,6 +10794,10 @@
                     </birth>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Josef%20Haslinger%20-%20A%20Prejudicial%20Enquiry%20%288058618644%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00580">
                     <persName>Leonhard, Max</persName>
@@ -10434,6 +10878,10 @@
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
                     <occupation key="https://d-nb.info/gnd/4176310-5">Publizist</occupation>
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/USIS%20-%20Ernst%20Schoenwiese%20II.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00584">
                     <persName>Loužil, Jaromír</persName>
@@ -10490,6 +10938,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4030020-1">Katholischer Theologe</occupation>
                     <occupation key="https://d-nb.info/gnd/4199497-8">Prälat</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Bernhard%20Hanssler.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00587">
                     <persName>Guttenbrunner, Michael</persName>
@@ -10750,6 +11202,10 @@
                     <occupation key="https://d-nb.info/gnd/4485235-6">Kulturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-E1114-0201-010%2C%20Berlin%2C%201.%20DSV-Jahreskonferenz%2C%20Horst%20Haase.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00603">
                     <persName>Karádi, Éva</persName>
@@ -10803,6 +11259,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4333843-4">Satiriker</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20thoma%20karl%20klimsch1909.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00606">
                     <persName>Volkert, Wilhelm</persName>
@@ -10884,6 +11344,10 @@
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
                     <occupation key="https://d-nb.info/gnd/4003982-1">Autor</occupation>
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Sedlaczek.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00610">
                     <persName>Hanreich, Günther</persName>
@@ -10908,6 +11372,10 @@
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%BCnter%20Helmes.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00612">
                     <persName>Stein, Hannes</persName>
@@ -10926,6 +11394,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Hannes%20Stein.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00613">
                     <persName>Tausk, Victor</persName>
@@ -10954,6 +11426,10 @@
                     <occupation key="https://d-nb.info/gnd/4029050-5">Jurist</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Viktor%20Tausk%20%281900%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00614">
                     <persName>Schöne, Albrecht</persName>
@@ -10977,6 +11453,10 @@
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
                     <occupation key="https://d-nb.info/gnd/4224183-2">Linguist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20Sch%C3%B6ne%2C%20Pour%20le%20Merite%202014.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00615">
                     <persName>Rode-Breymann, Susanne</persName>
@@ -10988,6 +11468,10 @@
                     </birth>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#female">Weiblich</sex>
                     <occupation key="https://d-nb.info/gnd/4648709-8">Musikwissenschaftlerin</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/2014-01-26%20Wanderausstellung%20SYNAGOGE%20UND%20TEMPEL%20%28Bet%20Tfila%29%20Villa%20Seligmann%20Hannover%2C%2040%20Helwig%20Schmidt-Glintzer%20Susanne%20Rode-Breymann%20Andor%20Izs%C3%A1k%20%28cropped%29.JPG?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00616">
                     <persName>Fuld, Werner</persName>
@@ -11031,6 +11515,10 @@
                     </death>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4032009-1">Komponist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Composer%20Alexander%20Goehr.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00618">
                     <persName>Lang, Ulrike</persName>
@@ -11093,6 +11581,10 @@
                     <occupation key="https://d-nb.info/gnd/4153179-6">Schauspielerin</occupation>
                     <occupation key="https://d-nb.info/gnd/4153179-6">Schauspielerin</occupation>
                     <occupation key="https://d-nb.info/gnd/4707009-2">Kabarettistin</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/B.%20Ebinger%20Binder.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00622">
                     <persName>Blei, Franz</persName>
@@ -11124,6 +11616,10 @@
                     <occupation key="https://d-nb.info/gnd/4052154-0">Schauspieler</occupation>
                     <occupation key="https://d-nb.info/gnd/4159575-0">Herausgeber</occupation>
                     <occupation key="https://d-nb.info/gnd/4140241-8">Dramatiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Blei%20%281918%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00623">
                     <persName>Gabrisch, Anne</persName>
@@ -11159,6 +11655,10 @@
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
                     <occupation key="https://d-nb.info/gnd/4045790-4">Philosoph</occupation>
                     <occupation key="https://d-nb.info/gnd/4485235-6">Kulturwissenschaftler</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/K.%20Sauerland.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00625">
                     <persName>Berger, Peter</persName>
@@ -11292,6 +11792,10 @@
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
                     <occupation key="https://d-nb.info/gnd/4306782-7">Kommentator</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Pelinka%202024%20BHO-2574.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00638">
                     <persName>Lersch, Barbara</persName>
@@ -11390,6 +11894,10 @@
                     <occupation key="https://d-nb.info/gnd/4029050-5">Jurist</occupation>
                     <occupation key="https://d-nb.info/gnd/4193577-9">Selbstverlag</occupation>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/GoeckingkLFG.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00644">
                     <persName>Paul, Jean-Marie</persName>
@@ -11681,6 +12189,10 @@
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4398838-6">Dramaturg</occupation>
                     <occupation key="https://d-nb.info/gnd/4177294-5">Redakteur</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Hans-Veigl%202019.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00661">
                     <persName>Jarka, Horst</persName>
@@ -11733,6 +12245,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4046517-2">Politiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4029050-5">Jurist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Bruno%20Kreisky%201983.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00665">
                     <persName>Pattillo-Hess, John</persName>
@@ -11822,6 +12338,10 @@
                     </death>
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#notKnown">Unbekannt</sex>
                     <occupation key="https://d-nb.info/gnd/4055930-0">Soziologe</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Steinert.JPG?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00671">
                     <persName>Braakenburg, Johannes J.</persName>
@@ -11869,6 +12389,10 @@
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
                     <occupation key="https://d-nb.info/gnd/4040841-3">Musiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4168391-2">Lyriker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Werfel.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00673">
                     <persName>Verweyen, Theodor</persName>
@@ -11940,6 +12464,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4053309-8">Schriftsteller</occupation>
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Josef%20Czernin-5924%20%289756866222%29.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00679">
                     <persName>Dietrich, Margret</persName>
@@ -11986,6 +12514,10 @@
                     <sex value="https://d-nb.info/standards/vocab/gnd/gender#male">Männlich</sex>
                     <occupation key="https://d-nb.info/gnd/4199236-2">Philologe</occupation>
                     <occupation key="https://d-nb.info/gnd/4156858-8">Germanist</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Prof%20Hubert%20Or%C5%82owski.JPG?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00681">
                     <persName>Chargaff, Erwin</persName>
@@ -12035,6 +12567,10 @@
                     <occupation key="https://d-nb.info/gnd/4182545-7">Sprecher</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
                     <occupation key="https://d-nb.info/gnd/4140123-2">Sozialwissenschaftler</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/2014-g%C3%B6ttingen-historikertag%20087.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00684">
                     <persName>Turnheim, Michael</persName>
@@ -12084,6 +12620,10 @@
                     <occupation key="https://d-nb.info/gnd/4028781-6">Journalist</occupation>
                     <occupation key="https://d-nb.info/gnd/4159575-0">Herausgeber</occupation>
                     <occupation key="https://d-nb.info/gnd/4147605-0">Chefredakteur</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Armin%20Thurnher%20%28Die%20%C3%B6ffentliche%20bessere%20Medienenquete%2C%20Wien%202018%29%20c.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00686">
                     <persName>Kranner, Georg</persName>
@@ -12288,6 +12828,10 @@
                     <occupation key="https://d-nb.info/gnd/1160731519">Kulturpolitiker</occupation>
                     <occupation key="https://d-nb.info/gnd/4012401-0">Diplomat</occupation>
                     <occupation key="https://d-nb.info/gnd/4025098-2">Historiker</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Tag%20der%20Europ%C3%A4ischen%20Union%20zur%20Bek%C3%A4mpfung%20des%20Menschenhandels%20%2848909134732%29%20%28cropped%29%20-%20Emil%20Brix.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00698">
                     <persName>Schmid-Bortenschlager, Sigrid</persName>
@@ -12377,6 +12921,10 @@
                     <occupation key="https://d-nb.info/gnd/4167889-8">Literaturwissenschaftler</occupation>
                     <occupation key="https://d-nb.info/gnd/4025243-7">Hochschullehrer</occupation>
                     <occupation key="https://d-nb.info/gnd/4061414-1">Übersetzer</occupation>
+                    <figure>
+                        <ab type="publisher">Wikimedia Commons</ab>
+                        <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Raoul%20Schrott.jpg?width=270"/>
+                    </figure>
                 </person>
                 <person xml:id="kab-pers-00704">
                     <persName>Jäckle, Renate</persName>
