@@ -118,6 +118,12 @@ def enrich_person(person, record, places):
             person, f"{TEI}occupation", {"key": profession["id"]}
         )
         occupation.text = profession["label"]
+    for depiction in record.get("depiction", []):
+        figure = ET.SubElement(person, f"{TEI}figure")
+        ET.SubElement(figure, f"{TEI}ab", {"type": "publisher"}).text = depiction[
+            "publisher"
+        ]
+        ET.SubElement(figure, f"{TEI}graphic", {"url": depiction["thumbnail"]})
 
 
 def main():
