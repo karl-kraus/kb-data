@@ -4247,6 +4247,107 @@
                     <idno type="Wikidata">Q5879</idno>
                 </person>
 
+                <person xml:id="kab-pers-00750">
+                    <persName>Voegelin, Eric</persName>
+                    <idno type="GND">118627368</idno>
+                    <idno type="Wikidata">Q704039</idno>
+                </person>
+
+                <person xml:id="kab-pers-00751">
+                    <persName>Piscator, Erwin</persName>
+                    <idno type="GND">118594648</idno>
+                    <idno type="Wikidata">Q60978</idno>
+                </person>
+
+                <person xml:id="kab-pers-00752">
+                    <persName>Loos, Adolf</persName>
+                    <idno type="GND">11857423X</idno>
+                    <idno type="Wikidata">Q44323</idno>
+                </person>
+
+                <person xml:id="kab-pers-00753">
+                    <persName>Stifter, Adalbert</persName>
+                    <idno type="GND">118618156</idno>
+                    <idno type="Wikidata">Q168542</idno>
+                </person>
+
+                <person xml:id="kab-pers-00754">
+                    <persName>Markus, Joseph</persName>
+                    <idno type="GND">12676784X</idno>
+                </person>
+
+                <person xml:id="kab-pers-00755">
+                    <persName>Schiller, Friedrich</persName>
+                    <idno type="GND">118607626</idno>
+                    <idno type="Wikidata">Q22670</idno>
+                </person>
+
+                <person xml:id="kab-pers-00756">
+                    <persName>Wilde, Oscar</persName>
+                    <idno type="GND">118632779</idno>
+                    <idno type="Wikidata">Q30875</idno>
+                </person>
+
+                <person xml:id="kab-pers-00757">
+                    <persName>Mann, Thomas</persName>
+                    <idno type="GND">118577166</idno>
+                    <idno type="Wikidata">Q37030</idno>
+                </person>
+
+                <person xml:id="kab-pers-00758">
+                    <persName>Hofmannsthal, Hugo von</persName>
+                    <idno type="GND">118552759</idno>
+                    <idno type="Wikidata">Q51513</idno>
+                </person>
+
+                <person xml:id="kab-pers-00759">
+                    <persName>Schönberg, Arnold</persName>
+                    <idno type="GND">118610023</idno>
+                    <idno type="Wikidata">Q154770</idno>
+                </person>
+
+                <person xml:id="kab-pers-00760">
+                    <persName>Marx, Karl</persName>
+                    <idno type="GND">118578537</idno>
+                    <idno type="Wikidata">Q9061</idno>
+                </person>
+
+                <person xml:id="kab-pers-00761">
+                    <persName>Zweig, Stefan</persName>
+                    <idno type="GND">118637479</idno>
+                    <idno type="Wikidata">Q78491</idno>
+                </person>
+
+                <person xml:id="kab-pers-00762">
+                    <persName>Schopenhauer, Arthur</persName>
+                    <idno type="GND">118610465</idno>
+                    <idno type="Wikidata">Q38193</idno>
+                </person>
+
+                <person xml:id="kab-pers-00763">
+                    <persName>Lessing, Gotthold Ephraim</persName>
+                    <idno type="GND">118572121</idno>
+                    <idno type="Wikidata">Q34628</idno>
+                </person>
+
+                <person xml:id="kab-pers-00764">
+                    <persName>Čapek, Karel</persName>
+                    <persName type="variant">Capek, Karl</persName>
+                    <idno type="GND">118668250</idno>
+                    <idno type="Wikidata">Q155855</idno>
+                </person>
+
+                <person xml:id="kab-pers-00765">
+                    <persName>Hora, Josef</persName>
+                    <idno type="GND">11877493X</idno>
+                    <idno type="Wikidata">Q1357947</idno>
+                </person>
+
+                <person xml:id="kab-pers-00766">
+                    <persName>Münzer, Jan</persName>
+                    <idno type="GND">127805095</idno>
+                </person>
+
                 <person xml:id="kab-pers-007xx">
                     <persName>xx</persName>
                     <idno type="GND">xx</idno>
