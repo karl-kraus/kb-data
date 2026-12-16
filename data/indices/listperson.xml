@@ -960,6 +960,7 @@
 
                 <person xml:id="kab-pers-00167">
                     <persName>Kohn, Caroline</persName>
+                    <persName type="alias">Sternbach-Gärtner, Lotte</persName>
                     <idno type="GND">116308540</idno>
                     <idno type="Wikidata">Q95686732</idno>
                 </person>
@@ -4003,6 +4004,253 @@
                     <!-- Plausibilitätsprüfung: Werkbezug durch zeitgenössischen Nachweis der Mitübersetzung von The Last Days of Mankind (1974);
                      Lebensdaten (geb. 1943, zum Übersetzungszeitpunkt ca. 30/31 Jahre alt) und fachliches Profil als Germanistin und
                      Übersetzungswissenschaftlerin sind mit der Tätigkeit als Übersetzerin vereinbar. -->
+                </person>
+
+                <person xml:id="kab-pers-00710">
+                    <persName>Vass, Josef</persName>
+                    <idno type="GND">1011578867</idno>
+                    <idno type="Wikidata">Q131773223</idno>
+                </person>
+
+                <person xml:id="kab-pers-00711">
+                    <persName>Grünsteidl, Edith</persName>
+                </person>
+
+                <person xml:id="kab-pers-00712">
+                    <persName>Arndorfer, Manfred</persName>
+                </person>
+
+                <person xml:id="kab-pers-00713">
+                    <persName>Nádherný von Borutin, Sidonie</persName>
+                    <idno type="GND">118785567</idno>
+                    <idno type="Wikidata">Q544013</idno>
+                </person>
+
+                <person xml:id="kab-pers-00714">
+                    <persName>Hitler, Adolf</persName>
+                    <idno type="GND">118551655</idno>
+                    <idno type="Wikidata">Q352</idno>
+                </person>
+
+                <person xml:id="kab-pers-00715">
+                    <persName>Dollfuß, Engelbert</persName>
+                    <idno type="GND">118526561</idno>
+                    <idno type="Wikidata">Q11734</idno>
+                </person>
+
+                <person xml:id="kab-pers-00716">
+                    <persName>Péguy, Charles</persName>
+                    <idno type="GND">118739824</idno>
+                    <idno type="Wikidata">Q334965</idno>
+                </person>
+
+                <person xml:id="kab-pers-00717">
+                    <persName>Bloy, Léon</persName>
+                    <idno type="GND">118511866</idno>
+                    <idno type="Wikidata">Q462666</idno>
+                </person>
+
+                <person xml:id="kab-pers-00718">
+                    <persName>Valéry, Paul</persName>
+                    <idno type="GND">118625985</idno>
+                    <idno type="Wikidata">Q200639</idno>
+                </person>
+
+                <person xml:id="kab-pers-00719">
+                    <persName>Prévert, Jacques</persName>
+                    <idno type="GND">118596446</idno>
+                    <idno type="Wikidata">Q165274</idno>
+                </person>
+
+                <person xml:id="kab-pers-00720">
+                    <persName>Zerzer, Julius</persName>
+                    <idno type="GND">116983671</idno>
+                    <idno type="Wikidata">Q1713080</idno>
+                </person>
+
+                <person xml:id="kab-pers-00721">
+                    <persName>Kalmar, Annie</persName>
+                    <idno type="GND">121421678</idno>
+                    <idno type="Wikidata">Q17310310</idno>
+                </person>
+
+                <person xml:id="kab-pers-00722">
+                    <persName>Kerr, Alfred</persName>
+                    <idno type="GND">11856157X</idno>
+                    <idno type="Wikidata">Q70396</idno>
+                </person>
+
+                <person xml:id="kab-pers-00723">
+                    <persName>Netzer, Remigius</persName>
+                    <idno type="GND">116945028</idno>
+                    <idno type="Wikidata">Q1715314</idno>
+                </person>
+
+                <person xml:id="kab-pers-00724">
+                    <persName>Altenberg, Peter</persName>
+                    <idno type="GND">118502255</idno>
+                    <idno type="Wikidata">Q44972</idno>
+                </person>
+
+                <person xml:id="kab-pers-00725">
+                    <persName>Offenbach, Jacques</persName>
+                    <idno type="GND">18589598</idno>
+                    <idno type="Wikidata">Q41555</idno>
+                </person>
+
+                <person xml:id="kab-pers-00726">
+                    <persName>Marc, Franz</persName>
+                    <idno type="GND">11857745X</idno>
+                    <idno type="Wikidata">Q44054</idno>
+                </person>
+
+                <person xml:id="kab-pers-00727">
+                    <persName>Ray, Marcel</persName>
+                    <idno type="GND">117690961</idno>
+                    <idno type="Wikidata">Q55077496</idno>
+                </person>
+
+                <person xml:id="kab-pers-00728">
+                    <persName>Stoessl, Otto</persName>
+                    <idno type="GND">118798987</idno>
+                    <idno type="Wikidata">Q2040715</idno>
+                </person>
+
+                <person xml:id="kab-pers-00729">
+                    <persName>Nestroy, Johann</persName>
+                    <idno type="GND">118587080</idno>
+                    <idno type="Wikidata">Q44862</idno>
+                </person>
+
+                <person xml:id="kab-pers-00730">
+                    <persName>Janowitz, Franz</persName>
+                    <idno type="GND">119060906</idno>
+                    <idno type="Wikidata">Q1447451</idno>
+                </person>
+
+                <person xml:id="kab-pers-00731">
+                    <persName>Eisner, Kurt</persName>
+                    <idno type="GND">118529706</idno>
+                    <idno type="Wikidata">Q76440</idno>
+                </person>
+
+                <person xml:id="kab-pers-00732">
+                    <persName>Landauer, Gustav</persName>
+                    <idno type="GND">118569074</idno>
+                    <idno type="Wikidata">Q61723</idno>
+                </person>
+
+                <person xml:id="kab-pers-00733">
+                    <persName>Liebknecht, Wilhelm</persName>
+                    <idno type="GND">118572768</idno>
+                    <idno type="Wikidata">Q20127</idno>
+                </person>
+
+                <person xml:id="kab-pers-00734">
+                    <persName>Liliencron, Detlev von</persName>
+                    <idno type="GND">118572954</idno>
+                    <idno type="Wikidata">Q21119</idno>
+                </person>
+
+                <person xml:id="kab-pers-00735">
+                    <persName>Strindberg, August</persName>
+                    <idno type="GND">118619314</idno>
+                    <idno type="Wikidata">Q7724</idno>
+                </person>
+
+                <person xml:id="kab-pers-00736">
+                    <persName>Wedekind, Frank</persName>
+                    <idno type="GND">118629867</idno>
+                    <idno type="Wikidata">Q57619</idno>
+                </person>
+
+                <person xml:id="kab-pers-00737">
+                    <persName>Wittels, Fritz</persName>
+                    <idno type="GND">119429764</idno>
+                    <idno type="Wikidata">Q3087958</idno>
+                </person>
+
+                <person xml:id="kab-pers-00738">
+                    <persName>Freud, Sigmund</persName>
+                    <idno type="GND">118535315</idno>
+                    <idno type="Wikidata">Q9215</idno>
+                </person>
+
+                <person xml:id="kab-pers-00739">
+                    <persName>Wolf, Hugo</persName>
+                    <idno type="GND">118634712</idno>
+                    <idno type="Wikidata">Q215747</idno>
+                </person>
+
+                <person xml:id="kab-pers-00740">
+                    <persName>Kuhn, Helmut</persName>
+                    <idno type="GND">118725246</idno>
+                    <idno type="Wikidata">Q1603831</idno>
+                </person>
+
+                <person xml:id="kab-pers-00741">
+                    <persName>Völker, Klaus</persName>
+                    <idno type="GND">12165253X</idno>
+                    <idno type="Wikidata">Q1745823</idno>
+                </person>
+
+                <person xml:id="kab-pers-00742">
+                    <persName>Heine, Heinrich</persName>
+                    <idno type="GND">118548018</idno>
+                    <idno type="Wikidata">Q44403</idno>
+                </person>
+
+                <person xml:id="kab-pers-00743">
+                    <persName>Thomas, Adrienne</persName>
+                    <persName type="variant">Strauch, Adrienne Hertha</persName>
+                    <persName type="alias">Theobald, Erika</persName>
+                    <idno type="GND">117345563</idno>
+                    <idno type="Wikidata">Q76307</idno>
+                </person>
+
+                <person xml:id="kab-pers-00744">
+                    <persName>Nietzsche, Friedrich</persName>
+                    <idno type="GND">118587943</idno>
+                    <idno type="Wikidata">Q9358</idno>
+                </person>
+
+                
+                <person xml:id="kab-pers-00745">
+                    <persName>Konfuzius</persName>
+                    <persName type="variant">Kong, Qiu</persName>
+                    <idno type="GND">118565036</idno>
+                    <idno type="Wikidata">Q4604</idno>
+                </person>
+
+                <person xml:id="kab-pers-00746">
+                    <persName>Weininger, Otto</persName>
+                    <idno type="GND">118766309</idno>
+                    <idno type="Wikidata">Q78513</idno>
+                </person>
+
+                <person xml:id="kab-pers-00747">
+                    <persName>Klarmann, Adolf David</persName>
+                    <persName type="variant">Klarmann, Adolf D.</persName>
+                    <idno type="GND">116205423</idno>
+                    <idno type="Wikidata">Q94822329</idno>
+                </person>
+
+                <person xml:id="kab-pers-00748">
+                    <persName>George, Stefan</persName>
+                    <idno type="GND">11853856X</idno>
+                    <idno type="Wikidata">Q57187</idno>
+                </person>
+
+                <person xml:id="kab-pers-00749">
+                    <persName>Goethe, Johann Wolfgang von</persName>
+                    <idno type="GND">118540238</idno>
+                    <idno type="Wikidata">Q5879</idno>
+                </person>
+
+                <person xml:id="kab-pers-007xx">
+                    <persName>xx</persName>
+                    <idno type="GND">xx</idno>
+                    <idno type="Wikidata">xx</idno>
                 </person>
 
             </listPerson>
