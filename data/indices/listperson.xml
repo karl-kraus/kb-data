@@ -4348,6 +4348,49 @@
                     <idno type="GND">127805095</idno>
                 </person>
 
+                <person xml:id="kab-pers-00767">
+                    <persName>Dallago, Carl</persName>
+                    <idno type="GND">11852349X</idno>
+                    <idno type="Wikidata">Q1037424</idno>
+                </person>
+
+                <person xml:id="kab-pers-00768">
+                    <persName>Heinrich, Karl Borromäus</persName>
+                    <idno type="GND">116666048</idno>
+                    <idno type="Wikidata">Q23666562</idno>
+                </person>
+
+                <person xml:id="kab-pers-00769">
+                    <persName>Lenin, Vladimir Ilʹič</persName>
+                    <idno type="GND">118640402</idno>
+                    <idno type="Wikidata">Q1394</idno>
+                </person>
+
+                <person xml:id="kab-pers-00770">
+                    <persName>Franz Ferdinand, Österreich, Erzherzog</persName>
+                    <idno type="GND">118535005</idno>
+                    <idno type="Wikidata">Q43063</idno>
+                </person>
+
+                <person xml:id="kab-pers-00771">
+                    <persName>Harden, Maximilian</persName>
+                    <idno type="GND">118545892</idno>
+                    <idno type="Wikidata">Q63411</idno>
+                </person>
+
+                <person xml:id="kab-pers-00772">
+                    <persName>Békessy, Imre</persName>
+                    <idno type="GND">127442405</idno>
+                    <idno type="Wikidata">Q1660488</idno>
+                </person>
+
+                <person xml:id="kab-pers-00773">
+                    <persName>Améry, Jean</persName>
+                    <persName type="variant">Mayer, Hans Chaim</persName>
+                    <idno type="GND">118502549</idno>
+                    <idno type="Wikidata">Q15969</idno>
+                </person>
+
                 <person xml:id="kab-pers-007xx">
                     <persName>xx</persName>
                     <idno type="GND">xx</idno>

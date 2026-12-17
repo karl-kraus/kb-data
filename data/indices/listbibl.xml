@@ -3635,10 +3635,13 @@
                 <bibl xml:id="kab-entry-3.1.34">
                     <num type="id">3.1.34</num>
                     <num type="category">3.1</num>
-                    <title level="m">Studien über Karl Kraus. Carl Dallago: Karl Kraus, der Mensch.
-                        Ludwig von Ficker: Notiz über eine Vorlesung von Karl Kraus. Karl Borromäus
-                        Heinrich: Karl Kraus als Erzieher</title>
-                    
+
+                    <title level="m">Studien über Karl Kraus.</title>
+                        
+                    <author key="#kab-pers-00767">Carl Dallago: Karl Kraus, der Mensch</author>
+                    <author key="#kab-pers-00067">Ludwig von Ficker: Notiz über eine Vorlesung von Karl Kraus</author>
+                    <author key="#kab-pers-00768">Karl Borromäus Heinrich: Karl Kraus als Erzieher</author>
+                
                     <pubPlace key="#kab-place-00026">Innsbruck</pubPlace>
                     <publisher key="#kab-org-00021">Brenner-Verlag</publisher>
                     <date when="1913">1913</date>
@@ -3728,14 +3731,17 @@
                     
                     <note type="comment">K 2102. Vor allem auf die Persönlichkeit K.'s und auf den
                         gedanklichen Gehalt des Werkes ausgerichtet. Wichtig für die Einordnung K.'s
-                        in seine Zeit (z.B. umfangreiche Überlegungen zu Weininger). Hervorzuheben
+                        in seine Zeit (z.B. umfangreiche Überlegungen zu
+                        <rs type="person" subtype="subject" key="#kab-pers-00746">Weininger</rs>). Hervorzuheben
                         sind die Abschnitte über die Presse, über das Verhältnis von K.'s
                         Rechtsbegriff zum Privatleben und über das – im Grunde positive – Verhältnis
                         zu Österreich (24). Viertel erkennt, daß Schweigen bei K. Ausdruck der
                         Achtung gegenüber der nicht erwähnten Person ist, betont K.'s
                         Politikfremdheit und sieht in seiner Intellektualität nur einen Umweg zum
-                        Gedicht, zur Ursprünglichkeit zurück (64). Ausführlich über K.'s <hi rendition="#italic">Erzjudentum</hi>
-                        (53–62, 89–94), womit sich Liegler (<ref target="#kab-entry-2.1.06">2.1.06</ref>), S. 145 f., kritisch auseinandergesetzt hat. Sehr wenig
+                        Gedicht, zur Ursprünglichkeit zurück (64). Ausführlich über K.'s 
+                        <hi rendition="#italic">Erzjudentum</hi> (53–62, 89–94), womit sich
+                        <rs type="person" subtype="mentioned" key="#kab-pers-00191">Liegler</rs> (<ref target="#kab-entry-2.1.06">2.1.06</ref>), S. 145 f.,
+                        kritisch auseinandergesetzt hat. Sehr wenig
                         über Krieg und Kriegs-"Fackel", was angesichts der Entstehungszeit
                         überrascht. Nicht nur als Zeugnis für K.'s Wirkung immer noch
                         lesenswert.</note>
@@ -3787,8 +3793,10 @@
                     <note type="comment">Betont den episodischen Charakter von K.'s politischen
                         Sympathien. Für seine Satire gebe es den Begriff des Möglichen nicht, daher
                         kenne er auch keine Kompromisse. Dem einzelnen Politiker werde er dort
-                        gerecht, wo er die Persönlichkeit spüre, Lenin (!) so gut wie Franz
-                        Ferdinand. Trotz allen Differenzen bestünden wesentliche Übereinstimmungen
+                        gerecht, wo er die Persönlichkeit spüre,
+                        <rs type="person" subtype="subject" key="#kab-pers-00769">Lenin</rs> (!) so gut wie
+                        <rs type="person" subtype="subject" key="#kab-pers-00770">Franz Ferdinand</rs>.
+                        Trotz allen Differenzen bestünden wesentliche Übereinstimmungen
                         zwischen den Hoffnungen K.'s und den Zielen der Sozialdemokratie. K., der
                         den Verfasser kannte, hat sich in F 890/905 (Juli 1934) mit diesem Artikel
                         auseinandergesetzt.</note>
@@ -3815,8 +3823,10 @@
                         Geht vor allem auf K.'s politisches Verhalten ein. K. sei in diesem Bereich
                         kein wirklichkeitsfremder Idealist gewesen; 1934 habe er sich nicht als
                         Opportunist verhalten, sondern ehrlich an die Rettung Österreichs durch
-                        Dollfuß geglaubt. K.'s Bewunderer hätten sein Eintreten für Dollfuß und
-                        überhaupt seine Bereitschaft, in veränderten Situationen umzulernen, nicht
+                        <rs type="person" subtype="subject" key="#kab-pers-00715"></rs>Dollfuß
+                        geglaubt. K.'s Bewunderer hätten sein Eintreten für
+                        <rs type="person" subtype="subject" key="#kab-pers-00715"></rs>Dollfuß
+                        und überhaupt seine Bereitschaft, in veränderten Situationen umzulernen, nicht
                         verstanden; auf sie habe sein Verhalten wie <hi rendition="#italic">Häresie und Verrat</hi>
                         gewirkt.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
@@ -3899,9 +3909,10 @@
                     <num type="series">5</num>
                     
                     <note type="comment">Sehr widersprüchlicher Essay, in dem K. einerseits als
-                        <hi rendition="#italic">Zerrbild eines Kämpfers</hi> (46) abgewertet wird, andrerseits aber einzelne
-                        Werke und vor allem die Vorlesungen hymnisch gepriesen werden. Vgl. die
-                        polemischen Erwähnungen K.'s auf S. 16 und S. 355 dieses Bandes.</note>
+                        <hi rendition="#italic">Zerrbild eines Kämpfers</hi> (46) abgewertet wird,
+                        andrerseits aber einzelne Werke und vor allem die Vorlesungen hymnisch
+                        gepriesen werden. Vgl. die polemischen Erwähnungen K.'s auf S. 16 und S. 355
+                        dieses Bandes.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -3953,8 +3964,9 @@
                         Geistesgeschichte zurückzuverfolgen. Diese historischen Exkurse sind recht
                         anregend; sonst ist der auf den Aphorismen und der "Dritten Walpurgisnacht"
                         beruhende Aufsatz eher allgemein gehalten, sieht man von einigen
-                        Einzelbeobachtungen ab, etwa zur Vagheit der Gestalt Hitlers in "Dritte
-                        Walpurgisnacht" (68).</note>
+                        Einzelbeobachtungen ab, etwa zur Vagheit der Gestalt
+                        <rs type="person" subtype="subject" key="#kab-pers-00714">Hitlers</rs>
+                        in "Dritte Walpurgisnacht" (68).</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -3982,7 +3994,8 @@
                     <note type="comment">Geschickte Einführung weniger in das Werk als in die
                         Gedankenwelt von K., geht allerdings über Bekanntes selten hinaus, etwa in
                         einigen Gedanken über den 'Ursprung' (34 ff.) und in dem Hinweis auf
-                        mögliche stilistische Wirkungen K.'s auf Adorno (42). Im Anhang zur
+                        mögliche stilistische Wirkungen K.'s auf
+                        <rs type="person" subtype="subject" key="#kab-pers-00002">Adorno</rs> (42). Im Anhang zur
                         Übersetzung (einer Auswahl aus den drei Aphorismenbüchern) nützliche
                         Erläuterungen zu einigen Aphorismen, auch zu ihrem ersten Kontext in Essays
                         (367–375).</note>
@@ -4030,8 +4043,8 @@
                     
                     <biblScope unit="page">154–173</biblScope>
                     
-                    <note type="comment">Identisch mit dem <ref target="#kab-entry-3.1.46">Vorhergehenden</ref>. Die Zeitschrift ist u. a.
-                        in der Bayer. Staatsbibliothek vorhanden.</note>
+                    <note type="comment">Identisch mit dem <ref target="#kab-entry-3.1.46">Vorhergehenden</ref>.
+                        Die Zeitschrift ist u. a. in der Bayer. Staatsbibliothek vorhanden.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -4049,8 +4062,10 @@
                     <num>2. 1. Halbjahr</num>
                     <biblScope unit="page">241–243</biblScope>
                     
-                    <note type="comment">Wirft K. <hi rendition="#italic">Denunziationsgekläff</hi> gegen den von der
-                        Staatsgewalt bedrohten Maximilian Harden vor.</note>
+                    <note type="comment">Wirft K. <hi rendition="#italic">Denunziationsgekläff</hi>
+                        gegen den von der Staatsgewalt bedrohten
+                        <rs type="person" subtype="subject" key="#kab-pers-00771">Maximilian Harden</rs>
+                        vor.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -4103,7 +4118,7 @@
                     <num type="category">3.2</num>
 
                     <author key="#kab-pers-00237">Polácek, Josef</author>
-                    <title level="a">Egon Erwin Kisch über Karl Kraus</title>
+                    <title level="a"><rs type="person" subtype="subject" key="#kab-pers-00163">Egon Erwin Kisch</rs> über Karl Kraus</title>
 
                     <title level="j">Germanistica Pragensia</title>
                     <date when="1968">1968</date>
@@ -4111,14 +4126,17 @@
 
                     <biblScope unit="page">61–83</biblScope>
 
-                    <note type="comment">Kommentierter Abdruck aller Texte Kisch' über K.: Kritiken
-                        von Vorlesungen aus Prager Zeitungen der Jahre 1910–1912, die oben
+                    <note type="comment">Kommentierter Abdruck aller Texte
+                        <rs type="person" subtype="subject" key="#kab-pers-00163">Kisch'</rs> über K.:
+                        Kritiken von Vorlesungen aus Prager Zeitungen der Jahre 1910–1912, die oben
                         angeführte Polemik von 1913 und ein längeres Manuskript aus dem Nachlaß, das
                         in den vierziger Jahren entstanden zu sein scheint. In diesem wird K. als
-                        <hi rendition="#italic">eingefleischter Liberaler</hi> verstanden und heftig angegriffen. Da viele
-                        überprüfbare Fakten in Kisch' Schrift unrichtig sind, wird man auch den von
-                        ihm überlieferten K.-Anekdoten gegenüber skeptisch sein müssen. Der
-                        Herausgeber verzichtet auf eine Analyse des Verhältnisses K.–Kisch.</note>
+                        <hi rendition="#italic">eingefleischter Liberaler</hi> verstanden und heftig
+                        angegriffen. Da viele überprüfbare Fakten in
+                        <rs type="person" subtype="subject" key="#kab-pers-00163">Kisch'</rs> Schrift
+                        unrichtig sind, wird man auch den von ihm überlieferten K.-Anekdoten gegenüber
+                        skeptisch sein müssen. Der Herausgeber verzichtet auf eine Analyse des Verhältnisses
+                        K.–<rs type="person" subtype="subject" key="#kab-pers-00163">Kisch</rs>.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -4129,16 +4147,17 @@
                     <num type="category">3.2</num>
 
                     <author key="#kab-pers-00237">Polácek, Josef</author>
-                    <title level="a">Egon Erwin Kisch über Karl Kraus</title>
+                    <title level="a"><rs type="person" subtype="subject" key="#kab-pers-00163">Egon Erwin Kisch</rs> über Karl Kraus</title>
                     
                     <title level="j">Literatur und Kritik</title>
                     <date when="1970">1970</date>
                     <num>5</num>
                     <biblScope unit="page">21–36</biblScope>
                     
-                    <note type="comment">Bringt aus dem <ref target="#kab-entry-3.2.3.1">Vorhergehenden</ref> die Präsentation der Fakten
-                        und das Manuskript aus dem Kisch-Nachlaß, nicht die Polemiken aus der Zeit
-                        vor 1914.</note>
+                    <note type="comment">Bringt aus dem <ref target="#kab-entry-3.2.3.1">Vorhergehenden</ref>
+                        die Präsentation der Fakten und das Manuskript aus dem
+                        <rs type="person" subtype="subject" key="#kab-pers-00163">Kisch</rs>-Nachlaß,
+                        nicht die Polemiken aus der Zeit vor 1914.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -4164,7 +4183,8 @@
                     
                     <note type="comment">Anmerkungen S. 130 f. Der 'Fackel-Kraus' als <hi rendition="#italic">Dackel-Laus</hi>,
                         der eine Religion ohne Gott, aber mit einem Papst, nämlich sich selbst,
-                        verkünde. Vgl. dazu Kurt Hiller (<ref target="#kab-entry-9.2.8">9.2.8</ref>), S. 83.</note>
+                        verkünde. Vgl. dazu
+                        <rs type="person" subtype="mentioned" key="#kab-pers-00126">Kurt Hiller</rs> (<ref target="#kab-entry-9.2.8">9.2.8</ref>), S. 83.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -4185,11 +4205,13 @@
                     <note type="comment">Die erste der Polemiken des sozialdemokratischen
                         Establishments gegen K., der, wiewohl damals 'Bundesgenosse', nicht in den
                         Apparat integrierbar war. Pollak weist in böser Absicht, aber durchaus
-                        richtig auf K.'s Idealismus und seine <hi rendition="#italic">Mißachtung des Materiellen</hi> hin, die
-                        ihn vom Sozialismus trennten und ihn gegen die kulturellen Vorwände des
-                        Kapitals kämpfen ließen, wo es gegen dieses selbst zu kämpfen gelte. Aus
-                        diesem Idealismus ergebe sich auch K.'s <hi rendition="#italic">Pessimismus</hi>. Vgl. zu dieser Polemik
-                        K 1590, K 1614, K 1617, K 1618; ferner <ref target="#kab-entry-9.1.4">9.1.4</ref> (Matejka).</note>
+                        richtig auf K.'s Idealismus und seine <hi rendition="#italic">Mißachtung
+                        des Materiellen</hi> hin, die ihn vom Sozialismus trennten und ihn gegen die
+                        kulturellen Vorwände des Kapitals kämpfen ließen, wo es gegen dieses selbst zu
+                        kämpfen gelte. Aus diesem Idealismus ergebe sich auch K.'s
+                        <hi rendition="#italic">Pessimismus</hi>.
+                        Vgl. zu dieser Polemik K 1590, K 1614, K 1617, K 1618; ferner
+                        <ref target="#kab-entry-9.1.4">9.1.4</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00202">Matejka</rs>).</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -4208,8 +4230,11 @@
                     <biblScope unit="page">309–314</biblScope>
                     
                     <note type="comment">Austerlitz verteidigt K. gegen einen weiteren Angriff
-                        Pollaks als den <hi rendition="#italic">entschlossensten Antibourgeois</hi> des europäischen Schrifttums.
-                        Wie Pollaks Artikel ein wichtiges Dokument für K.'s Beziehungen zur
+                        <rs type="person" subtype="subject" key="#kab-pers-00236">Pollaks</rs>
+                        als den <hi rendition="#italic">entschlossensten Antibourgeois</hi> des
+                        europäischen Schrifttums.
+                        Wie <rs type="person" subtype="subject" key="#kab-pers-00236">Pollaks</rs>
+                        Artikel ein wichtiges Dokument für K.'s Beziehungen zur
                         Sozialdemokratie in den Anfängen der Ersten Republik.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
@@ -4235,10 +4260,13 @@
                     
                     <idno type="K">1326</idno>
                     
-                    <note type="comment">Im Zusammenhang der Bekessy-Polemiken gehaltene
-                        Stegreifrede gegen K. und seine Anhänger, sehr scharf formuliert, aber nur
+                    <note type="comment">Im Zusammenhang der
+                        <rs type="person" subtype="subject" key="#kab-pers-00772">Békessy</rs>-Polemiken
+                        gehaltene Stegreifrede gegen K. und seine Anhänger, sehr scharf formuliert, aber nur
                         an wenigen Stellen interessant, etwa über die Vorlesungsbesucher (224) und
-                        über die Nachwirkungen Nietzsches bei K. (241). Über die an diese Rede
+                        über die Nachwirkungen
+                        <rs type="person" subtype="subject" key="#kab-pers-00744">Nietzsches</rs>
+                        bei K. (241). Über die an diese Rede
                         anschließenden Auseinandersetzungen vgl. K 1316–1331. Siehe in dieser
                         Ausgabe, S. 169, auch die Aphorismen Kuhs über K.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
@@ -4315,11 +4343,14 @@
                         Irrationalismus; sein Anti-Aufklärertum; seine Unfähigkeit, über die Sprache
                         hinaus auf die soziale Realität zu blicken; sein schlechter Stil. Leidet
                         unter einer Verwechslung von Literatur und Publizistik, hat aber als
-                        kritische Infragestellung von K. dennoch einen gewissen Wert. Vgl. die
-                        zustimmende Rezension von Jean Améry in Merkur 28. 1974. S. 291 und die
-                        kritischen Bemerkungen Naumanns (<ref target="#kab-entry-2.2.11">2.2.11</ref>), S. 44 f. Vgl. dazu die Dokumentation der
-                        Auseinandersetzung zwischen Raddatz und K.'s Verteidigern in: Literatur und
-                        Kritik 5. 1970. S. 2, sowie K 1663–K 1673.</note>
+                        kritische Infragestellung von K. dennoch einen gewissen Wert.
+                        Vgl. die zustimmende Rezension von
+                        <rs type="person" subtype="mentioned" key="#kab-pers-00773">Jean Améry</rs> in Merkur 28. 1974. S. 291
+                        und die kritischen Bemerkungen
+                        <rs type="person" subtype="mentioned" key="#kab-pers-00219">Naumanns</rs> (<ref target="#kab-entry-2.2.11">2.2.11</ref>), S. 44 f.
+                        Vgl. dazu die Dokumentation der Auseinandersetzung zwischen
+                        Raddatz und K.'s Verteidigern in:
+                        Literatur und Kritik 5. 1970. S. 2, sowie K 1663–K 1673.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -4337,9 +4368,13 @@
                     <num>5</num>
                     <biblScope unit="page">14–21</biblScope>
                     
-                    <note type="comment">Polemik gegen Raddatz, in der die Argumente für K.
-                        überzeugen, die Angriffe auf Raddatz aber zum Teil unfair sind. K. <hi rendition="#italic">liegen
-                        die politischen und soziologischen (marxistischen) Begriffe fern. Raddatz
+                    <note type="comment">Polemik gegen
+                        <rs type="person" subtype="subject" key="#kab-pers-00242">Raddatz</rs>,
+                        in der die Argumente für K. überzeugen, die Angriffe auf
+                        <rs type="person" subtype="subject" key="#kab-pers-00242">Raddatz</rs>
+                        aber zum Teil unfair sind. K. <hi rendition="#italic">liegen
+                        die politischen und soziologischen (marxistischen) Begriffe fern.
+                        <rs type="person" subtype="subject" key="#kab-pers-00242">Raddatz</rs>
                         kennt nur sie (oder läßt in dogmatischer Absicht nur sie gelten)</hi> […] (17).
                         K. wird als <hi rendition="#italic">der die Politiker messende antipolitische Aufklärer</hi> verstanden.
                         Seine Haltung im Jahre 1933 sei aus seiner Situation als Österreicher zu
@@ -4362,7 +4397,9 @@
                     <num>5</num>
                     <biblScope unit="page">3–14</biblScope>
                     
-                    <note type="comment">Polemik gegen Raddatz und einige andere neuere Kritiker
+                    <note type="comment">Polemik gegen
+                        <rs type="person" subtype="subject" key="#kab-pers-00242">Raddatz</rs>
+                        und einige andere neuere Kritiker
                         K.'s. Berichtigt einige Fehler, erspart sich aber eine Analyse der Ursachen
                         der linken K.-Gegnerschaft.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
@@ -4385,7 +4422,10 @@
                     
                     <biblScope unit="page">523–526</biblScope>
                     
-                    <note type="comment">Polemik gegen K.-Kritiker (Sperber, Jens, Raddatz).</note>
+                    <note type="comment">Polemik gegen K.-Kritiker
+                        (<rs type="person" subtype="subject" key="#kab-pers-00291">Sperber</rs>,
+                        Jens,
+                        <rs type="person" subtype="subject" key="#kab-pers-00242">Raddatz</rs>).</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -4427,9 +4467,9 @@
                     
                     <biblScope unit="page">121</biblScope>
                     
-                    <note type="comment">Benjamins vielzitiertes Prosagedicht über K. (<hi rendition="#italic">Nichts
-                        trostloser als seine Adepten, nichts gottverlassener als seine Gegner …</hi>). K
-                        1743.</note>
+                    <note type="comment">Benjamins vielzitiertes Prosagedicht über K.
+                        (<hi rendition="#italic">Nichts trostloser als seine Adepten, nichts
+                        gottverlassener als seine Gegner …</hi>). K 1743.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -4453,11 +4493,13 @@
                     <biblScope unit="page">885 S.</biblScope>
                     
                     <note type="comment">Zahlreiche, zum Teil sehr wichtige Äußerungen über K.
-                        (durch ein Register erschlossen). So sieht Benjamin K. 1921 <hi rendition="#italic">ganz auf dem
-                        Wege zum großen Politiker</hi> (251); 1928 deutet er eine gewisse aktive
-                        Teilnahme an der Fehde zwischen K. und Kerr an (484); bedeutsam auch die
-                        Reaktionen auf K.'s Eintreten für Dollfuß (620, 623). Zwei Stellen haben
-                        Quellenwert für die Beziehungen Brechts zu K. (643, 720).</note>
+                        (durch ein Register erschlossen). So sieht Benjamin K. 1921
+                        <hi rendition="#italic">ganz auf dem Wege zum großen Politiker</hi> (251);
+                        1928 deutet er eine gewisse aktive Teilnahme an der Fehde zwischen K. und
+                        <rs type="person" subtype="subject" key="#kab-pers-00722">Kerr</rs>
+                        an (484); bedeutsam auch die Reaktionen auf K.'s Eintreten für
+                        <rs type="person" subtype="subject" key="#kab-pers-00715">Dollfuß</rs> (620, 623).
+                        Zwei Stellen haben Quellenwert für die Beziehungen Brechts zu K. (643, 720).</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -4536,8 +4578,12 @@
                     
                     <biblScope unit="page">501–503, 505 f.</biblScope>
                     
-                    <note type="comment">Das erste Gedicht aus <ref target="#kab-entry-3.1.33">3.1.33</ref> über das Schweigen K.'s zu Hitler; das zweite hat die
-                        Parteinahme für Dollfuß und gegen den Februaraufstand 1934 zum Thema.</note>
+                    <note type="comment">Das erste Gedicht aus <ref target="#kab-entry-3.1.33">3.1.33</ref>
+                        über das Schweigen K.'s zu
+                        <rs type="person" subtype="subject" key="#kab-pers-00714">Hitler</rs>; das zweite hat
+                        die Parteinahme für
+                        <rs type="person" subtype="subject" key="#kab-pers-00715">Dollfuß</rs> und gegen den
+                        Februaraufstand 1934 zum Thema.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. München: edition text + kritik
                         1975.</note>
@@ -10175,7 +10221,9 @@
                     <biblScope>S. 926–935</biblScope>
                     
                     <note type="comment">Versucht eine Rechtfertigung von K.'s vielkritisierter
-                        Polemik. Als Gegner Hitlers hätte dieser auch Mussolini akzeptiert.
+                        Polemik. Als Gegner
+                        <rs type="person" subtype="subject" key="#kab-pers-00714">Hitlers</rs>
+                        hätte dieser auch Mussolini akzeptiert.
                         Veröffentlicht ein Zeugnis aus K.'s Umgebung für die Nichtveröffentlichung
                         der Schrift (von Karl Jaray). S. 927 kurz über K. und Brecht. Kraft bemerkt
                         u. a. häufige Vorausdeutungen auf K.'s Tod in "Dritte Walpurgisnacht" und
@@ -14726,7 +14774,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <num type="category">7.5</num>
 
                     <author key="#kab-pers-00370">Daim, Wilfried</author>
-                    <title level="m">Der Mann, der Hitler die Ideen gab</title>
+                    <title level="m">Der Mann, der <rs type="person" subtype="subject" key="#kab-pers-00714">Hitler</rs> die Ideen gab</title>
                     
                     <pubPlace key="#kab-place-00037">München</pubPlace>
                     <publisher key="#kab-org-00079">Isar</publisher><date when="1958">1958</date>
@@ -17138,7 +17186,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                         das eigentliche Anliegen Krolops ist). Im letzten Teil Informationen zur
                         Buchausgabe, zur Bühnengeschichte des Werkes, zur Bühnenfassung und zu
                         Nachwirkungen, von denen die Darstellung eines möglichen Echos in Thomas
-                        Manns "Doktor Faustus" (vgl. schon Naumann, Abbau, 1969, KAB <ref target="#kab-entry-2.2.11">2.2.11</ref>, 33 f.) am interessantesten
+                        Manns "Doktor Faustus" (vgl. schon <rs type="person" subtype="mentioned" key="#kab-pers-00219">Naumann</rs>,
+                        Abbau, 1969, KAB <ref target="#kab-entry-2.2.11">2.2.11</ref>, 33 f.) am interessantesten
                         ist.</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
                         Auswahlbibliographie zu Karl Kraus. 12. Fortsetzung. In: Kraus-Hefte 30
@@ -18868,7 +18917,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <note type="comment">KKB K 1325. Faßt noch einmal Kuhs Feindschaft gegen das
                         advokatorische Rechthaben (485) des Übergymnasiasten (487) K. zusammen, aus
                         Anlaß von F 890–905, einer vierhundertseitigen Kabbala der hochgeputschten
-                        Feigheit(486). Deutet an, daß zwischen dem Tonfall K.s und Hitlers mehr
+                        Feigheit(486). Deutet an, daß zwischen dem Tonfall K.s und
+                        <rs type="person" subtype="subject" key="#kab-pers-00714">Hitlers</rs> mehr
                         Gemeinsamkeiten bestünden als Gegensätze zwischen dem Inhalt ihrer
                         Äußerungen (488).</note>
                     <note type="source">Aus: Scheichl, Sigurd Paul: Kommentierte
@@ -19080,7 +19130,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <note type="comment">Auch in den Detailnachweisen (vgl. 136 zu W 1, 49; 150 zu F
                         426–30, 70 f.; 153zu F 406–12, 52) sehr überzeugende Analyse von
                         Einzelaspekten der "Dritten Walpurgisnacht". Zeigt zunächst (129 ff.), daß
-                        K. sehr wohl Hitler seit jeher ernst genommen habe; versucht dann die
+                        K. sehr wohl <rs type="person" subtype="subject" key="#kab-pers-00714">Hitler</rs>
+                        seit jeher ernst genommen habe; versucht dann die
                         implizite Anwesenheit des neudeutschen Klischees vom "Faustischen" (134) in
                         "Dritte Walpurgisnacht" zu belegen. Behandelt u. a. den Ausdruck
                         "Faustnatur" (136), der wortspielerisch ("Faust"/Faust) gebraucht sei, und
@@ -20366,7 +20417,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <num type="category">3.1</num>
                     
                     <author key="#kab-pers-00268">Scharang, Michael</author>
-                    <title level="a">„Mir fällt zu Hitler nichts ein.“</title>
+                    <title level="a">„Mir fällt zu <rs type="person" subtype="subject" key="#kab-pers-00714">Hitler</rs> nichts ein.“</title>
                     
                     <title level="j">konkret</title>
                     
@@ -24247,7 +24298,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                     <note type="comment">K. hat 1933 seinen Politikbegriff verändert; es ist ihm unter dem Eindruck
                         des Nationalsozialismus <hi>spät und mißverständlich</hi> gelungen, <hi>zwischen absolutem
                         Moralismus und relativierendem Pragmatismus eine Verbindung herzustellen</hi> (62). K.s
-                        Eintreten für einen gemeinsamen Widerstand gegen Hitler ist <hi>ein Vorgriff auf
+                        Eintreten für einen gemeinsamen Widerstand gegen
+                        <rs type="person" subtype="subject" key="#kab-pers-00714">Hitler</rs> ist <hi>ein Vorgriff auf
                         den Geist von 1945</hi> in Österreich gewesen, auch in der Betonung der Anschluß-Frage
                         (61). Durch die Nicht-Einbeziehung der langjährigen Polemiken
                         gegen die Sozialdemokratie etwas einseitig, unterschätzt K.s positive
@@ -24622,7 +24674,8 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
 
                     <note type="comment">Wichtige Darstellung formaler und inhaltlicher Aspekte der großen Polemik
                         von 1933, die auf der Kontrastierung Potsdam gegen Weimar, Goethe gegen
-                        Hitler beruhe (156). Die 106 Goethe-Zitate bilden eine <hi>fiktionale Gegenebene</hi>
+                        <rs type="person" subtype="subject" key="#kab-pers-00714">Hitler</rs> beruhe (156).
+                        Die 106 Goethe-Zitate bilden eine <hi>fiktionale Gegenebene</hi>
                         gegen die Darstellung sowohl der Greuel im nationalsozialistischen Deutschland
                         als auch dessen intellektueller Repräsentanten (158). Für die Angriffe
                         auf Benn, Heidegger und andere war Schwarzschilds „Neues Tage-Buch“ –
@@ -27581,14 +27634,18 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
             
             </listBibl>
 
-            <note type="comment" corresp="0.1">Vgl. <ref target="#kab-entry-1.1.3">1.1.3</ref> (Bibliographie Heinrich Fischer),
+            <note type="comment" corresp="0.1">Vgl.
+                <ref target="#kab-entry-1.1.3">1.1.3</ref> (Bibliographie Heinrich Fischer),
                 <ref target="#kab-entry-1.1.4">1.1.4</ref> (Bibliographie Berthold Viertel) und
                 <ref target="#kab-entry-2.1.01">2.1.01</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00071">J. M. Fischer</rs>).</note>
             <note type="comment" corresp="0.5">Textkritische Fragen werden in geringem Maße bei
                 Wagenknecht (<ref target="#kab-entry-6.2.2">6.2.2</ref>) und bei
                 Kipphoff (<ref target="#kab-entry-8.05.1">8.05.1</ref>) berücksichtigt,
-                ausführlicher von Pfäfflin für die Lyrik (<ref target="#kab-entry-1.1.1">1.1.1</ref>).
-                Siehe auch <ref target="#kab-entry-2.2.14">2.2.14</ref> (Schick) und die Ausgabe der "Demolierten Literatur" von Kimpel.</note>
+                ausführlicher von
+                Pfäfflin für die Lyrik (<ref target="#kab-entry-1.1.1">1.1.1</ref>).
+                Siehe auch
+                <ref target="#kab-entry-2.2.14">2.2.14</ref> (Schick) und
+                die Ausgabe der "Demolierten Literatur" von Kimpel.</note>
 
             <note type="comment" corresp="1.1">Informationen zur Biographie auch in den meisten Gesamtdarstellungen (2.1).
                 Vgl. <ref target="#kab-entry-1.2.11">1.2.11</ref> (Lasker-Schüler) und
@@ -27604,48 +27661,95 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 <ref target="#kab-entry-7.6.02.4">7.6.02.4</ref> (Briefe von <rs type="person" subtype="mentioned" key="#kab-pers-00730">Franz Janowitz</rs> an K.);
                 <ref target="#kab-entry-7.6.08.1">7.6.08.1</ref> (Briefe <rs type="person" subtype="mentioned" key="#kab-pers-00255">Rilkes</rs> an <rs type="person" subtype="mentioned" key="#kab-pers-00713">Sidonie Nádherný</rs>).
                         
-                Briefe von <rs type="person" subtype="mentioned" key="#kab-pers-00731">Eisner</rs>, <rs type="person" subtype="mentioned" key="#kab-pers-00732">Landauer</rs>,
+                Briefe von
+                <rs type="person" subtype="mentioned" key="#kab-pers-00731">Eisner</rs>, <rs type="person" subtype="mentioned" key="#kab-pers-00732">Landauer</rs>,
                 <rs type="person" subtype="mentioned" key="#kab-pers-00733">Liebknecht</rs>, <rs type="person" subtype="mentioned" key="#kab-pers-00734">Liliencron</rs>,
                 <rs type="person" subtype="mentioned" key="#kab-pers-00735">Strindberg</rs>, <rs type="person" subtype="mentioned" key="#kab-pers-00736">Wedekind</rs>,
                 <rs type="person" subtype="mentioned" key="#kab-pers-00739">Hugo Wolf</rs> und anderen an K. sind in der "Fackel" veröffentlicht worden.
-                Erinnerungen an K. enthalten auch <ref target="#kab-entry-6.3.3">6.3.3</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00263">Rychner</rs>),
+                Erinnerungen an K. enthalten auch
+                <ref target="#kab-entry-6.3.3">6.3.3</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00263">Rychner</rs>),
                 <ref target="#kab-entry-9.2.8">9.2.8</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00126">Hiller</rs>) und
                 <ref target="#kab-entry-9.2.12">9.2.12</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00030">Brod</rs>).
-                Siehe auch <ref target="#kab-entry-10.3.1">10.3.1</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00096">Greve</rs> und <rs type="person" subtype="mentioned" key="#kab-pers-00315">Volke</rs>).</note>
+                Siehe auch
+                <ref target="#kab-entry-10.3.1">10.3.1</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00096">Greve</rs> und
+                <rs type="person" subtype="mentioned" key="#kab-pers-00315">Volke</rs>).</note>
 
             <note type="comment" corresp="1.3">Hierher gehören auch viele der eben zitierten Erinnerungen.</note>
 
             <note type="comment" corresp="2">Die unter 3.1 angeführten essayistischen Deutungen von
                 K.'s Werk sind von den hier angegebenen, stärker wissenschaftlich ausgerichteten oft
-                nur graduell verschieden. Ansätze zu einer Gesamtwürdigung bieten u.a. auch <ref target="#kab-entry-5.1.4">5.1.4</ref> (Schalk), <ref target="#kab-entry-5.1.6.1">5.1.6.1</ref> (Schick), <ref target="#kab-entry-7.1.04">7.1.04</ref> (Bohn), <ref target="#kab-entry-7.6.05.7">7.6.05.7</ref> (Mayer), <ref target="#kab-entry-8.05.5">8.05.5</ref> (Krolop)
-                und <ref target="#kab-entry-8.07.2.10">8.07.2.10</ref> (Melzer).</note>
+                nur graduell verschieden. Ansätze zu einer Gesamtwürdigung bieten u.a. auch
+                <ref target="#kab-entry-5.1.4">5.1.4</ref> (Schalk),
+                <ref target="#kab-entry-5.1.6.1">5.1.6.1</ref> (Schick),
+                <ref target="#kab-entry-7.1.04">7.1.04</ref> (Bohn),
+                <ref target="#kab-entry-7.6.05.7">7.6.05.7</ref> (Mayer),
+                <ref target="#kab-entry-8.05.5">8.05.5</ref> (Krolop) und
+                <ref target="#kab-entry-8.07.2.10">8.07.2.10</ref> (Melzer).</note>
                 
-            <note type="comment" corresp="3.1">Vgl. das Nachwort Heinrich Fischers in Band 1 der
-                Kösel-Ausgabe ("Dritte Walpurgisnacht"), S. 295–307. Zahlreiche andere Arbeiten mit
-                an sich begrenzter Themenstellung zeigen mindestens in Ansätzen auch wichtige
-                Aspekte des Gesamtwerkes auf: vgl. u.a. <ref target="#kab-entry-1.2.10">1.2.10</ref>
-                (Krenek), <ref target="#kab-entry-3.3.2">3.3.2</ref> (Raddatz), <ref target="#kab-entry-6.1.05">6.1.05</ref> (Kraft), <ref target="#kab-entry-6.1.15">6.1.15</ref> (Müller), <ref target="#kab-entry-6.3.3">6.3.3</ref> (Rychner),
-                    <ref target="#kab-entry-7.2.1">7.2.1</ref> (Adorno), <ref target="#kab-entry-7.5.5">7.5.5</ref> (Zohn), <ref target="#kab-entry-8.03.5">8.03.5</ref> (Sieburg), <ref target="#kab-entry-8.05.3">8.05.3</ref> (Heller),
-                    <ref target="#kab-entry-8.07.2.12">8.07.2.12</ref> (Muschg), <ref target="#kab-entry-8.10.1">8.10.1</ref> (Dürrenmatt).</note>
+            <note type="comment" corresp="3.1">Vgl.
+                das Nachwort Heinrich Fischers in Band 1 der Kösel-Ausgabe ("Dritte Walpurgisnacht"), S. 295–307.
+                Zahlreiche andere Arbeiten mit an sich begrenzter Themenstellung zeigen mindestens in Ansätzen
+                auch wichtige Aspekte des Gesamtwerkes auf: vgl. u.a.
+                <ref target="#kab-entry-1.2.10">1.2.10</ref> (Krenek),
+                <ref target="#kab-entry-3.3.2">3.3.2</ref> (Raddatz),
+                <ref target="#kab-entry-6.1.05">6.1.05</ref> (Kraft),
+                <ref target="#kab-entry-6.1.15">6.1.15</ref> (Müller),
+                <ref target="#kab-entry-6.3.3">6.3.3</ref> (Rychner),
+                <ref target="#kab-entry-7.2.1">7.2.1</ref> (Adorno),
+                <ref target="#kab-entry-7.5.5">7.5.5</ref> (Zohn),
+                <ref target="#kab-entry-8.03.5">8.03.5</ref> (Sieburg),
+                <ref target="#kab-entry-8.05.3">8.05.3</ref> (Heller),
+                <ref target="#kab-entry-8.07.2.12">8.07.2.12</ref> (Muschg),
+                <ref target="#kab-entry-8.10.1">8.10.1</ref> (Dürrenmatt).</note>
+
             <note type="comment" corresp="3.2">Zu den Polemiken gegen K. in Zusammenhang mit seinem
-                Verhalten in den Jahren 1933–1936 vgl. die Texte unter 7.4.4, ferner Leschnitzer
-                    (<ref target="#kab-entry-3.1.23">3.1.23</ref>) und Brecht (<ref target="#kab-entry-3.4.2.3">3.4.2.3</ref>). Polemisch sind auch die Äußerungen
-                Musils (<ref target="#kab-entry-3.4.5">3.4.5</ref>) und Schnitzlers (<ref target="#kab-entry-3.4.6">3.4.6</ref>) sowie Bemerkungen von Hofmannsthal (<ref target="#kab-entry-7.6.05.1">7.6.05.1</ref> und <ref target="#kab-entry-7.6.05.3">7.6.05.3</ref>). Siehe auch Kuh (<ref target="#kab-entry-7.5.7">7.5.7</ref>).</note>
+                Verhalten in den Jahren 1933–1936 vgl.
+                die Texte unter 7.4.4, ferner
+                Leschnitzer (<ref target="#kab-entry-3.1.23">3.1.23</ref>) und
+                Brecht (<ref target="#kab-entry-3.4.2.3">3.4.2.3</ref>).
+                Polemisch sind auch die Äußerungen
+                Musils (<ref target="#kab-entry-3.4.5">3.4.5</ref>) und
+                Schnitzlers (<ref target="#kab-entry-3.4.6">3.4.6</ref>) sowie Bemerkungen von
+                Hofmannsthal (<ref target="#kab-entry-7.6.05.1">7.6.05.1</ref> und
+                <ref target="#kab-entry-7.6.05.3">7.6.05.3</ref>). Siehe auch
+                Kuh (<ref target="#kab-entry-7.5.7">7.5.7</ref>).</note>
+
             <note type="comment" corresp="3.4">Hier bestimmte der Rang desjenigen, der sich über K.
-                äußerte, die Auswahl; Vollständigkeit ist hier natürlich unmöglich. Vgl. auch
-                9.2.</note>
-            <note type="comment" corresp="3.4">Vgl. <ref target="#kab-entry-1.2.19">1.2.19</ref> und
-                    <ref target="#kab-entry-9.2.6">9.2.6</ref> (Tucholsky), <ref target="#kab-entry-7.6.05.1">7.6.05.1</ref> und <ref target="#kab-entry-7.6.05.3">7.6.05.3</ref> (Hofmannsthal), <ref target="#kab-entry-7.6.08.1">7.6.08.1</ref> und <ref target="#kab-entry-7.6.08.3">7.6.08.3</ref> (Rilke).</note>
+                äußerte, die Auswahl; Vollständigkeit ist hier natürlich unmöglich. Vgl. auch 9.2.</note>
+
+            <note type="comment" corresp="3.4">Vgl.
+                <ref target="#kab-entry-1.2.19">1.2.19</ref> und
+                <ref target="#kab-entry-9.2.6">9.2.6</ref> (Tucholsky),
+                <ref target="#kab-entry-7.6.05.1">7.6.05.1</ref> und
+                <ref target="#kab-entry-7.6.05.3">7.6.05.3</ref> (Hofmannsthal),
+                <ref target="#kab-entry-7.6.08.1">7.6.08.1</ref> und
+                <ref target="#kab-entry-7.6.08.3">7.6.08.3</ref> (Rilke).</note>
             
-            <note type="comment" corresp="4">Vgl. <ref target="#kab-entry-3.1.05">3.1.05</ref>
-                (Engelmann); über K.'s Religiosität neben den Gesamtdarstellungen auch <ref target="#kab-entry-3.1.01">3.1.01</ref> (Becher), <ref target="#kab-entry-3.1.09">3.1.09</ref> (Forst), <ref target="#kab-entry-3.1.20">3.1.20</ref> (Krenek), <ref target="#kab-entry-3.1.26">3.1.26</ref> (Politzer),
-                    <ref target="#kab-entry-6.1.05">6.1.05</ref> (Kraft); zur Ursprungsvorstellung
-                siehe vor allem auch Disch (<ref target="#kab-entry-6.1.01">6.1.01</ref>), Stephan
-                    (<ref target="#kab-entry-6.1.11">6.1.11</ref>), Bohn (<ref target="#kab-entry-7.1.04">7.1.04</ref>) und Alff (<ref target="#kab-entry-7.4.2.5">7.4.2.5</ref>); zur Untergangsthematik Kurzweil
-                    (<ref target="#kab-entry-6.1.06">6.1.06</ref>); die bewahrendkonservative
-                Grundposition, die durch die Ursprungsvorstellung bestimmt wird, betonen kritisch
-                Raddatz (<ref target="#kab-entry-3.3.2">3.3.2</ref>), Rühmkorf (<ref target="#kab-entry-6.1.10">6.1.10</ref>) und Borries (<ref target="#kab-entry-8.03.1">8.03.1</ref>), ohne negative Wertung Naumann (<ref target="#kab-entry-2.2.11">2.2.11</ref>), Scheichl (<ref target="#kab-entry-7.4.1.3">7.4.1.3</ref>, <ref target="#kab-entry-7.4.2.2">7.4.2.2</ref>), J.M. Fischer (<ref target="#kab-entry-8.11.0">8.11.0</ref>) und
-                Hackert (<ref target="#kab-entry-9.3.08">9.3.08</ref>). Siehe auch Pfeifer (<ref target="#kab-entry-7.6.01.1">7.6.01.1</ref>).</note>
+            <note type="comment" corresp="4">Vgl.
+                <ref target="#kab-entry-3.1.05">3.1.05</ref> (Engelmann);
+                über K.'s Religiosität neben den Gesamtdarstellungen auch
+                <ref target="#kab-entry-3.1.01">3.1.01</ref> (Becher),
+                <ref target="#kab-entry-3.1.09">3.1.09</ref> (Forst),
+                <ref target="#kab-entry-3.1.20">3.1.20</ref> (Krenek),
+                <ref target="#kab-entry-3.1.26">3.1.26</ref> (Politzer),
+                <ref target="#kab-entry-6.1.05">6.1.05</ref> (Kraft);
+                zur Ursprungsvorstellung siehe vor allem auch
+                Disch (<ref target="#kab-entry-6.1.01">6.1.01</ref>),
+                Stephan (<ref target="#kab-entry-6.1.11">6.1.11</ref>),
+                Bohn (<ref target="#kab-entry-7.1.04">7.1.04</ref>) und
+                Alff (<ref target="#kab-entry-7.4.2.5">7.4.2.5</ref>);
+                zur Untergangsthematik
+                Kurzweil (<ref target="#kab-entry-6.1.06">6.1.06</ref>);
+                die bewahrendkonservative Grundposition, die durch die Ursprungsvorstellung bestimmt wird, betonen kritisch
+                Raddatz (<ref target="#kab-entry-3.3.2">3.3.2</ref>),
+                Rühmkorf (<ref target="#kab-entry-6.1.10">6.1.10</ref>) und
+                Borries (<ref target="#kab-entry-8.03.1">8.03.1</ref>),
+                ohne negative Wertung
+                <rs type="person" subtype="mentioned" key="#kab-pers-00219">Naumann</rs> (<ref target="#kab-entry-2.2.11">2.2.11</ref>),
+                Scheichl (<ref target="#kab-entry-7.4.1.3">7.4.1.3</ref>, <ref target="#kab-entry-7.4.2.2">7.4.2.2</ref>),
+                J.M. Fischer (<ref target="#kab-entry-8.11.0">8.11.0</ref>) und
+                Hackert (<ref target="#kab-entry-9.3.08">9.3.08</ref>). Siehe auch
+                Pfeifer (<ref target="#kab-entry-7.6.01.1">7.6.01.1</ref>).</note>
             
             <note type="comment" corresp="5.1">Vgl. zur Satire im allgemeinen Arntzen (<ref target="#kab-entry-7.1.03">7.1.03</ref>); zum Verhältnis von Polemik und Satire
                 neben den Gesamtdarstellungen. (2.1) u. a. Krolop (<ref target="#kab-entry-2.2.07">2.2.07</ref>) und Stephan (<ref target="#kab-entry-6.1.11">6.1.11</ref>); zum
@@ -27654,17 +27758,36 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 'Meinung' Schick (<ref target="#kab-entry-2.2.14">2.2.14</ref>) und Bohn (<ref target="#kab-entry-7.1.04">7.1.04</ref>). Zu methodischen Fragen der
                 Krausinterpretation vgl. auch die oben zitierten Rezensionen <ref target="#kab-entry-0.4.3">0.4.3</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00304">Timms</rs>), <ref target="#kab-entry-0.5.2">0.5.2</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00317">Wagenknecht</rs>) und <ref target="#kab-entry-0.5.3">0.5.3</ref> (Alff) sowie Disch (<ref target="#kab-entry-6.1.01">6.1.01</ref>).</note>
             <note type="comment" corresp="5.2">Einzelanalysen von Texten unter Berücksichtigung der
-                angewandten satirischen Mittel bieten unter anderen Liegler (<ref target="#kab-entry-2.1.06">2.1.06</ref>), Feigenwinter-Schimmel (<ref target="#kab-entry-5.1.1">5.1.1</ref>), Stern (<ref target="#kab-entry-6.1.12">6.1.12</ref>), Kipphoff (<ref target="#kab-entry-8.05.1">8.05.1</ref>) und – am
-                Beispiel des Kriegsdramas – Mensching (<ref target="#kab-entry-8.07.2.11">8.07.2.11</ref>), Nagel (<ref target="#kab-entry-8.07.2.13">8.07.2.13</ref>),
-                Stempfer (<ref target="#kab-entry-8.07.2.17">8.07.2.17</ref>) und Melzer (<ref target="#kab-entry-8.07.2.18">8.07.2.18</ref>).</note>
+                angewandten satirischen Mittel bieten unter anderen
+                <rs type="person" subtype="mentioned" key="#kab-pers-00191">Liegler</rs> (<ref target="#kab-entry-2.1.06">2.1.06</ref>),
+                Feigenwinter-Schimmel (<ref target="#kab-entry-5.1.1">5.1.1</ref>),
+                Stern (<ref target="#kab-entry-6.1.12">6.1.12</ref>), Kipphoff (<ref target="#kab-entry-8.05.1">8.05.1</ref>)
+                und – am Beispiel des Kriegsdramas –
+                Mensching (<ref target="#kab-entry-8.07.2.11">8.07.2.11</ref>),
+                Nagel (<ref target="#kab-entry-8.07.2.13">8.07.2.13</ref>),
+                Stempfer (<ref target="#kab-entry-8.07.2.17">8.07.2.17</ref>) und
+                Melzer (<ref target="#kab-entry-8.07.2.18">8.07.2.18</ref>).</note>
             
-            <note type="comment" corresp="6.1">Auf die Sprachthematik gehen unter den Gesamtdarstellungen vor allem <rs type="person" subtype="mentioned" key="#kab-pers-00174">Kraft</rs> (<ref target="#kab-entry-2.1.04">2.1.04</ref>)
-                und Liegler (<ref target="#kab-entry-2.1.06">2.1.06</ref>) ein, daneben Schick (<ref target="#kab-entry-2.1.08">2.1.08</ref>). Siehe zu diesem Thema, das in der
-                gesamten K.-Literatur diskutiert wird u.a. auch <ref target="#kab-entry-1.2.10">1.2.10</ref> (Krenek), <ref target="#kab-entry-2.2.02">2.2.02</ref>, <ref target="#kab-entry-7.1.01">7.1.01</ref>
-                und <ref target="#kab-entry-8.05.2">8.05.2</ref> (Arntzen), <ref target="#kab-entry-2.2.11">2.2.11</ref> (Naumann), <ref target="#kab-entry-2.2.14">2.2.14</ref> (Schick),
-                <ref target="#kab-entry-3.1.05">3.1.05</ref> (Engelmann), <ref target="#kab-entry-5.1.5">5.1.5</ref> (Timms), <ref target="#kab-entry-7.1.09">7.1.09</ref> (Scheichl),
-                <ref target="#kab-entry-7.6.01.1">7.6.01.1</ref> (Pfeifer), <ref target="#kab-entry-8.01.4.1">8.01.4.1</ref> (Kimpel), <ref target="#kab-entry-9.3.07.3">9.3.07.3</ref> (Jenaczek),
-                <ref target="#kab-entry-10.4.2">10.4.2</ref> (Janik und Toulmin). Man beachte auch die Verteichgung der 'Phrase' in <ref target="#kab-entry-7.4.4.2">7.4.4.2</ref> (Jaromir). </note>
+            <note type="comment" corresp="6.1">Auf die Sprachthematik gehen unter den Gesamtdarstellungen vor allem
+                <rs type="person" subtype="mentioned" key="#kab-pers-00174">Kraft</rs> (<ref target="#kab-entry-2.1.04">2.1.04</ref>) und
+                <rs type="person" subtype="mentioned" key="#kab-pers-00191">Liegler</rs> (<ref target="#kab-entry-2.1.06">2.1.06</ref>) ein, daneben
+                Schick (<ref target="#kab-entry-2.1.08">2.1.08</ref>).
+                Siehe zu diesem Thema, das in der gesamten K.-Literatur diskutiert wird u.a. auch
+                <ref target="#kab-entry-1.2.10">1.2.10</ref> (Krenek),
+                <ref target="#kab-entry-2.2.02">2.2.02</ref>,
+                <ref target="#kab-entry-7.1.01">7.1.01</ref>
+                und <ref target="#kab-entry-8.05.2">8.05.2</ref> (Arntzen),
+                <ref target="#kab-entry-2.2.11">2.2.11</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00219">Naumann</rs>),
+                <ref target="#kab-entry-2.2.14">2.2.14</ref> (Schick),
+                <ref target="#kab-entry-3.1.05">3.1.05</ref> (Engelmann),
+                <ref target="#kab-entry-5.1.5">5.1.5</ref> (Timms),
+                <ref target="#kab-entry-7.1.09">7.1.09</ref> (Scheichl),
+                <ref target="#kab-entry-7.6.01.1">7.6.01.1</ref> (Pfeifer),
+                <ref target="#kab-entry-8.01.4.1">8.01.4.1</ref> (Kimpel),
+                <ref target="#kab-entry-9.3.07.3">9.3.07.3</ref> (Jenaczek),
+                <ref target="#kab-entry-10.4.2">10.4.2</ref> (Janik und Toulmin).
+                Man beachte auch die Verteichgung der 'Phrase' in
+                <ref target="#kab-entry-7.4.4.2">7.4.4.2</ref> (Jaromir).</note>
             <note type="comment" corresp="6.2">Zum satirischen Sprachgebrauch K.'s vgl. die meisten 
                 der unter 5.2 verzeichneten Arbeiten und die unter 6.1 angegebene Literatur, ferner
                 <ref target="#kab-entry-8.07.2.05">8.07.2.05</ref> (Früh) und
@@ -27675,11 +27798,18 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 Kösel-Ausgabe (Band 2, S. 441–445).</note>
             
             <note type="comment" corresp="7.1">Zum wohl zentralen Thema von K.'s Werk vgl. unter den
-                Gesamtdarstellungen vor allem Liegler (<ref target="#kab-entry-2.1.06">2.1.06</ref>)
-                und Schick (<ref target="#kab-entry-2.1.08">2.1.08</ref>) sowie <rs type="person" subtype="mentioned" key="#kab-pers-00143">Jenaczek</rs> (<ref target="#kab-entry-0.3.2">0.3.2</ref>);
-                ferner Zenker (<ref target="#kab-entry-1.2.21">1.2.21</ref>) – mit den dort
-                gemachten Einschränkungen –, Engelmann (<ref target="#kab-entry-3.1.05">3.1.05</ref>), Riha (<ref target="#kab-entry-5.2.7">5.2.7</ref>), Stieg (<ref target="#kab-entry-8.02.5">8.02.5</ref>), die Literatur zur Auseinandersetzung
-                mit Harden (8.02.6) und vor allem die Literatur zu "Heine und die Folgen"
+                Gesamtdarstellungen vor allem
+                <rs type="person" subtype="mentioned" key="#kab-pers-00191">Liegler</rs> (<ref target="#kab-entry-2.1.06">2.1.06</ref>) und
+                Schick (<ref target="#kab-entry-2.1.08">2.1.08</ref>) sowie
+                <rs type="person" subtype="mentioned" key="#kab-pers-00143">Jenaczek</rs> (<ref target="#kab-entry-0.3.2">0.3.2</ref>);
+                ferner
+                Zenker (<ref target="#kab-entry-1.2.21">1.2.21</ref>) – mit den dort gemachten Einschränkungen –,
+                Engelmann (<ref target="#kab-entry-3.1.05">3.1.05</ref>),
+                Riha (<ref target="#kab-entry-5.2.7">5.2.7</ref>),
+                Stieg (<ref target="#kab-entry-8.02.5">8.02.5</ref>),
+                die Literatur zur Auseinandersetzung mit
+                Harden (8.02.6)
+                und vor allem die Literatur zu "Heine und die Folgen"
                 (8.03).</note>
             <note type="comment" corresp="7.2">Vgl. Fischers Nachworte zu den Bänden 11
                 ("Sittlichkeit und Kriminalität") und 12 ("Die Chinesische Mauer") der
@@ -27693,27 +27823,60 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 Sonnenthal-Gedichts (<ref target="#kab-entry-8.09.2.1">8.09.2.1</ref>); das 2.
                 Kapitel in dem Buch von Bohn (<ref target="#kab-entry-7.1.04">7.1.04</ref>); das
                 Schauspielerische an K. betonen <rs type="person" subtype="mentioned" key="#kab-pers-00323">Weigel</rs> (<ref target="#kab-entry-2.1.09">2.1.09</ref>) und Adorno (<ref target="#kab-entry-7.2.1">7.2.1</ref>).</note>
-            <note type="comment" corresp="7.4">Vgl. zu K.'s politischen Wandlungen die meisten der
-                unter 2 und unter 3.1 angegebenen Werke, besonders <ref target="#kab-entry-2.2.11">2.2.11</ref> (Naumann), <ref target="#kab-entry-3.1.08">3.1.08</ref> (Ernst
-                Fischer), <ref target="#kab-entry-3.1.10">3.1.10</ref> und <ref target="#kab-entry-3.1.38">3.1.38</ref> (Franzel), <ref target="#kab-entry-3.1.12">3.1.12</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00092">Goldmann</rs>), <ref target="#kab-entry-3.1.16">3.1.16</ref> (Hatvani), <ref target="#kab-entry-3.1.20">3.1.20</ref> (Krenek), <ref target="#kab-entry-3.1.32">3.1.32</ref> (Sperber) und <ref target="#kab-entry-3.1.39">3.1.39</ref> (Torberg), ferner <ref target="#kab-entry-0.3.2">0.3.2</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00143">Jenaczek</rs>) und <ref target="#kab-entry-7.1.06">7.1.06</ref> (Reinprecht, über Pressepolemiken mit
-                politischer Färbung). Zu K.'s sozusagen 'konservativer' Position vgl. <ref target="#kab-entry-1.1.1.4">1.1.1.4</ref> (Siegert), <ref target="#kab-entry-3.2.5">3.2.5</ref> (Pollak), <ref target="#kab-entry-3.3.1">3.3.1</ref> (Hannak), <ref target="#kab-entry-3.3.2">3.3.2</ref> (Raddatz),
-                    <ref target="#kab-entry-6.1.10">6.1.10</ref> (Rühmkorf), <ref target="#kab-entry-7.2.2">7.2.2</ref> (Grabowsky), <ref target="#kab-entry-8.03.1">8.03.1</ref> (Borries), <ref target="#kab-entry-8.11.0">8.11.0</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00071">J. M. Fischer</rs>). Siehe auch die
-                folgenden Angaben unter 7.4.4.</note>
+            <note type="comment" corresp="7.4">Vgl. zu K.'s politischen Wandlungen die meisten der 
+                unter 2 und unter 3.1 angegebenen Werke, besonders
+                <ref target="#kab-entry-2.2.11">2.2.11</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00219">Naumann</rs>),
+                <ref target="#kab-entry-3.1.08">3.1.08</ref> (Ernst Fischer),
+                <ref target="#kab-entry-3.1.10">3.1.10</ref> und
+                <ref target="#kab-entry-3.1.38">3.1.38</ref> (Franzel),
+                <ref target="#kab-entry-3.1.12">3.1.12</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00092">Goldmann</rs>),
+                <ref target="#kab-entry-3.1.16">3.1.16</ref> (Hatvani),
+                <ref target="#kab-entry-3.1.20">3.1.20</ref> (Krenek),
+                <ref target="#kab-entry-3.1.32">3.1.32</ref> (Sperber) und
+                <ref target="#kab-entry-3.1.39">3.1.39</ref> (Torberg), ferner
+                <ref target="#kab-entry-0.3.2">0.3.2</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00143">Jenaczek</rs>) und
+                <ref target="#kab-entry-7.1.06">7.1.06</ref> (Reinprecht, über Pressepolemiken mit politischer Färbung).
+                Zu K.'s sozusagen 'konservativer' Position vgl.
+                <ref target="#kab-entry-1.1.1.4">1.1.1.4</ref> (Siegert),
+                <ref target="#kab-entry-3.2.5">3.2.5</ref> (Pollak),
+                <ref target="#kab-entry-3.3.1">3.3.1</ref> (Hannak),
+                <ref target="#kab-entry-3.3.2">3.3.2</ref> (Raddatz),
+                <ref target="#kab-entry-6.1.10">6.1.10</ref> (Rühmkorf),
+                <ref target="#kab-entry-7.2.2">7.2.2</ref> (Grabowsky),
+                <ref target="#kab-entry-8.03.1">8.03.1</ref> (Borries),
+                <ref target="#kab-entry-8.11.0">8.11.0</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00071">J. M. Fischer</rs>).
+                Siehe auch die folgenden Angaben unter 7.4.4.</note>
             <note type="comment" corresp="7.4">Zu Kraus und der Sozialdemokratie vgl. neben den hier
                 bereits genannten umfangreicheren Darstellungen von K.'s Verhältnis zur Politik auch
                     <ref target="#kab-entry-3.2.5">3.2.5</ref> (Pollak), <ref target="#kab-entry-3.2.6">3.2.6</ref> (Austerlitz), <ref target="#kab-entry-3.3.1">3.3.1</ref> (Hannak), <ref target="#kab-entry-9.2.3">9.2.3</ref> (Kolb) und die unter 7.4.4 angegebenen Veröffentlichungen.</note>
+            
             <note type="comment" corresp="7.4">Zu den politischen Reaktionen K.'s zwischen 1933 und
-                1936 vgl. auch die Literatur zu "Dritte Walpurgisnacht" (8.10). Material in den
-                Briefen an Sidonie Nádherny und im Kommentar Pfäfflins (<ref target="#kab-entry-1.1.1">1.1.1</ref>). Siehe ferner die Polemik von Leschnitzer
-                    (<ref target="#kab-entry-3.1.23">3.1.23</ref>), die Reaktionen Brechts (<ref target="#kab-entry-3.4.2.3">3.4.2.3</ref>) und dazu die Darstellung von Krolop
-                    (<ref target="#kab-entry-7.6.03.1">7.6.03.1</ref>), die Reaktionen Benjamins
-                    (<ref target="#kab-entry-3.4.1.2">3.4.1.2</ref>), die Darstellungen von Heller
-                    (<ref target="#kab-entry-3.1.17">3.1.17</ref>), Hannak (<ref target="#kab-entry-3.3.1">3.3.1</ref>) und Alff (<ref target="#kab-entry-7.4.2.5">7.4.2.5</ref>), die Kritik von Viertel (<ref target="#kab-entry-3.1.36">3.1.36</ref>).</note>
-            <note type="comment" corresp="7.5">Von den Gesamtdarstellungen beschäftigt sich Iggers
-                (<ref target="#kab-entry-2.1.02">2.1.0.2</ref>) in einem problematischen Kapitel mit K.'s Haltung zu Judentum, Zionismus
-                und Antisemitismus; auch Zohn (<ref target="#kab-entry-2.1.10">2.1.10</ref>),
+                1936 vgl. auch die Literatur zu "Dritte Walpurgisnacht" (8.10).
+                Material in den Briefen an
+                Sidonie Nádherny und im Kommentar
+                Pfäfflins (<ref target="#kab-entry-1.1.1">1.1.1</ref>).
+                Siehe ferner die Polemik von
+                Leschnitzer (<ref target="#kab-entry-3.1.23">3.1.23</ref>),
+                die Reaktionen
+                Brechts (<ref target="#kab-entry-3.4.2.3">3.4.2.3</ref>) und dazu
+                die Darstellung von
+                Krolop (<ref target="#kab-entry-7.6.03.1">7.6.03.1</ref>),
+                die Reaktionen
+                Benjamins (<ref target="#kab-entry-3.4.1.2">3.4.1.2</ref>),
+                die Darstellungen von
+                Heller (<ref target="#kab-entry-3.1.17">3.1.17</ref>),
+                Hannak (<ref target="#kab-entry-3.3.1">3.3.1</ref>) und
+                Alff (<ref target="#kab-entry-7.4.2.5">7.4.2.5</ref>),
+                die Kritik von
+                Viertel (<ref target="#kab-entry-3.1.36">3.1.36</ref>).</note>
+            <note type="comment" corresp="7.5">Von den Gesamtdarstellungen beschäftigt sich
+                Iggers (<ref target="#kab-entry-2.1.02">2.1.0.2</ref>)
+                in einem problematischen Kapitel mit K.'s Haltung zu Judentum, Zionismus und Antisemitismus;
+                auch
+                Zohn (<ref target="#kab-entry-2.1.10">2.1.10</ref>),
                 <rs type="person" subtype="mentioned" key="#kab-pers-00323">Weigel</rs> (<ref target="#kab-entry-2.1.09">2.1.09</ref>) und
-                Liegler (<ref target="#kab-entry-2.1.06">2.1.06</ref>) gehen auf einzelne Aspekte dieses Problems ein, jedoch nur knapp;
+                <rs type="person" subtype="mentioned" key="#kab-pers-00191">Liegler</rs> (<ref target="#kab-entry-2.1.06">2.1.06</ref>)
+                gehen auf einzelne Aspekte dieses Problems ein, jedoch nur knapp;
                 <rs type="person" subtype="mentioned" key="#kab-pers-00174">Kraft</rs> (<ref target="#kab-entry-2.1.04">2.1.04</ref>)
                 beschränkt sich fast nur auf "Eine Krone für Zion".
                 Wohl am ausführlichsten zu dieser Frage
@@ -27734,6 +27897,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 <ref target="#kab-entry-9.2.1">9.2.1</ref> (Ebner, vor allem Band 2, S. 424 f., 434 f.),
                 <ref target="#kab-entry-9.2.12">9.2.12</ref> (Brod) und
                 <ref target="#kab-entry-9.3.02.2.3">9.3.02.2.3</ref> (Nemeth).</note>
+
             <note type="comment" corresp="7.6">Siehe zu K. und Viertel <ref target="#kab-entry-1.1.4">1.1.4</ref> (Pfäfflin), zu K. und Borchardt <ref target="#kab-entry-9.2.4">9.2.4</ref> (Kraft), zu K., und George die Andeutungen
                 bei Rychner (<ref target="#kab-entry-6.3.3">6.3.3</ref>) und Mayer (<ref target="#kab-entry-2.2.09">2.2.09</ref>). Zu K.
                 und Harden 8.02.6, zu K. und Kerr <ref target="#kab-entry-8.02.8">8.02.8</ref>. Zur
@@ -27742,8 +27906,10 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
             <note type="comment" corresp="8.01">Von den Gesamtdarstellungen behandelt nur
                 Schick (<ref target="#kab-entry-2.1.08">2.1.08</ref>)
                 überblicksweise die frühen Schriften;
-                auch <rs type="person" subtype="mentioned" key="#kab-pers-00174">Kraft</rs> bringt einige Beispiele (<ref target="#kab-entry-2.1.04">2.1.04</ref>).
-                Vgl. auch Greve (<ref target="#kab-entry-10.3.1">10.3.1</ref>).
+                auch
+                <rs type="person" subtype="mentioned" key="#kab-pers-00174">Kraft</rs> bringt einige Beispiele (<ref target="#kab-entry-2.1.04">2.1.04</ref>).
+                Vgl. auch
+                Greve (<ref target="#kab-entry-10.3.1">10.3.1</ref>).
                 "Eine Krone für Zion" behandeln
                 <rs type="person" subtype="mentioned" key="#kab-pers-00174">Kraft</rs> (<ref target="#kab-entry-2.1.04">2.1.04</ref>),
                 Siegert (<ref target="#kab-entry-7.5.3">7.5.3</ref>) und
@@ -27755,6 +27921,7 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 Endler (<ref target="#kab-entry-7.1.08">7.1.08</ref>),
                 zu den Zeitschriften, für die er in Wien schrieb,
                 Weiermair (<ref target="#kab-entry-8.02.9">8.02.9</ref>).</note>
+
             <note type="comment" corresp="8.02">Zu den Pressepolemiken vgl. 7.1; zu den politischen
                 Polemiken 7.4; zu den literarischen Polemiken 7.6. Zur frühen "Fackel" siehe auch
                 Scheu (<ref target="#kab-entry-3.1.29">3.1.29</ref>). Zu den Glossen Pötschke (<ref target="#kab-entry-5.2.4">5.2.4</ref>). Zu formalen Aspekten der Békessy-Polemik
@@ -27762,33 +27929,41 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 Verlags 'die Fackel'" das Nachwort und die Anmerkungen Heinrich Fischers in dem von
                 ihm zusammengestellten Band 10 der Kösel-Ausgabe. Mehrere Einzelinterpretationen von
                 " Fackel "-Texten bei Haueis (<ref target="#kab-entry-7.6.02">7.6.02</ref>).</note>
+
             <note type="comment" corresp="8.03">Zu K.'s Heinebild auch mehrere Arbeiten von
                 <rs type="person" subtype="mentioned" key="#kab-pers-00174">Kraft</rs>(<ref target="#kab-entry-2.1.04">2.1.04</ref>, <ref target="#kab-entry-7.6.00.2">7.6.00.2</ref>, <ref target="#kab-entry-9.2.4">9.2.4</ref>),
                 Simon (<ref target="#kab-entry-2.2.15">2.2.15</ref>),
                 Pötschke (<ref target="#kab-entry-5.2.4">5.2.4</ref>) und
                 Disch (<ref target="#kab-entry-6.1.01">6.1.01</ref>).</note>
+
             <note type="comment" corresp="8.04">Vgl. auch
                 <ref target="#kab-entry-2.1.04">2.1.04</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00174">Kraft</rs>) und
                 Pötschke (<ref target="#kab-entry-5.2.4">5.2.4</ref>).
                 Vergleiche zwischen Nestroy und K. stellen u. a.
                 Kaufmann (<ref target="#kab-entry-5.1.2">5.1.2</ref>) und
                 Snell (<ref target="#kab-entry-8.08.0.1">8.08.0.1</ref>) an. </note>
+
             <note type="comment" corresp="8.06">Die spärliche Literatur zu "Sittlichkeit und
                 Kriminalität" und "die Chinesische Mauer" unter 7.2; zu "die Sprache" unter
                 6.3.</note>
+
             <note type="comment" corresp="8.07">Zahlreiche Rezensionen der Züricher Leseaufführung
-                von 1945 und der szenischen Uraufführung (Wien 1964) bei Kerry, K 153–246. Zur
-                Frankfurter Rundfunkbearbeitung von 1947 siehe Hermlin (<ref target="#kab-entry-8.07.1.4">8.07.1.4</ref>). Von den Mitte Dezember 1974 in
-                allen großen deutschsprachigen Blättern erschienenen Berichten über die Basier
+                von 1945 und der szenischen Uraufführung (Wien 1964) bei
+                Kerry, K 153–246
+                Zur Frankfurter Rundfunkbearbeitung von 1947 siehe
+                Hermlin (<ref target="#kab-entry-8.07.1.4">8.07.1.4</ref>).
+                Von den Mitte Dezember 1974 in allen großen deutschsprachigen Blättern erschienenen Berichten über die Basier
                 Aufführung wurden hier nur einige besonders wichtig scheinende verzeichnet. Weitere
                 Rezensionen der Inszenierung in Hannover (1964) sowie Besprediungen der Aufführungen
                 in Salzburg und Tübingen (1974) und der Sendung des gesamten Dramas im
                 Österreichischen Rundfunk (1974/75, in Fortsetzungen) scheinen in leicht
                 zugänglichen Publikationen nicht erschienen zu sein.</note>
+            
             <note type="comment" corresp="8.08">Vgl. zu den Dramen auch <ref target="#kab-entry-7.3.3">7.3.3</ref> (Hahni) sowie über K.'s Auffassung vom
                 Drama Grimstad (<ref target="#kab-entry-7.3.2">7.3.2</ref>).</note>
 
             <!-- keine Entsprechung in den Kapitelnummern oben -->
+            
             <note type="comment" corresp="8.09.1">Auf K.'s Lyrik gehen unter anderen ein:
                 Heller (<ref target="#kab-entry-1.1.1.6">1.1.1.6</ref>),
                 <rs type="person" subtype="mentioned" key="#kab-pers-00174">Kraft</rs> (<ref target="#kab-entry-2.1.04">2.1.04</ref>),
@@ -27802,11 +27977,13 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 Rühmkorf (<ref target="#kab-entry-6.1.10">6.1.10</ref> – über den Reim).
                 Viele Informationen zu Entstehung und Textgestalt von Gedichten bei
                 Pfäfflin (<ref target="#kab-entry-1.1.1">1.1.1</ref>).</note>
+            
             <!-- keine Entsprechung in den Kapitelnummern oben -->
+            
             <note type="comment" corresp="8.09.2">Vgl. die zahlreichen Interpretationen bei
                 <rs type="person" subtype="mentioned" key="#kab-pers-00174">Kraft</rs> (<ref target="#kab-entry-2.1.04">2.1.04</ref>)
-                zu "Schäfers Abschied" Heinrich
-                Fischer (<ref target="#kab-entry-1.2.03">1.2.03</ref>),
+                zu "Schäfers Abschied"
+                Heinrich Fischer (<ref target="#kab-entry-1.2.03">1.2.03</ref>),
                 zu "Nach Goethe"
                 Mayer (<ref target="#kab-entry-2.2.09">2.2.09</ref>),
                 zu "Fahrt ins Fextal"
@@ -27814,53 +27991,86 @@ Montags-Presse" (Wien), Jg. 1, Nr. 51, 22. Dezember 1895, festgestellt.
                 zu "Man frage nicht"
                 Krolop (<ref target="#kab-entry-7.6.03.1">7.6.03.1</ref>) und
                 Frühwald (<ref target="#kab-entry-8.10.3">8.10.3</ref>).</note>
+            
             <note type="comment" corresp="8.10">Mehr oder minder ausführlich gehen auf die "Dritte
-                Walpurgisnacht" ein: <ref target="#kab-entry-2.2.02">2.2.02</ref> und <ref target="#kab-entry-7.1.01">7.1.01</ref> (Arntzen), <ref target="#kab-entry-2.2.03">2.2.03</ref> (Cases), <ref target="#kab-entry-2.2.11">2.2.11</ref> (Naumann), <ref target="#kab-entry-5.1.1">5.1.1</ref>
-                (Feigenwinter-Schimmel – über formale Fragen), <ref target="#kab-entry-7.6.02">7.6.02</ref> (Haueis), <ref target="#kab-entry-7.6.03.1">7.6.03.1</ref>
-                (Krolop) und <ref target="#kab-entry-8.07.2.01">8.07.2.01</ref> (Chiarini). Zum
-                politischen Kontext vgl. Alff (<ref target="#kab-entry-7.4.2.5">7.4.2.5</ref>) und
-                die unter 7.4.4 angegebenen Werke.</note>
+                Walpurgisnacht" ein:
+                <ref target="#kab-entry-2.2.02">2.2.02</ref> und
+                <ref target="#kab-entry-7.1.01">7.1.01</ref> (Arntzen),
+                <ref target="#kab-entry-2.2.03">2.2.03</ref> (Cases),
+                <ref target="#kab-entry-2.2.11">2.2.11</ref> (<rs type="person" subtype="mentioned" key="#kab-pers-00219">Naumann</rs>),
+                <ref target="#kab-entry-5.1.1">5.1.1</ref> (Feigenwinter-Schimmel – über formale Fragen),
+                <ref target="#kab-entry-7.6.02">7.6.02</ref> (Haueis),
+                <ref target="#kab-entry-7.6.03.1">7.6.03.1</ref> (Krolop) und
+                <ref target="#kab-entry-8.07.2.01">8.07.2.01</ref> (Chiarini).
+                Zum politischen Kontext vgl.
+                Alff (<ref target="#kab-entry-7.4.2.5">7.4.2.5</ref>)
+                und die unter 7.4.4 angegebenen Werke.</note>
 
             <note type="comment" corresp="9">Die reichhaltigste Dokumentation der Wirkung von K.
-                stellt die Bibliographie von Kerry dar (<ref target="#kab-entry-0.1.1">0.1.1</ref>).
+                stellt die Bibliographie von
+                Kerry dar (<ref target="#kab-entry-0.1.1">0.1.1</ref>).
                 Auch auf die anderen Bibliographien und Dokumentationen sei verwiesen.</note>
 
-            <note type="comment" corresp="9.1">Über die Rezeption von K. schreiben u. a. Hartl
-                    (<ref target="#kab-entry-0.4.1">0.4.1</ref>), Sternbach-Gärtner (<ref target="#kab-entry-1.1.6">1.1.6</ref>), Simon (<ref target="#kab-entry-2.2.16">2.2.16</ref>), <ref target="#kab-entry-6.1.15">6.1.15</ref> (Müller). Arntzen
-                    (<ref target="#kab-entry-7.1.03">7.1.03</ref> – über Satire im
-                Deutschunterricht), Reinprecht (<ref target="#kab-entry-7.1.06">7.1.06</ref> – über
-                Pamphlete gegen K.), Czeitschner (<ref target="#kab-entry-7.4.2.4">7.4.2.4</ref> –
-                über die Reaktion der Zeitgenossen auf K.s Verhalten 1933/34), 7.4.4.5 (Brügel),
-                    <ref target="#kab-entry-8.10.6">8.10.6</ref> (Scharang). Über K.'s Publikum
-                einiges bei Canetti (<ref target="#kab-entry-3.1.03">3.1.03</ref>), Kuh (<ref target="#kab-entry-3.2.7">3.2.7</ref> und <ref target="#kab-entry-7.5.7">7.5.7</ref>) und Tucholsky (<ref target="#kab-entry-8.08.3.2">8.08.3.2</ref>).</note>
-            <note type="comment" corresp="9.2">Im weiteren Sinne sind alle Arbeiten über K.
+            <note type="comment" corresp="9.1">Über die Rezeption von K. schreiben u. a.
+                Hartl (<ref target="#kab-entry-0.4.1">0.4.1</ref>),
+                Sternbach-Gärtner (<ref target="#kab-entry-1.1.6">1.1.6</ref>),
+                Simon (<ref target="#kab-entry-2.2.16">2.2.16</ref>),
+                <ref target="#kab-entry-6.1.15">6.1.15</ref> (Müller).
+                Arntzen (<ref target="#kab-entry-7.1.03">7.1.03</ref> – über Satire im Deutschunterricht),
+                Reinprecht (<ref target="#kab-entry-7.1.06">7.1.06</ref> – über Pamphlete gegen K.),
+                Czeitschner (<ref target="#kab-entry-7.4.2.4">7.4.2.4</ref> – über die Reaktion der Zeitgenossen auf K.s Verhalten 1933/34),
+                7.4.4.5 (Brügel),
+                <ref target="#kab-entry-8.10.6">8.10.6</ref> (Scharang).
+                Über K.'s Publikum einiges bei
+                Canetti (<ref target="#kab-entry-3.1.03">3.1.03</ref>),
+                Kuh (<ref target="#kab-entry-3.2.7">3.2.7</ref> und <ref target="#kab-entry-7.5.7">7.5.7</ref>) und
+                Tucholsky (<ref target="#kab-entry-8.08.3.2">8.08.3.2</ref>).</note>
+            
+                <note type="comment" corresp="9.2">Im weiteren Sinne sind alle Arbeiten über K.
                 Zeugnisse für die Rezeption seines Werkes. Im besonderen gilt das von nahezu allen
                 unter 1.2 und unter 3 angegebenen Titeln sowie von den unter 7.4.4 angeführten
-                Polemiken. Siehe auch die Zusammenstellung von Äußerungen über K, bei <rs type="person" subtype="mentioned" key="#kab-pers-00143">Jenaczek</rs> (<ref target="#kab-entry-0.3.2">0.3.2</ref>) und die Bibliographien von Bode (<ref target="#kab-entry-0.1.3">0.1.3</ref>) und Raabe (<ref target="#kab-entry-0.1.4">0.1.4</ref>). Andere Titel, die vor allem auch als Zeugnisse für die Rezeption
-                aufgenommen worden sind: <ref target="#kab-entry-1.1.1.3">1.1.1.3</ref> (Ficker);
-                    <ref target="#kab-entry-1.1.3">1.1.3</ref> und <ref target="#kab-entry-1.1.4"
-                    >1.1.4</ref> (Pfäfflin über Fischer und Viertel); <ref target="#kab-entry-1.3.1"
-                    >1.3.1</ref> (die Psychoanalytische Gesellschaft); <ref
-                    target="#kab-entry-1.3.3">1.3.3</ref> und <ref target="#kab-entry-7.3.5"
-                    >7.3.5</ref> (Viertel); <ref target="#kab-entry-6.3.3">6.3.3</ref> und <ref
-                    target="#kab-entry-8.10.5">8.10.5</ref> (Rychner); <ref
-                    target="#kab-entry-6.3.4">6.3.4</ref> (Weiskopf); <ref
-                    target="#kab-entry-7.6.08.1">7.6.08.1</ref> und <ref
-                    target="#kab-entry-7.6.08.3">7.6.08.3</ref> (Rilke); <ref
-                    target="#kab-entry-8.05.4">8.05.4</ref> (Hesse); 8.07.3 (Rezensionen der
-                "Letzten Tage"); <ref target="#kab-entry-8.08.2">8.08.2</ref> (Musil); <ref
-                    target="#kab-entry-8.08.3.1">8.08.3.1</ref> und <ref
-                    target="#kab-entry-8.11.2.1">8.11.2.1</ref> (Benjamin); <ref
-                    target="#kab-entry-8.10.1">8.10.1</ref> (Dürrenmatt), Alle Publikationen über K.
-                von Werner Kraft, Leopold Liegler und Sigismund von Radecki können auch als
-                Dokumente der Wirkung von K. verstanden werden, wie überhaupt die hohe Zahl der für
+                Polemiken.
+                Siehe auch die Zusammenstellung von Äußerungen über K, bei
+                <rs type="person" subtype="mentioned" key="#kab-pers-00143">Jenaczek</rs> (<ref target="#kab-entry-0.3.2">0.3.2</ref>)
+                und die Bibliographien von
+                Bode (<ref target="#kab-entry-0.1.3">0.1.3</ref>) und
+                Raabe (<ref target="#kab-entry-0.1.4">0.1.4</ref>).
+                Andere Titel, die vor allem auch als Zeugnisse für die Rezeption
+                aufgenommen worden sind:
+                <ref target="#kab-entry-1.1.1.3">1.1.1.3</ref> (Ficker);
+                <ref target="#kab-entry-1.1.3">1.1.3</ref> und
+                <ref target="#kab-entry-1.1.4">1.1.4</ref> (Pfäfflin über Fischer und Viertel);
+                <ref target="#kab-entry-1.3.1">1.3.1</ref> (die Psychoanalytische Gesellschaft);
+                <ref target="#kab-entry-1.3.3">1.3.3</ref> und
+                <ref target="#kab-entry-7.3.5">7.3.5</ref> (Viertel);
+                <ref target="#kab-entry-6.3.3">6.3.3</ref> und
+                <ref target="#kab-entry-8.10.5">8.10.5</ref> (Rychner);
+                <ref target="#kab-entry-6.3.4">6.3.4</ref> (Weiskopf);
+                <ref target="#kab-entry-7.6.08.1">7.6.08.1</ref> und
+                <ref target="#kab-entry-7.6.08.3">7.6.08.3</ref> (Rilke);
+                <ref target="#kab-entry-8.05.4">8.05.4</ref> (Hesse);
+                8.07.3 (Rezensionen der "Letzten Tage");
+                <ref target="#kab-entry-8.08.2">8.08.2</ref> (Musil);
+                <ref target="#kab-entry-8.08.3.1">8.08.3.1</ref> und
+                <ref target="#kab-entry-8.11.2.1">8.11.2.1</ref> (Benjamin);
+                <ref target="#kab-entry-8.10.1">8.10.1</ref> (Dürrenmatt),
+                Alle Publikationen über K. von
+                Werner Kraft,
+                Leopold Liegler und
+                Sigismund von Radecki
+                können auch als Dokumente der Wirkung von K. verstanden werden, wie überhaupt die hohe Zahl der für
                 oder gegen K. engagierten, auch wissenschaftlichen, Arbeiten über ihn signifikant
-                scheint. Vgl. zu dieser Frage das erste Kapitel bei Disch (<ref target="#kab-entry-6.1.01">6.1.01</ref>).</note>
-            <note type="comment" corresp="9.4">Zu den Übersetzungen ins Englische auch <ref target="#kab-entry-0.4.4">0.4.4</ref> (Zohn), <ref target="#kab-entry-1.1.1.7">1.1.1.7</ref> (Timms) und <ref target="#kab-entry-3.1.43">3.1.43</ref>
-                (Ungar).</note>
+                scheint. Vgl. zu dieser Frage das erste Kapitel bei
+                Disch (<ref target="#kab-entry-6.1.01">6.1.01</ref>).</note>
+            
+                <note type="comment" corresp="9.4">Zu den Übersetzungen ins Englische auch
+                <ref target="#kab-entry-0.4.4">0.4.4</ref> (Zohn),
+                <ref target="#kab-entry-1.1.1.7">1.1.1.7</ref> (Timms) und
+                <ref target="#kab-entry-3.1.43">3.1.43</ref> (Ungar).</note>
 
-            <note type="comment" corresp="10.2">Vgl. <ref target="#kab-entry-5.2.5">5.2.5</ref>
-                (Riha) und <ref target="#kab-entry-8.02.2">8.02.2</ref> (Pross).</note>
+            <note type="comment" corresp="10.2">Vgl.
+                <ref target="#kab-entry-5.2.5">5.2.5</ref> (Riha) und
+                <ref target="#kab-entry-8.02.2">8.02.2</ref> (Pross).</note>
 
         </body>
     </text>
