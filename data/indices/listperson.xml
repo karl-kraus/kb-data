@@ -4391,12 +4391,6 @@
                     <idno type="Wikidata">Q15969</idno>
                 </person>
 
-                <person xml:id="kab-pers-007xx">
-                    <persName>xx</persName>
-                    <idno type="GND">xx</idno>
-                    <idno type="Wikidata">xx</idno>
-                </person>
-
             </listPerson>
         </body>
     </text>
